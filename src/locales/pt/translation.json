@@ -1,71 +1,100 @@
 {
-  "navLinks": [
+  "meta": {
+    "title": "Gabriel Araujo · Desenvolvedor fullstack"
+  },
+  "nav": {
+    "work": "Trabalho",
+    "about": "Sobre",
+    "path": "Trajetória",
+    "contact": "Contato",
+    "theme": "Alternar entre tema claro e escuro",
+    "lang": "Mudar idioma para inglês"
+  },
+  "hero": {
+    "status": "Desenvolvedor Pleno · Design & CX Digital, Claro",
+    "tagline": "Desenvolvedor fullstack construindo design system, produto e ferramentas com IA.",
+    "cta": "Ver trabalhos",
+    "cv": "Baixar currículo",
+    "lead": "Desenvolvedor fullstack construindo",
+    "rotating": [
+      "design systems.",
+      "produtos.",
+      "ferramentas com IA."
+    ]
+  },
+  "stats": [
     {
-      "label": "Home",
-      "href": "#home"
+      "value": "5",
+      "label": "prêmios na FIAP"
     },
     {
-      "label": "Sobre mim",
-      "href": "#sobre"
+      "value": "7",
+      "label": "prêmios e seleções no total"
     },
     {
-      "label": "Projetos",
-      "href": "#projetos"
-    },
-    {
-      "label": "Currículo",
-      "href": "#curriculo"
-    },
-    {
-      "label": "Reconhecimentos",
-      "href": "#reconhecimentos"
-    },
-    {
-      "label": "Contato",
-      "href": "#contato"
+      "value": "15",
+      "label": "componentes no design system"
     }
   ],
-  "heroWelcome": "Bem-vindo ao meu portfólio",
-  "heroRoles": [
-    "Fullstack Developer",
-    "Data & AI",
-    "Analytics"
-  ],
-  "heroExplore": "Explore mais",
-  "aboutTitle": "Quem sou eu",
-  "aboutText": "Sou o Gabriel, estudante de Sistemas de Informação na FIAP e movido por tecnologia. Atualmente estagio na Claro, dentro do Digital CoE, trabalhando com Digital Analytics: GA4, BigQuery, Looker Studio e testes A/B com VWO.\n\nMinha trajetória é marcada pela versatilidade. Hoje meu foco é dados e inteligência artificial, mas tenho uma base sólida em desenvolvimento fullstack, transitando entre front-end e back-end com React, Python e SQL. Gosto de unir a precisão analítica com a criatividade na construção de produtos, criando soluções completas, do design aos dados.\n\nFora do trabalho, minha rotina é movida a muito café e esporte. Treino musculação quatro vezes por semana e pratico jiu-jitsu e Muay Thai. Acredito que a disciplina do esporte reflete diretamente na minha vontade de evoluir e resolver problemas com criatividade.",
-  "aboutSkills": [
-    {
-      "num": "01",
-      "title": "Dados e IA",
-      "desc": "GA4, BigQuery, Looker Studio, testes A/B e automações inteligentes"
-    },
-    {
-      "num": "02",
-      "title": "Desenvolvimento Fullstack",
-      "desc": "React, Python, JavaScript, SQL e automações com UiPath"
-    },
-    {
-      "num": "03",
-      "title": "Análise e Governança",
-      "desc": "Modelagem de dados, CRO e governança de aplicativos"
-    }
-  ],
-  "projectsTitle": "Projetos",
-  "premiadoLabel": "Premiado",
-  "wipLabel": "V2 em andamento",
-  "wipLabelDev": "Em desenvolvimento",
-  "resumeTitle": "Currículo",
-  "awardsTitle": "Reconhecimentos",
-  "closeLabel": "Fechar",
-  "featuresLabel": "Principais funcionalidades",
-  "viewProjectLabel": "Ver projeto",
-  "galleryLabel": "Galeria",
+  "work": {
+    "title": "Trabalho",
+    "others": "Outros projetos",
+    "where": "Onde",
+    "year": "Ano",
+    "stack": "Stack",
+    "status": "Status",
+    "links": "Links",
+    "internal": "Projeto interno",
+    "private": "Repositório privado",
+    "back": "Trabalho",
+    "built": "O que construí",
+    "gallery": "Galeria",
+    "next": "Próximo case",
+    "viewCase": "Ver case"
+  },
   "projects": {
-    "blacktrunk-v2": {
+    "mondrian-charts": {
+      "title": "Mondrian Charts + Mondrian Dash",
+      "summary": "Biblioteca de gráficos que completa o Mondrian, o design system da Claro, que não tinha componentes de visualização de dados. Em cima dela, construí o Mondrian Dash, uma dashboard interativa e totalmente personalizável.",
+      "body": "O Mondrian cobre botões, formulários e navegação, mas qualquer time que precisava de um gráfico acabava saindo do design system. O Mondrian Charts resolve isso com quinze componentes Mdn* que seguem as mesmas convenções do sistema: classes no padrão mdn-Bloco-elemento--modificador e tokens próprios derivados das cores de tema.\n\nA engine de gráficos (Apache ECharts) fica isolada atrás de uma camada interna, então quem usa a lib nunca depende dela diretamente. A biblioteca consome os pacotes oficiais do Mondrian como dependências e roda totalmente offline, sem CDN.\n\nO Mondrian Dash é o primeiro produto feito com ela: uma dashboard com tabela embutida e tudo configurável. A primeira versão atende o próprio time de Design & CX, e o objetivo é produtizar pra outras equipes.",
+      "features": [
+        "15 componentes de gráfico no padrão do Mondrian",
+        "Engine isolada: dá pra trocar o ECharts sem quebrar quem usa",
+        "Tokens de gráfico derivados dos tokens de tema, com suporte a temas",
+        "Roda offline, sem CDN, consumindo os pacotes do Mondrian como peer dependencies",
+        "Mondrian Dash: dashboard interativa com tabela embutida e totalmente personalizável"
+      ]
+    },
+    "suspredict": {
+      "title": "SusPredict",
+      "badge": "1º lugar · FIAP Next 2026",
+      "summary": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde: escolha a base, o município e o período, e receba um dashboard que responde \"o que precisa de ação hoje\".",
+      "body": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde. O usuário escolhe a base (SIM, SIH, SINASC, SINAN, SIA), o município e o período. O sistema baixa os dados, processa e entrega um dashboard que responde \"o que precisa de ação hoje\", não só BI descritivo.\n\nMinha atuação foi a ponte entre design e dado. No design, concebi a UX e o design system (tokens, tipografia, componentes), os wireframes e o redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e as análises de nível 2. No front-end, construí as telas em React, incluindo o tratamento e a modelagem dos dados no client (formatação, agregação e preparo para gráficos e KPIs). E desenvolvi o scraper do DATASUS em Python com PySUS, que baixa os microdados, filtra por município (código IBGE) e exporta para o pipeline.\n\nTCC 2026 na FIAP, projeto de startup em um grupo de 5 pessoas. Vencedor do FIAP Next 2026.",
+      "features": [
+        "UX de produto e design system próprio (tokens, tipografia, componentes)",
+        "Redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e análises de nível 2",
+        "Front-end em React com tratamento e modelagem de dados no client para gráficos e KPIs",
+        "Scraper do DATASUS em Python com PySUS: baixa microdados, filtra por município (IBGE) e exporta para o pipeline",
+        "Produto acionável: responde \"o que precisa de ação hoje\", não só BI descritivo"
+      ]
+    },
+    "monitor-de-lojas": {
+      "title": "Monitor de Lojas",
+      "badge": "Destaque em Inovação Claro 2026.1",
+      "summary": "Ferramenta que automatizou o monitoramento de apps não autorizados que usam a marca Claro na App Store e no Google Play.",
+      "body": "O processo era manual e levava cerca de 5 horas. Começou como um script em Python e evoluiu pra um micro software com interface gráfica, com executável pra Mac e Windows.\n\nEle faz scraping nas duas lojas, filtra os apps oficiais, salva os suspeitos em JSON no SharePoint e mostra tudo numa tabela com histórico de buscas. O tempo caiu pra 15 minutos e a taxa de detecção de apps indevidos triplicou no primeiro mês.\n\nFeito em dupla com a Giulia Fukunari, na Gestão Digital, e reconhecido com o Prêmio Destaque em Inovação Claro 2026.1.",
+      "features": [
+        "Scraping da App Store e do Google Play, com filtro automático dos apps oficiais",
+        "Interface gráfica com tabela de resultados e histórico de buscas",
+        "Executável para Mac e Windows",
+        "Suspeitos salvos em JSON no SharePoint do time",
+        "De 5h pra 15min, com detecção triplicada no 1º mês"
+      ]
+    },
+    "blacktrunk": {
       "title": "BlackTrunk",
-      "description": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.",
-      "fullDescription": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.\n\nA homepage tem carrossel no hero, mais vendidos e uma área \"exclusives\", onde camisetas são desbloqueadas quando o cliente bate recordes pessoais em supino ou agachamento. A página de produto conta com galeria, seleção de variantes e carrinho lateral com recomendações e cupom. Um dos principais desafios foi construir um leaderboard das maiores cargas levantadas pelos clientes, reforçando o aspecto de comunidade da marca.\n\nTambém assumi o design system, conectei o Supabase como banco de dados e realizei testes de segurança antes do lançamento.",
+      "summary": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.",
+      "body": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.\n\nA homepage tem carrossel no hero, mais vendidos e uma área \"exclusives\", onde camisetas são desbloqueadas quando o cliente bate recordes pessoais em supino ou agachamento. A página de produto conta com galeria, seleção de variantes e carrinho lateral com recomendações e cupom. Um dos principais desafios foi construir um leaderboard das maiores cargas levantadas pelos clientes, reforçando o aspecto de comunidade da marca.\n\nTambém assumi o design system, conectei o Supabase como banco de dados e realizei testes de segurança antes do lançamento.",
       "features": [
         "Homepage com carrossel, mais vendidos e \"exclusives\" desbloqueados por recordes pessoais",
         "Página de produto com galeria, variantes e carrinho lateral com recomendações e cupom",
@@ -73,294 +102,194 @@
         "Design system e identidade visual da marca",
         "Supabase como banco de dados",
         "Testes de segurança antes do lançamento"
-      ],
-      "tags": [
-        "Shopify Hydrogen",
-        "Remix",
-        "Supabase"
       ]
     },
-    "SusPredict": {
-      "title": "SUS Predict",
-      "description": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde: escolha a base, o município e o período, e receba um dashboard que responde \"o que precisa de ação hoje\".",
-      "fullDescription": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde. O usuário escolhe a base (SIM, SIH, SINASC, SINAN, SIA), o município e o período; o sistema baixa os dados, processa e entrega um dashboard que responde \"o que precisa de ação hoje\" — não só BI descritivo.\n\nMinha atuação foi a ponte entre design e dado. No design, concebi a UX e o design system (tokens, tipografia, componentes), os wireframes e o redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e as análises de nível 2. No frontend, construí as telas em React, incluindo o tratamento e a modelagem dos dados no client (formatação, agregação e preparo para gráficos e KPIs). E desenvolvi o scrapper do DATASUS em Python com PySUS, que baixa os microdados, filtra por município (código IBGE) e exporta para o pipeline.\n\nTCC 2026 · FIAP — projeto de startup, grupo de 5 pessoas.",
+    "neurobalance": {
+      "title": "NeuroBalance",
+      "badge": "Melhor Proposta de Solução · Global Solution 2025/2",
+      "summary": "App mobile B2B para monitoramento de saúde mental e prevenção de burnout.",
+      "body": "Aplicativo mobile em React Native focado em bem-estar corporativo e prevenção de burnout. Usa inteligência artificial e sensores do dispositivo para monitorar sinais de estresse, com check-ins multimodais (voz e texto), análise de sentimento via Gemini e exercícios de respiração guiada. Inclui dashboards anônimos para gestão de equipes, promovendo um ambiente de trabalho mais saudável.\n\nEquipe: Gabriel Araujo, Mikael Palmeira e Vinicius Mascarenhas, com orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
       "features": [
-        "UX de produto e design system próprio (tokens, tipografia, componentes)",
-        "Redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e análises nível 2",
-        "Frontend em React com tratamento e modelagem de dados no client para gráficos e KPIs",
-        "Scrapper do DATASUS em Python com PySUS: baixa microdados, filtra por município (IBGE) e exporta para o pipeline",
-        "Produto acionável — responde \"o que precisa de ação hoje\", não só BI descritivo"
-      ],
-      "tags": [
-        "React",
-        "Python",
-        "DATASUS"
+        "Check-in diário com análise de sentimento via IA (Gemini)",
+        "Sensor de agitação física em tempo real (acelerômetro)",
+        "Exercícios de respiração guiada (técnica 4-7-8)",
+        "Dashboard de equipe com dados anonimizados para gestores",
+        "Integração simulada com wearables (Apple Watch e Garmin)"
       ]
     },
     "nexus": {
       "title": "Nexus",
-      "description": "Ecossistema móvel unificado para ensino de tecnologia, combinando cursos, comunidade em tempo real e IA.",
-      "fullDescription": "O Nexus resolve a fragmentação das ferramentas de ensino técnico ao unificar aprendizado, colaboração e competição em um único aplicativo móvel. A plataforma integra um sistema de cursos dinâmicos (LMS), um fórum de Q&A em tempo real ideal para eventos como CTFs, e uma camada de gamificação competitiva. Além disso, conta com uma assistente de IA integrada para análise prática de cibersegurança, redefinindo a experiência do estudante.",
+      "badge": "Top 3 · FIAP Next 2025",
+      "summary": "Ecossistema móvel unificado para ensino de tecnologia, combinando cursos, comunidade em tempo real e IA.",
+      "body": "O Nexus resolve a fragmentação das ferramentas de ensino técnico ao unificar aprendizado, colaboração e competição em um único aplicativo móvel. A plataforma integra um sistema de cursos dinâmicos (LMS), um fórum de perguntas e respostas em tempo real, ideal para eventos como CTFs, e uma camada de gamificação competitiva. Também conta com uma assistente de IA integrada para análise prática de cibersegurança.",
       "features": [
         "Plataforma de cursos com conteúdo dinâmico em Markdown",
         "Fórum e chat em tempo real com múltiplos canais",
-        "Gamificação com Quiz inteligente e Ranking global competitivo",
+        "Gamificação com quiz inteligente e ranking global competitivo",
         "Acompanhamento visual de progresso na linha do tempo",
         "Assistente de IA integrada (Gemini) para análise de cibersegurança"
-      ],
-      "tags": [
-        "Flutter",
-        "Firebase",
-        "Educação"
       ]
     },
-    "mentalbalance": {
-      "title": "NeuroBalance",
-      "description": "App mobile B2B para monitoramento de saúde mental e prevenção de burnout",
-      "fullDescription": "Aplicativo mobile (React Native) focado em bem-estar corporativo e prevenção de burnout. Utiliza inteligência artificial e sensores do dispositivo para monitorar sinais de estresse, oferecendo check-ins multimodais (voz e texto), análises de sentimento via IA (Gemini), e exercícios de respiração guiada. Inclui dashboards anônimos para gestão de equipes, promovendo um ambiente de trabalho mais saudável.",
+    "innovate-it": {
+      "title": "Innovate IT (ERP GTX)",
+      "badge": "Vencedor · FIAP Next 2024",
+      "summary": "Sistema ERP para a GTX Tecnologia, empresa fictícia de um desafio proposto pela Delfia no FIAP Next 2024.",
+      "body": "Sistema ERP para a GTX Tecnologia, empresa fictícia de um desafio proposto pela Delfia no FIAP Next 2024. Cobre controle financeiro com relatórios, gestão de clientes, fornecedores e funcionários, inventário e pedidos, com autenticação via Spring Security.\n\nAtuei no front-end em React e na integração com o back-end. Projeto vencedor do FIAP Next 2024.",
       "features": [
-        "Check-in diário com análise de sentimento via IA (Gemini)",
-        "Sensor de agitação física em tempo real (Acelerômetro)",
-        "Exercícios de respiração guiada (Técnica 4-7-8)",
-        "Dashboard de equipe com dados anonimizados para gestores",
-        "Integração simulada com wearables (Apple Watch/Garmin)"
-      ],
-      "tags": [
-        "React Native",
-        "AI",
-        "Healthcare"
+        "Controle financeiro com relatórios",
+        "Gestão de clientes, fornecedores e funcionários",
+        "Inventário e pedidos",
+        "Autenticação via Spring Security"
       ]
     },
     "oceansense": {
       "title": "OceanSense",
-      "description": "Plataforma de monitoramento oceânico com análise de dados em tempo real, sensores IoT e análise de dados avançada.",
-      "fullDescription": "Plataforma de monitoramento oceânico com análise de dados em tempo real. Utilizando sensores IoT e análise de dados avançada, o sistema coleta e processa informações sobre temperatura, salinidade e poluição dos oceanos.",
+      "badge": "Vencedor · Global Solution 2024/1",
+      "summary": "Site para denunciar casos de poluição ambiental de forma anônima, rápida e segura.",
+      "body": "Site para denunciar casos de poluição ambiental de forma anônima, rápida e segura. Fui o desenvolvedor front-end de um time de quatro pessoas.\n\nComo evolução, propusemos microchips com IA para monitorar temperatura e pH da água. Vencedor do Global Solution 2024/1.",
       "features": [
-        "Monitoramento em tempo real",
-        "Dashboards interativos com gráficos",
-        "Sistema de alertas automatizados",
-        "Histórico de dados e tendências",
-        "Integração com sensores IoT"
-      ],
-      "tags": [
-        "React",
-        "Data Analytics",
-        "IoT"
-      ]
-    },
-    "innovateit": {
-      "title": "Innovate IT",
-      "description": "Sistema completo de gestão com foco em sustentabilidade e energia renovável.",
-      "fullDescription": "Sistema completo de gestão com foco em sustentabilidade e energia renovável. A plataforma oferece controle de recursos, acompanhamento de métricas de sustentabilidade, gestão de equipes e relatórios automatizados.",
-      "features": [
-        "Gestão de projetos de energia renovável",
-        "Controle de recursos e custos",
-        "Métricas de sustentabilidade",
-        "Relatórios automatizados",
-        "Gestão de equipes e tarefas"
-      ],
-      "tags": [
-        "React",
-        "Node.js",
-        "Database"
-      ]
-    },
-    "furiabot": {
-      "title": "Furia Bot",
-      "description": "Bot interativo com processamento de linguagem natural e automação avançada para interações inteligentes e contextuais.",
-      "fullDescription": "Bot interativo desenvolvido com tecnologia de ponta para experiências imersivas. O projeto utiliza processamento de linguagem natural e automação avançada para interagir com usuários de forma inteligente e contextual.",
-      "features": [
-        "Processamento de linguagem natural",
-        "Respostas contextuais inteligentes",
-        "Integração com APIs de esports",
-        "Interface de chat interativa"
-      ],
-      "tags": [
-        "React",
-        "AI",
-        "ChatBot"
-      ]
-    },
-    "mentalaid": {
-      "title": "MentalAid",
-      "description": "Aplicação de suporte à saúde mental com recursos de acompanhamento e bem-estar.",
-      "fullDescription": "Aplicação de suporte à saúde mental com recursos de acompanhamento e bem-estar. O sistema utiliza UI/UX cuidadosamente projetado para criar uma experiência acolhedora e terapêutica.",
-      "features": [
-        "Acompanhamento de humor diário",
-        "Meditações guiadas e exercícios de respiração",
-        "Diário pessoal com análise de sentimentos",
-        "Recursos de emergência e contatos de apoio",
-        "Estatísticas de progresso e bem-estar"
-      ],
-      "tags": [
-        "HTML",
-        "UI/UX",
-        "Healthcare"
-      ]
-    },
-    "spotlite": {
-      "title": "Spotlite",
-      "description": "Cliente nativo do Spotify para macOS, criado para substituir o app oficial em Electron, que é pesado e não parece nativo do sistema.",
-      "fullDescription": "Cliente nativo do Spotify para macOS, criado para substituir o app oficial em Electron, que é pesado e não parece nativo do sistema.\n\nInterface em Swift e SwiftUI, seguindo o Liquid Glass do macOS 26. O streaming de áudio roda como um processo externo em Rust, usando o librespot (implementação open source do protocolo Spotify Connect), gerenciado pelo Swift. A autenticação usa OAuth 2.0 com PKCE, implementado manualmente contra a Web API do Spotify.\n\nResultado: cerca de 70MB de RAM, contra 700MB do app oficial, sem Chromium embarcado.\n\nProjeto pessoal, sem distribuição pública, feito para estudo e portfólio.",
-      "features": [
-        "Interface nativa em Swift e SwiftUI com Liquid Glass (macOS 26)",
-        "Streaming de áudio em Rust via librespot, como processo externo gerenciado pelo Swift",
-        "Autenticação OAuth 2.0 com PKCE implementada manualmente contra a Web API do Spotify",
-        "~70MB de RAM em uso, contra ~700MB do app oficial, sem Chromium embarcado"
-      ],
-      "tags": [
-        "Swift",
-        "SwiftUI",
-        "Rust"
-      ]
-    },
-    "monitor-lojas": {
-      "title": "Monitor de Lojas",
-      "description": "Solução em Python desenvolvida na Claro Brasil para automatizar o monitoramento de aplicativos não autorizados nas lojas digitais (App Store e Google Play).",
-      "fullDescription": "Solução em Python desenvolvida na Claro Brasil para automatizar o monitoramento de aplicativos não autorizados nas lojas digitais (App Store e Google Play). O processo, antes feito manualmente, reduziu de 5 horas para 15 minutos, e a taxa de detecção de apps indevidos triplicou já no primeiro mês de uso, gerando impacto direto na governança de aplicativos da companhia.\n\nO projeto foi reconhecido com o prêmio Destaque em Inovação Claro 2026.1, concedido pela empresa em parceria com uma colega de equipe.",
-      "features": [
-        "Automação em Python do monitoramento de apps não autorizados",
-        "Cobertura de App Store e Google Play",
-        "Redução do tempo de execução de 5h para 15min",
-        "Taxa de detecção de apps indevidos triplicada no 1º mês",
-        "Prêmio Destaque em Inovação Claro 2026.1"
-      ],
-      "tags": [
-        "Python",
-        "Automação",
-        "Claro"
+        "Denúncia anônima de casos de poluição ambiental",
+        "Fluxo rápido e seguro para quem denuncia",
+        "Proposta de evolução com microchips com IA para monitorar temperatura e pH da água"
       ]
     }
   },
-  "resume": {
-    "education_title": "Formação",
-    "education": [
+  "about": {
+    "title": "Sobre",
+    "photoAlt": "Retrato de Gabriel Araujo",
+    "text": [
+      "Sou o Gabriel, desenvolvedor fullstack formado em Sistemas de Informação pela FIAP. Hoje sou desenvolvedor pleno na Claro, no time Design & CX Digital, dentro da Squad Mondrian, que cuida do design system da empresa.",
+      "O que mais gosto é construir: interfaces, componentes e ferramentas que as pessoas usam de verdade. Foi assim com o Mondrian Charts, que levou gráficos pro design system da Claro, e com o SusPredict, que ficou em primeiro lugar no FIAP Next 2026.",
+      "Fora do trabalho continuo tocando projetos pessoais e uso IA todo dia pra ir mais longe e mais rápido. O resto da rotina é café, treino e jogos."
+    ],
+    "areas": [
       {
-        "institution": "FIAP",
-        "degree": "Sistemas de Informação",
-        "period": "Cursando",
-        "description": "Graduação focada em desenvolvimento de sistemas e tecnologia"
+        "title": "Front-end e Design Systems",
+        "desc": "React, TypeScript, componentes, tokens e acessibilidade"
+      },
+      {
+        "title": "Fullstack e Dados",
+        "desc": "Python, SQL, Node.js, Supabase e pipelines de dados"
+      },
+      {
+        "title": "IA e Produto",
+        "desc": "IA aplicada a produto, automações, CRO e testes A/B"
       }
-    ],
-    "experience_title": "Experiências",
-    "experiences": [
-      {
-        "company": "Claro",
-        "role": "Estagiário em Digital Analytics",
-        "period": "Ago 2025 — Atualmente",
-        "description": "Atuação generalista e multidisciplinar no ecossistema digital, com rotação estratégica pelas áreas de Dados, CRO e Design/UX. Desenvolvo pipelines de coleta e processamento de dados utilizando Google Analytics 4, Tag Manager, BigQuery (GCP) e serviços AWS, além de automações em Python e dashboards estratégicos. Em CRO, atuei diretamente no desenvolvimento de testes A/B e na modificação de páginas existentes para otimização de conversão. Em Design e UX, colaborei na criação de interfaces e na atualização de sites e aplicativos, transformando dados em insights reais e entregas orientadas ao negócio."
-      },
-      {
-        "company": "CSN",
-        "role": "Estagiário em Desenvolvimento RPA",
-        "period": "Fev 2025 — Jul 2025",
-        "description": "Trabalhei com automações via UiPath, tive muito contato com SAP e Excel no geral."
-      }
-    ],
-    "courses_title": "Certificações",
-    "courses": [
-      {
-        "title": "Claude 101 — Anthropic",
-        "description": "Projects, Artifacts, Skills, Connectors e Research Mode"
-      },
-      {
-        "title": "Claude Code 101 — Anthropic",
-        "description": "Instalação, configuração e o fluxo Explore-Plan-Code-Commit"
-      },
-      {
-        "title": "Building with the Claude API — Anthropic",
-        "description": "Prompt engineering, tool use, RAG, streaming e arquiteturas em produção"
-      },
-      {
-        "title": "Python — FIAP Nano",
-        "description": "Sintaxe, estruturas de controle, POO e web com Flask e Django"
-      },
-      {
-        "title": "AWS Cloud Practitioner Essentials",
-        "description": "Fundamentos de cloud com foco em dados: S3, Athena, Glue, redes e custos"
-      },
-      {
-        "title": "UX Design — FIAP Nano",
-        "description": "Usabilidade, arquitetura da informação e design thinking"
-      },
-      {
-        "title": "Python com Orientação a Objetos — Alura",
-        "description": "Classes, objetos, herança e polimorfismo"
-      },
-      {
-        "title": "UiPath Avançado — Practia",
-        "description": "Automações de RPA com foco em valor de negócio"
-      },
-      {
-        "title": "Excel (básico ao intermediário)",
-        "description": "PROCV, PROCH, PROCX e análise de dados"
-      }
-    ],
-    "hardskills_title": "Hard Skills",
-    "hardskills": [
-      "Linguagens: Python, SQL, VBA, JavaScript",
-      "Ferramentas e Visualização: Excel (avançado), Power BI, Looker Studio",
-      "Automação e RPA: UiPath, scripts em Python para tarefas operacionais",
-      "Banco de Dados: MySQL, PostgreSQL",
-      "Desenvolvimento: React, Spring Boot"
-    ],
-    "softskills_title": "Soft Skills",
-    "softskills": [
-      "Trabalho em equipe",
-      "Comunicação eficaz",
-      "Resolução de problemas",
-      "Organização",
-      "Planejamento",
-      "Adaptabilidade",
-      "Proatividade",
-      "Pensamento crítico",
-      "Liderança",
-      "Criatividade",
-      "Gestão de tempo",
-      "Atenção aos detalhes",
-      "Foco em resultados",
-      "Colaboração"
-    ],
-    "languages_title": "Idiomas",
-    "languages": [
-      "Inglês — Avançado"
     ]
   },
-  "awards": {
-    "subtitle": "Conquistas e reconhecimentos ao longo da minha jornada na tecnologia",
-    "footer_text": "Interessado em trabalhar juntos?",
-    "cta_btn": "Entre em contato",
-    "items": [
+  "path": {
+    "title": "Trajetória",
+    "experience": "Experiências",
+    "current": "Atual",
+    "education": "Formação",
+    "hardSkills": "Hard skills",
+    "softSkills": "Soft skills",
+    "certifications": "Certificações",
+    "languages": "Idiomas",
+    "educationItem": {
+      "degree": "Sistemas de Informação",
+      "school": "FIAP",
+      "period": "Fev 2023 a Dez 2026",
+      "status": "Concluído"
+    },
+    "languageItems": [
+      "Inglês avançado"
+    ],
+    "soft": [
       {
-        "num": "01",
-        "title": "FIAP Next 2024",
-        "highlight": "Top 1",
-        "description": "Fiquei em primeiro lugar no FIAP Next 2024, com o prêmio de melhor trabalho. Meu grupo foi reconhecido pelo desenvolvimento do projeto Innovate IT, uma solução de gestão para micro e pequenas empresas, focada em usabilidade e eficiência."
+        "title": "Adaptabilidade",
+        "proof": "Passei por dados, CRO e design antes de chegar no front-end do design system."
       },
       {
-        "num": "02",
-        "title": "GlobalSolution 2024/1",
-        "highlight": "Vencedor",
-        "description": "Ganhei o prêmio GlobalSolution 2024/1 com o projeto Ocean Sense, que foca na criação de soluções inovadoras para o monitoramento e proteção dos oceanos. Esse prêmio reconheceu minha contribuição para a preservação ambiental, aplicando tecnologia para resolver problemas globais relacionados ao meio ambiente."
+        "title": "Autonomia",
+        "proof": "O Mondrian Charts nasceu de uma lacuna que ninguém tinha pedido pra resolver."
       },
       {
-        "num": "03",
-        "title": "FIAP Next 2025",
-        "highlight": "Top 3",
-        "description": "Fiquei em terceiro lugar no FIAP Next 2025, sendo reconhecido como um dos melhores projetos da competição. Meu grupo se destacou com o desenvolvimento do Nexus, um ecossistema de aprendizado e comunidade gamificada para estudantes de tecnologia, focado na unificação de ferramentas e no engajamento através de inteligência artificial."
+        "title": "Ponte entre design, dados e negócio",
+        "proof": "Passei pelos três lados."
       },
       {
-        "num": "04",
-        "title": "GlobalSolution 2025/2",
-        "highlight": "Vencedor",
-        "description": "Premiado com o projeto NeuroBalance, um app B2B que combate o burnout usando IA e sensores. Inovação técnica (acelerômetro), IA humanizada (Gemini) e privacidade anônima."
-      },
-      {
-        "num": "05",
-        "title": "Prêmio Destaque em Inovação Claro 2026.1",
-        "highlight": "Vencedor",
-        "description": "Reconhecimento interno concedido pela Claro Brasil pelo desenvolvimento do Monitor de Lojas, solução em Python que automatizou o monitoramento de aplicativos não autorizados nas lojas digitais. O projeto reduziu o tempo do processo de 5 horas para 15 minutos e triplicou a taxa de detecção de apps indevidos no primeiro mês de uso, gerando impacto direto na governança de aplicativos da companhia."
+        "title": "Resolução de problemas",
+        "proof": "5h viraram 15min."
       }
     ]
+  },
+  "experience": {
+    "claro-pleno": {
+      "role": "Desenvolvedor Pleno",
+      "team": "Design & CX Digital, Squad Mondrian",
+      "period": "Nov 2026 a atualmente",
+      "description": "Desenvolvimento front-end no time responsável pelo Mondrian, o design system da Claro. Criei o Mondrian Charts, biblioteca de gráficos que completa o sistema, e o Mondrian Dash, dashboard interativa feita com ela. Também participo da evolução do portal do Mondrian, pra que qualquer pessoa entenda o que é, quem somos e por que usar."
+    },
+    "claro-estagio": {
+      "role": "Estagiário no CCoE (job rotation)",
+      "team": "",
+      "period": "Ago 2025 a Nov 2026",
+      "description": "Rotação por áreas do digital, de dados a design. Criei o Monitor de Lojas, premiado internamente, e o Mondrian Charts, que levou à efetivação."
+    },
+    "csn": {
+      "role": "Estagiário em Desenvolvimento RPA",
+      "team": "",
+      "period": "Fev 2025 a Jul 2025",
+      "description": "Automações com UiPath integradas a SAP e Excel."
+    }
+  },
+  "skills": {
+    "frontend": "Front-end",
+    "designSystems": "Design systems e dataviz",
+    "backend": "Back-end e dados",
+    "product": "Produto e analytics",
+    "ai": "IA",
+    "automation": "Automação"
+  },
+  "awards": {
+    "title": "Reconhecimentos",
+    "items": {
+      "fiap-next-2026": {
+        "title": "FIAP Next 2026",
+        "badge": "1º lugar",
+        "text": "SusPredict, plataforma que transforma dados públicos do DATASUS em decisão pra gestores de saúde."
+      },
+      "claro-inovacao-2026": {
+        "title": "Prêmio Destaque em Inovação Claro 2026.1",
+        "badge": "Vencedor",
+        "text": "Pelo Monitor de Lojas, que reduziu o processo de 5h pra 15min e triplicou a detecção de apps indevidos."
+      },
+      "google-ambassador-2026": {
+        "title": "Google Student Ambassador 2026",
+        "badge": "Selecionado",
+        "text": "Embaixador do Google na FIAP, levando o Gemini pra comunidade do campus."
+      },
+      "global-solution-2025": {
+        "title": "Global Solution 2025/2",
+        "badge": "Melhor Proposta",
+        "text": "NeuroBalance, app B2B contra o burnout, eleito Melhor Proposta de Solução da turma."
+      },
+      "fiap-next-2025": {
+        "title": "FIAP Next 2025",
+        "badge": "Top 3",
+        "text": "Nexus, ecossistema gamificado de aprendizado e comunidade pra estudantes de tecnologia."
+      },
+      "global-solution-2024": {
+        "title": "Global Solution 2024/1",
+        "badge": "Vencedor",
+        "text": "OceanSense, site de denúncias anônimas de poluição ambiental."
+      },
+      "fiap-next-2024": {
+        "title": "FIAP Next 2024",
+        "badge": "Top 1",
+        "text": "Innovate IT, ERP para a empresa fictícia GTX Tecnologia, em desafio da Delfia."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contato",
+    "heading": "Bora construir algo junto?",
+    "email": "E-mail",
+    "cv": "Currículo",
+    "cvValue": "Baixar PDF"
+  },
+  "footer": {
+    "built": "Feito com Vite, React e TypeScript"
   }
 }

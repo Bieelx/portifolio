@@ -1,0 +1,58 @@
+/* Tokens do site. Tudo que é cor, tipo, espaço, raio ou curva de movimento sai daqui. */
+:root {
+  /* tipo */
+  --font-sans: 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.5rem, 2.6vw, 2rem);
+  --text-2xl: clamp(2rem, 4.4vw, 3.25rem);
+  --text-hero: clamp(2.5rem, 6.4vw, 5rem);
+
+  /* espaço (base 8) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 32px;
+  --space-6: 48px;
+  --space-7: 64px;
+  --space-8: 96px;
+  --space-9: 144px;
+
+  /* raio */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  /* movimento */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* layout */
+  --page: 1120px;
+  --margin: clamp(20px, 5vw, 48px);
+  --nav-h: 72px;
+
+  /* cor: tema claro */
+  color-scheme: light;
+  --bg: #fafaf9;
+  --surface: #f0f0ee;
+  --ink: #111112;
+  --muted: #73737a;
+  --line: rgba(17, 17, 18, 0.09);
+  /* brilho atrás do baralho de cases no hero: única cor do site */
+  --glow: conic-gradient(from 0deg, #ff9a6b, #ffd879, #86d0ff, #b9a3ff, #ff9a6b);
+  --glow-opacity: 0.42;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0b0b0c;
+  --surface: #17171a;
+  --ink: #ededee;
+  --muted: #8d8d95;
+  --line: rgba(237, 237, 238, 0.11);
+  --glow-opacity: 0.3;
+}

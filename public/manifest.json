@@ -1,26 +1,14 @@
 {
   "short_name": "Gabriel Araujo",
-  "name": "Gabriel Araujo — Fullstack Developer, Data & AI",
-  "description": "Portfólio de Gabriel Araujo (bieelx): desenvolvedor fullstack e analista de dados.",
+  "name": "Gabriel Araujo · Desenvolvedor fullstack",
+  "description": "Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA.",
   "icons": [
-    {
-      "src": "logo.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
-    },
-    {
-      "src": "logo192.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "logo512.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    }
+    { "src": "logo.ico", "sizes": "64x64 32x32 24x24 16x16", "type": "image/x-icon" },
+    { "src": "logo192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "logo512.png", "type": "image/png", "sizes": "512x512" }
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#0F0F10",
-  "background_color": "#0F0F10"
+  "theme_color": "#F4F3EF",
+  "background_color": "#F4F3EF"
 }

@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "title": "Gabriel Araujo · Fullstack developer"
+  },
+  "nav": {
+    "work": "Work",
+    "about": "About",
+    "path": "Path",
+    "contact": "Contact",
+    "theme": "Switch between light and dark theme",
+    "lang": "Switch language to Portuguese"
+  },
+  "hero": {
+    "status": "Mid-level Developer · Design & Digital CX, Claro",
+    "tagline": "Fullstack developer building design systems, products and AI tools.",
+    "cta": "See work",
+    "cv": "Download résumé",
+    "lead": "Fullstack developer building",
+    "rotating": [
+      "design systems.",
+      "products.",
+      "AI tools."
+    ]
+  },
+  "stats": [
+    {
+      "value": "5",
+      "label": "awards at FIAP"
+    },
+    {
+      "value": "7",
+      "label": "awards and selections in total"
+    },
+    {
+      "value": "15",
+      "label": "components in the design system"
+    }
+  ],
+  "work": {
+    "title": "Work",
+    "others": "Other projects",
+    "where": "Where",
+    "year": "Year",
+    "stack": "Stack",
+    "status": "Status",
+    "links": "Links",
+    "internal": "Internal project",
+    "private": "Private repository",
+    "back": "Work",
+    "built": "What I built",
+    "gallery": "Gallery",
+    "next": "Next case",
+    "viewCase": "View case"
+  },
+  "projects": {
+    "mondrian-charts": {
+      "title": "Mondrian Charts + Mondrian Dash",
+      "summary": "A charting library that completes Mondrian, Claro's design system, which had no data visualization components. On top of it I built Mondrian Dash, an interactive and fully customizable dashboard.",
+      "body": "Mondrian covers buttons, forms and navigation, but any team that needed a chart ended up leaving the design system. Mondrian Charts fixes that with fifteen Mdn* components that follow the same conventions as the system: classes in the mdn-Block-element--modifier pattern and dedicated tokens derived from the theme colors.\n\nThe charting engine (Apache ECharts) sits behind an internal layer, so whoever uses the library never depends on it directly. The library consumes the official Mondrian packages as dependencies and runs fully offline, with no CDN.\n\nMondrian Dash is the first product built with it: a dashboard with a built-in table where everything is configurable. The first version serves the Design & CX team itself, and the goal is to turn it into a product for other teams.",
+      "features": [
+        "15 chart components following the Mondrian standard",
+        "Isolated engine: ECharts can be swapped without breaking consumers",
+        "Chart tokens derived from theme tokens, with theme support",
+        "Runs offline, no CDN, consuming the Mondrian packages as peer dependencies",
+        "Mondrian Dash: interactive dashboard with a built-in table, fully customizable"
+      ]
+    },
+    "suspredict": {
+      "title": "SusPredict",
+      "badge": "1st place · FIAP Next 2026",
+      "summary": "A web platform that turns public DATASUS data into operational decisions for health managers: pick the dataset, the city and the period, and get a dashboard that answers \"what needs action today\".",
+      "body": "A web platform that turns public DATASUS data into operational decisions for health managers. The user picks the dataset (SIM, SIH, SINASC, SINAN, SIA), the city and the period. The system downloads the data, processes it and delivers a dashboard that answers \"what needs action today\", not just descriptive BI.\n\nMy role was the bridge between design and data. On the design side, I created the UX and the design system (tokens, typography, components), the wireframes and the screen by screen redesign: Overview, Supply Shortage, Alert Center, ETP Generator and the level 2 analyses. On the front end, I built the screens in React, including data handling and modeling on the client (formatting, aggregation and preparation for charts and KPIs). I also built the DATASUS scraper in Python with PySUS, which downloads the microdata, filters by city (IBGE code) and exports it to the pipeline.\n\nFIAP 2026 capstone, a startup project by a group of 5. Winner of FIAP Next 2026.",
+      "features": [
+        "Product UX and a custom design system (tokens, typography, components)",
+        "Screen by screen redesign: Overview, Supply Shortage, Alert Center, ETP Generator and level 2 analyses",
+        "React front end with client-side data handling and modeling for charts and KPIs",
+        "DATASUS scraper in Python with PySUS: downloads microdata, filters by city (IBGE) and exports to the pipeline",
+        "Actionable product: answers \"what needs action today\", not just descriptive BI"
+      ]
+    },
+    "monitor-de-lojas": {
+      "title": "Monitor de Lojas",
+      "badge": "Claro Innovation Highlight 2026.1",
+      "summary": "A tool that automated the monitoring of unauthorized apps using the Claro brand on the App Store and Google Play.",
+      "body": "The process was manual and took about 5 hours. It started as a Python script and grew into a small desktop tool with a graphical interface, with executables for Mac and Windows.\n\nIt scrapes both stores, filters out the official apps, saves the suspicious ones as JSON on SharePoint and shows everything in a table with search history. The time dropped to 15 minutes and the detection rate of improper apps tripled in the first month.\n\nBuilt as a pair with Giulia Fukunari, at Digital Management, and recognized with the Claro Innovation Highlight Award 2026.1.",
+      "features": [
+        "App Store and Google Play scraping, with automatic filtering of official apps",
+        "Graphical interface with a results table and search history",
+        "Executables for Mac and Windows",
+        "Suspicious apps saved as JSON on the team's SharePoint",
+        "From 5h to 15min, with detection tripled in the first month"
+      ]
+    },
+    "blacktrunk": {
+      "title": "BlackTrunk",
+      "summary": "A fitness and powerlifting apparel store, migrated from Wix to Shopify Hydrogen for better performance and a visual identity aligned with the brand.",
+      "body": "A fitness and powerlifting apparel store, migrated from Wix to Shopify Hydrogen for better performance and a visual identity aligned with the brand.\n\nThe homepage has a hero carousel, best sellers and an \"exclusives\" area, where t-shirts are unlocked when the customer hits personal records on bench press or squat. The product page has a gallery, variant selection and a side cart with recommendations and coupons. One of the main challenges was building a leaderboard of the heaviest lifts by customers, reinforcing the community side of the brand.\n\nI also owned the design system, connected Supabase as the database and ran security tests before launch.",
+      "features": [
+        "Homepage with carousel, best sellers and \"exclusives\" unlocked by personal records",
+        "Product page with gallery, variants and a side cart with recommendations and coupons",
+        "Leaderboard of the heaviest lifts by customers",
+        "Design system and brand visual identity",
+        "Supabase as the database",
+        "Security tests before launch"
+      ]
+    },
+    "neurobalance": {
+      "title": "NeuroBalance",
+      "badge": "Best Solution Proposal · Global Solution 2025/2",
+      "summary": "B2B mobile app for mental health monitoring and burnout prevention.",
+      "body": "A React Native mobile app focused on corporate wellbeing and burnout prevention. It uses AI and device sensors to monitor signs of stress, with multimodal check-ins (voice and text), sentiment analysis via Gemini and guided breathing exercises. It includes anonymous dashboards for team management, promoting a healthier workplace.\n\nTeam: Gabriel Araujo, Mikael Palmeira and Vinicius Mascarenhas, advised by Fabio H. Pimentel and Lucas Ribeiro Mata.",
+      "features": [
+        "Daily check-in with AI sentiment analysis (Gemini)",
+        "Real-time physical agitation sensor (accelerometer)",
+        "Guided breathing exercises (4-7-8 technique)",
+        "Team dashboard with anonymized data for managers",
+        "Simulated wearable integration (Apple Watch and Garmin)"
+      ]
+    },
+    "nexus": {
+      "title": "Nexus",
+      "badge": "Top 3 · FIAP Next 2025",
+      "summary": "A unified mobile ecosystem for tech education, combining courses, a real-time community and AI.",
+      "body": "Nexus solves the fragmentation of technical learning tools by unifying learning, collaboration and competition in a single mobile app. The platform brings together a dynamic course system (LMS), a real-time Q&A forum, ideal for events like CTFs, and a competitive gamification layer. It also has a built-in AI assistant for hands-on cybersecurity analysis.",
+      "features": [
+        "Course platform with dynamic Markdown content",
+        "Real-time forum and chat with multiple channels",
+        "Gamification with a smart quiz and a competitive global ranking",
+        "Visual progress tracking on a timeline",
+        "Built-in AI assistant (Gemini) for cybersecurity analysis"
+      ]
+    },
+    "innovate-it": {
+      "title": "Innovate IT (ERP GTX)",
+      "badge": "Winner · FIAP Next 2024",
+      "summary": "An ERP system for GTX Tecnologia, a fictional company from a challenge proposed by Delfia at FIAP Next 2024.",
+      "body": "An ERP system for GTX Tecnologia, a fictional company from a challenge proposed by Delfia at FIAP Next 2024. It covers financial control with reports, management of customers, suppliers and employees, inventory and orders, with authentication via Spring Security.\n\nI worked on the React front end and on the integration with the back end. Winning project of FIAP Next 2024.",
+      "features": [
+        "Financial control with reports",
+        "Management of customers, suppliers and employees",
+        "Inventory and orders",
+        "Authentication via Spring Security"
+      ]
+    },
+    "oceansense": {
+      "title": "OceanSense",
+      "badge": "Winner · Global Solution 2024/1",
+      "summary": "A website to report environmental pollution anonymously, quickly and safely.",
+      "body": "A website to report environmental pollution anonymously, quickly and safely. I was the front-end developer on a team of four.\n\nAs a next step, we proposed AI microchips to monitor water temperature and pH. Winner of Global Solution 2024/1.",
+      "features": [
+        "Anonymous reporting of environmental pollution",
+        "A quick and safe flow for whoever reports",
+        "Proposed evolution with AI microchips to monitor water temperature and pH"
+      ]
+    }
+  },
+  "about": {
+    "title": "About",
+    "photoAlt": "Portrait of Gabriel Araujo",
+    "text": [
+      "I'm Gabriel, a fullstack developer with a degree in Information Systems from FIAP. Today I'm a Mid-level Developer at Claro, on the Design & Digital CX team, inside the Mondrian Squad, which owns the company's design system.",
+      "What I like most is building: interfaces, components and tools that people actually use. That was the case with Mondrian Charts, which brought charts to Claro's design system, and with SusPredict, which took first place at FIAP Next 2026.",
+      "Outside of work I keep shipping personal projects and use AI every day to go further and faster. The rest of the routine is coffee, training and games."
+    ],
+    "areas": [
+      {
+        "title": "Front end and Design Systems",
+        "desc": "React, TypeScript, components, tokens and accessibility"
+      },
+      {
+        "title": "Fullstack and Data",
+        "desc": "Python, SQL, Node.js, Supabase and data pipelines"
+      },
+      {
+        "title": "AI and Product",
+        "desc": "AI applied to product, automation, CRO and A/B testing"
+      }
+    ]
+  },
+  "path": {
+    "title": "Path",
+    "experience": "Experience",
+    "current": "Current",
+    "education": "Education",
+    "hardSkills": "Hard skills",
+    "softSkills": "Soft skills",
+    "certifications": "Certifications",
+    "languages": "Languages",
+    "educationItem": {
+      "degree": "Information Systems",
+      "school": "FIAP",
+      "period": "Feb 2023 to Dec 2026",
+      "status": "Completed"
+    },
+    "languageItems": [
+      "Portuguese (native)",
+      "English (advanced)"
+    ],
+    "soft": [
+      {
+        "title": "Adaptability",
+        "proof": "I went through data, CRO and design before landing on the design system's front end."
+      },
+      {
+        "title": "Autonomy",
+        "proof": "Mondrian Charts came from a gap nobody had asked me to solve."
+      },
+      {
+        "title": "Bridge between design, data and business",
+        "proof": "I've worked on all three sides."
+      },
+      {
+        "title": "Problem solving",
+        "proof": "5h became 15min."
+      }
+    ]
+  },
+  "experience": {
+    "claro-pleno": {
+      "role": "Mid-level Developer",
+      "team": "Design & Digital CX, Mondrian Squad",
+      "period": "Nov 2026 to present",
+      "description": "Front-end development on the team responsible for Mondrian, Claro's design system. I created Mondrian Charts, the charting library that completes the system, and Mondrian Dash, an interactive dashboard built with it. I also take part in evolving the Mondrian portal, so anyone can understand what it is, who we are and why to use it."
+    },
+    "claro-estagio": {
+      "role": "Intern at the CCoE (job rotation)",
+      "team": "",
+      "period": "Aug 2025 to Nov 2026",
+      "description": "Rotation across digital areas, from data to design. I created Monitor de Lojas, awarded internally, and Mondrian Charts, which led to the full-time offer."
+    },
+    "csn": {
+      "role": "RPA Development Intern",
+      "team": "",
+      "period": "Feb 2025 to Jul 2025",
+      "description": "Automations with UiPath integrated with SAP and Excel."
+    }
+  },
+  "skills": {
+    "frontend": "Front end",
+    "designSystems": "Design systems and dataviz",
+    "backend": "Back end and data",
+    "product": "Product and analytics",
+    "ai": "AI",
+    "automation": "Automation"
+  },
+  "awards": {
+    "title": "Recognition",
+    "items": {
+      "fiap-next-2026": {
+        "title": "FIAP Next 2026",
+        "badge": "1st place",
+        "text": "SusPredict, a platform that turns public DATASUS data into decisions for health managers."
+      },
+      "claro-inovacao-2026": {
+        "title": "Claro Innovation Highlight Award 2026.1",
+        "badge": "Winner",
+        "text": "For Monitor de Lojas, which cut the process from 5h to 15min and tripled the detection of improper apps."
+      },
+      "google-ambassador-2026": {
+        "title": "Google Student Ambassador 2026",
+        "badge": "Selected",
+        "text": "Google ambassador at FIAP, bringing Gemini to the campus community."
+      },
+      "global-solution-2025": {
+        "title": "Global Solution 2025/2",
+        "badge": "Best Proposal",
+        "text": "NeuroBalance, a B2B app against burnout, voted Best Solution Proposal of the class."
+      },
+      "fiap-next-2025": {
+        "title": "FIAP Next 2025",
+        "badge": "Top 3",
+        "text": "Nexus, a gamified learning and community ecosystem for tech students."
+      },
+      "global-solution-2024": {
+        "title": "Global Solution 2024/1",
+        "badge": "Winner",
+        "text": "OceanSense, a website for anonymous reports of environmental pollution."
+      },
+      "fiap-next-2024": {
+        "title": "FIAP Next 2024",
+        "badge": "Top 1",
+        "text": "Innovate IT, an ERP for the fictional company GTX Tecnologia, in a challenge by Delfia."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "heading": "Let's build something together?",
+    "email": "Email",
+    "cv": "Résumé",
+    "cvValue": "Download PDF"
+  },
+  "footer": {
+    "built": "Built with Vite, React and TypeScript"
+  },
+  "skillItems": {
+    "designSystems": "Componentization, tokens, theming, Apache ECharts"
+  }
+}
