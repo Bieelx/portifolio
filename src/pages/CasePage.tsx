@@ -87,13 +87,21 @@ export default function CasePage() {
       </div>
 
       {gallery.length > 0 && (
-        <section className={s.gallery}>
+        <section className={s.gallery} data-mobile={project.mobile}>
           <h2 className="muted small">{t('work.gallery')}</h2>
           <div>
             {gallery.map((src, i) => (
               <Reveal key={src} delay={(i % 2) * 0.1}>
                 <a href={src} target="_blank" rel="noopener noreferrer">
-                  <img src={src} alt={tx.gallery?.[i] ?? `${tx.title} · ${t('work.gallery')} ${i + 1}`} loading="lazy" decoding="async" />
+                  <figure>
+                    <img
+                      src={src}
+                      alt={tx.gallery?.[i] ? '' : `${tx.title} · ${t('work.gallery')} ${i + 1}`}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                    {tx.gallery?.[i] && <figcaption className="small muted">{tx.gallery[i]}</figcaption>}
+                  </figure>
                 </a>
               </Reveal>
             ))}
@@ -101,7 +109,7 @@ export default function CasePage() {
         </section>
       )}
 
-      <Link to={`/projetos/${next.slug}`} className={s.next}>
+      <Link to={`/projetos/${next.slug}/`} className={s.next}>
         <span className="muted small">{t('work.next')}</span>
         <span className={s.nextTitle}>
           {t(`projects.${next.slug}.title`)} <Arrow size={28} />

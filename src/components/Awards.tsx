@@ -26,7 +26,7 @@ export default function Awards() {
             <li key={award.id}>
               <Reveal delay={i * 0.04}>
                 {award.project ? (
-                  <Link to={`/projetos/${award.project}`} className={s.row}>
+                  <Link to={`/projetos/${award.project}/`} className={s.row}>
                     {content}
                   </Link>
                 ) : (

@@ -54,14 +54,20 @@
     "suspredict": {
       "title": "SusPredict",
       "badge": "Vencedor · FIAP Next 2026",
-      "summary": "Desenhei as telas e desenvolvi o painel em React para gestores de saúde acompanharem alertas de falta de insumos. Também criei o script que coleta dados do DATASUS por município.",
-      "body": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde. O usuário escolhe a base (SIM, SIH, SINASC, SINAN, SIA), o município e o período. O sistema baixa os dados, processa e entrega um dashboard que responde \"o que precisa de ação hoje\", não só BI descritivo.\n\nMinha atuação foi a ponte entre design e dado. No design, concebi a UX e o design system (tokens, tipografia, componentes), os wireframes e o redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e as análises de nível 2. No front-end, construí as telas em React, incluindo o tratamento e a modelagem dos dados no client (formatação, agregação e preparo para gráficos e KPIs). E desenvolvi o scraper do DATASUS em Python com PySUS, que baixa os microdados, filtra por município (código IBGE) e exporta para o pipeline.\n\nTCC 2026 na FIAP, projeto de startup em um grupo de 5 pessoas. Vencedor do FIAP Next 2026.",
+      "summary": "Criei um painel em React para gestores de saúde acompanharem a evolução de casos e identificarem quais insumos podem faltar.",
+      "body": "Quando os casos aumentam, quais itens do estoque merecem atenção primeiro? Essa pergunta orientou o desenho do SusPredict, meu projeto de conclusão de curso na FIAP com outros quatro colegas.\n\nDesenhei o caminho entre a visão geral do município, a central de alertas e a análise de cada insumo. Também desenvolvi o script em Python que coleta os dados do DATASUS e filtra os registros pelo código do município.\n\nAs telas mostram a demonstração de Campinas em maio de 2024. A série de casos é histórica e os dados de estoque são fictícios.",
       "features": [
-        "UX de produto e design system próprio (tokens, tipografia, componentes)",
-        "Redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e análises de nível 2",
-        "Front-end em React com tratamento e modelagem de dados no client para gráficos e KPIs",
-        "Scraper do DATASUS em Python com PySUS: baixa microdados, filtra por município (IBGE) e exporta para o pipeline",
-        "Produto acionável: responde \"o que precisa de ação hoje\", não só BI descritivo"
+        "Wireframes, tipografia e componentes compartilhados entre as telas",
+        "Gráficos e indicadores em React e Recharts com dados agregados por período",
+        "Coleta de microdados com PySUS e filtro por código do IBGE",
+        "Interface para preparar o rascunho do Estudo Técnico Preliminar (ETP)"
+      ],
+      "gallery": [
+        "Acesso à demonstração",
+        "Evolução dos casos em Campinas",
+        "Alertas de insumos por prioridade",
+        "Consumo e projeção de estoque",
+        "Rascunho de ETP na área de documentos"
       ]
     },
     "monitor-de-lojas": {
@@ -93,50 +99,78 @@
     "neurobalance": {
       "title": "NeuroBalance",
       "badge": "Vencedor · Global Solution 2025/2",
-      "summary": "App de bem-estar no trabalho. Cada pessoa pode registrar como se sente por voz ou texto. Gestores acompanham indicadores anônimos da equipe.",
-      "body": "Aplicativo mobile em React Native focado em bem-estar corporativo e prevenção de burnout. Usa inteligência artificial e sensores do dispositivo para monitorar sinais de estresse, com check-ins multimodais (voz e texto), análise de sentimento via Gemini e exercícios de respiração guiada. Inclui dashboards anônimos para gestão de equipes, promovendo um ambiente de trabalho mais saudável.\n\nEquipe: Gabriel Araujo, Mikael Palmeira e Vinicius Mascarenhas, com orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
+      "summary": "Desenvolvi com minha equipe um app de bem-estar no trabalho. Em um minuto, a pessoa pode contar como se sente por voz ou texto.",
+      "body": "O desafio era encaixar uma pausa na rotina de trabalho. Na tela inicial, a pessoa escolhe entre gravar um relato ou escrever. Quem prefere digitar pode selecionar um humor e acrescentar contexto.\n\nO app também oferece uma pausa para respiração guiada. Para os gestores, a proposta foi apresentar indicadores da equipe sem identificar cada pessoa.\n\nCriei o NeuroBalance com Mikael Palmeira e Vinicius Mascarenhas, sob orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
       "features": [
-        "Check-in diário com análise de sentimento via IA (Gemini)",
-        "Sensor de agitação física em tempo real (acelerômetro)",
-        "Exercícios de respiração guiada (técnica 4-7-8)",
-        "Dashboard de equipe com dados anonimizados para gestores",
-        "Integração simulada com wearables (Apple Watch e Garmin)"
+        "Check-in por voz ou texto com análise de sentimento pelo Gemini",
+        "Histórico de participação com dias consecutivos e registros do mês",
+        "Exercício de respiração guiada de um minuto",
+        "Visão da equipe com indicadores anônimos"
+      ],
+      "gallery": [
+        "Boas-vindas e acesso",
+        "Resumo do dia",
+        "Check-in por voz",
+        "Humor e relato por texto",
+        "Respiração guiada"
       ]
     },
     "nexus": {
       "title": "Nexus",
       "badge": "Entre os 3 melhores · FIAP Next 2025",
-      "summary": "Ecossistema móvel unificado para ensino de tecnologia, combinando cursos, comunidade em tempo real e IA.",
-      "body": "O Nexus resolve a fragmentação das ferramentas de ensino técnico ao unificar aprendizado, colaboração e competição em um único aplicativo móvel. A plataforma integra um sistema de cursos dinâmicos (LMS), um fórum de perguntas e respostas em tempo real, ideal para eventos como CTFs, e uma camada de gamificação competitiva. Também conta com uma assistente de IA integrada para análise prática de cibersegurança.",
+      "summary": "Ajudei a criar um app em Flutter para estudar segurança digital, testar conhecimentos e tirar dúvidas com outros estudantes.",
+      "body": "No Nexus, o estudante escolhe um curso pelo tema e pelo nível de dificuldade. Pode começar por segurança de contas, avançar para inteligência artificial ou aprender a reconhecer tentativas de phishing.\n\nO Desafio Rápido reúne dez perguntas e dá pontos por acerto. A comunidade e a assistente Lua oferecem dois caminhos para tirar dúvidas durante o estudo. A galeria usa os cursos de exemplo do projeto.",
       "features": [
-        "Plataforma de cursos com conteúdo dinâmico em Markdown",
-        "Fórum e chat em tempo real com múltiplos canais",
-        "Gamificação com quiz inteligente e ranking global competitivo",
-        "Acompanhamento visual de progresso na linha do tempo",
-        "Assistente de IA integrada (Gemini) para análise de cibersegurança"
+        "Catálogo de cursos por nível, com aulas em Markdown",
+        "Quiz com pontuação e ranking",
+        "Grupos de conversa em tempo real com Firebase",
+        "Assistente Lua integrada ao Gemini",
+        "Tela para consultar vazamentos de e-mail"
+      ],
+      "gallery": [
+        "Apresentação do Nexus",
+        "Acesso à conta",
+        "Catálogo de cursos",
+        "Desafio Rápido",
+        "Consulta de vazamentos"
       ]
     },
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
       "badge": "Vencedor · FIAP Next 2024",
-      "summary": "Sistema ERP para a GTX Tecnologia, empresa fictícia de um desafio proposto pela Delfia no FIAP Next 2024.",
-      "body": "Sistema ERP para a GTX Tecnologia, empresa fictícia de um desafio proposto pela Delfia no FIAP Next 2024. Cobre controle financeiro com relatórios, gestão de clientes, fornecedores e funcionários, inventário e pedidos, com autenticação via Spring Security.\n\nAtuei no front-end em React e na integração com o back-end. Projeto vencedor do FIAP Next 2024.",
+      "summary": "Desenvolvi o front-end de um sistema de gestão para a GTX Tecnologia, empresa fictícia do desafio da Delfia na FIAP.",
+      "body": "A equipe precisava reunir as despesas e os cadastros da empresa em um só lugar. No controle de gastos, cada lançamento aparece na tabela com data, descrição e valor. O total fica logo abaixo.\n\nTrabalhei nas telas em React e na integração com a API em Spring Boot. Os cadastros seguem o mesmo padrão de formulário e tabela, para que a pessoa possa consultar um registro enquanto edita outro. Os dados das capturas são fictícios.",
       "features": [
-        "Controle financeiro com relatórios",
-        "Gestão de clientes, fornecedores e funcionários",
-        "Inventário e pedidos",
-        "Autenticação via Spring Security"
+        "Controle de gastos com total e exportação para Excel",
+        "Cadastros de clientes e fornecedores com dados de contato",
+        "Lista de funcionários com cargos, salários e total da folha",
+        "Integração do login com a API protegida por Spring Security"
+      ],
+      "gallery": [
+        "Login da GTX Tecnologia",
+        "Lançamentos e total de gastos",
+        "Cadastro de clientes",
+        "Funcionários e salários",
+        "Cadastro de fornecedores"
       ]
     },
     "oceansense": {
       "title": "OceanSense",
       "badge": "Vencedor · Global Solution 2024/1",
-      "summary": "Site para denunciar casos de poluição ambiental de forma anônima, rápida e segura.",
-      "body": "Site para denunciar casos de poluição ambiental de forma anônima, rápida e segura. Fui o desenvolvedor front-end de um time de quatro pessoas.\n\nComo evolução, propusemos microchips com IA para monitorar temperatura e pH da água. Vencedor do Global Solution 2024/1.",
+      "summary": "Desenvolvi a interface de um site para registrar denúncias anônimas de poluição marinha, com local, horário, descrição e foto.",
+      "body": "Quem presencia um caso de poluição precisa de uma forma simples de registrar o que viu. No OceanSense, reuni os campos da denúncia em uma única tela, sem pedir nome ou e-mail. A pessoa pode conferir a imagem escolhida antes de continuar.\n\nO projeto também apresenta uma ideia para acompanhar temperatura e pH da água por região. O mapa e os gráficos ilustram essa proposta. A equipe não conectou sensores reais ao site.",
       "features": [
-        "Denúncia anônima de casos de poluição ambiental",
-        "Fluxo rápido e seguro para quem denuncia",
-        "Proposta de evolução com microchips com IA para monitorar temperatura e pH da água"
+        "Navegação entre a missão do projeto, as orientações e o formulário",
+        "Formulário anônimo com local, horário e observações",
+        "Seleção e prévia de uma foto no navegador",
+        "Exemplos visuais de monitoramento por região"
+      ],
+      "gallery": [
+        "Apresentação do OceanSense",
+        "Objetivos do projeto",
+        "Formulário de denúncia anônima",
+        "Proposta de monitoramento dos oceanos",
+        "Exemplos de gráficos de temperatura e pH"
       ]
     },
     "forno": {
@@ -251,7 +285,7 @@
       "fiap-next-2026": {
         "title": "FIAP Next 2026",
         "badge": "Vencedor",
-        "text": "SusPredict, plataforma que transforma dados públicos do DATASUS em decisão pra gestores de saúde."
+        "text": "SusPredict, painel que cruza dados do DATASUS com o consumo de insumos para apoiar a gestão municipal de saúde."
       },
       "claro-inovacao-2026": {
         "title": "Prêmio Destaque em Inovação Claro 2026.1",
@@ -266,22 +300,22 @@
       "global-solution-2025": {
         "title": "Global Solution 2025/2",
         "badge": "Vencedor",
-        "text": "NeuroBalance, app B2B contra o burnout, eleito Melhor Proposta de Solução da turma."
+        "text": "NeuroBalance, app de bem-estar no trabalho, recebeu o prêmio de Melhor Proposta de Solução da turma."
       },
       "fiap-next-2025": {
         "title": "FIAP Next 2025",
         "badge": "Entre os 3 melhores",
-        "text": "Nexus, ecossistema gamificado de aprendizado e comunidade pra estudantes de tecnologia."
+        "text": "Nexus, aplicativo de segurança digital com cursos, desafios e grupos de estudo."
       },
       "global-solution-2024": {
         "title": "Global Solution 2024/1",
         "badge": "Vencedor",
-        "text": "OceanSense, site de denúncias anônimas de poluição ambiental."
+        "text": "OceanSense, site para registrar denúncias anônimas de poluição marinha."
       },
       "fiap-next-2024": {
         "title": "FIAP Next 2024",
         "badge": "Vencedor",
-        "text": "Innovate IT, ERP para a empresa fictícia GTX Tecnologia, em desafio da Delfia."
+        "text": "Innovate IT, sistema de gestão para a GTX Tecnologia no desafio da Delfia."
       }
     }
   },

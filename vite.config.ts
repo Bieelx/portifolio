@@ -25,7 +25,7 @@ function casePages(): Plugin {
       for (const p of projects) {
         const { title, summary } = texts[p.slug];
         const fullTitle = `${title} · ${site.name}`;
-        const url = `${site.url}/projetos/${p.slug}`;
+        const url = `${site.url}/projetos/${p.slug}/`;
         const image = existsSync(`public/og/${p.slug}.jpg`) ? `${site.url}/og/${p.slug}.jpg` : `${site.url}/og-image.png`;
         urls.push(url);
 
@@ -38,7 +38,7 @@ function casePages(): Plugin {
         ];
         for (const [key, value] of metas) html = setMeta(html, key, value);
 
-        mkdirSync(`${OUT}/projetos/${p.slug}`, { recursive: true });
+        mkdirSync(`${OUT}/projetos/${p.slug}/`, { recursive: true });
         writeFileSync(`${OUT}/projetos/${p.slug}/index.html`, html);
       }
 

@@ -54,14 +54,20 @@
     "suspredict": {
       "title": "SusPredict",
       "badge": "Winner · FIAP Next 2026",
-      "summary": "I designed and built a React dashboard that helps healthcare managers track supply shortages. I also wrote the script that collects DATASUS data by municipality.",
-      "body": "A web platform that turns public DATASUS data into operational decisions for health managers. The user picks the dataset (SIM, SIH, SINASC, SINAN, SIA), the city and the period. The system downloads the data, processes it and delivers a dashboard that answers \"what needs action today\", not just descriptive BI.\n\nMy role was the bridge between design and data. On the design side, I created the UX and the design system (tokens, typography, components), the wireframes and the screen by screen redesign: Overview, Supply Shortage, Alert Center, ETP Generator and the level 2 analyses. On the front end, I built the screens in React, including data handling and modeling on the client (formatting, aggregation and preparation for charts and KPIs). I also built the DATASUS scraper in Python with PySUS, which downloads the microdata, filters by city (IBGE code) and exports it to the pipeline.\n\nFIAP 2026 capstone, a startup project by a group of 5. Winner of FIAP Next 2026.",
+      "summary": "I built a React dashboard that helps public health managers track case counts and spot potential supply shortages.",
+      "body": "When case counts rise, which supplies need attention first? That question shaped SusPredict, the final project I built with four classmates at FIAP.\n\nI designed the flow from the municipal overview to the alert center and individual supply forecasts. I also wrote the Python script that downloads DATASUS records and filters them by municipality code.\n\nThe screenshots show the Campinas demo for May 2024. It pairs historical case counts with simulated inventory data.",
       "features": [
-        "Product UX and a custom design system (tokens, typography, components)",
-        "Screen by screen redesign: Overview, Supply Shortage, Alert Center, ETP Generator and level 2 analyses",
-        "React front end with client-side data handling and modeling for charts and KPIs",
-        "DATASUS scraper in Python with PySUS: downloads microdata, filters by city (IBGE) and exports to the pipeline",
-        "Actionable product: answers \"what needs action today\", not just descriptive BI"
+        "Wireframes, typography and shared interface components",
+        "React and Recharts visualizations with data grouped by time period",
+        "Microdata collection with PySUS and filtering by IBGE municipality code",
+        "Interface for drafting a preliminary technical study (ETP)"
+      ],
+      "gallery": [
+        "Demo access",
+        "Case trends in Campinas",
+        "Supply alerts by priority",
+        "Consumption and stock forecasts",
+        "Draft preliminary study in Documents"
       ]
     },
     "monitor-de-lojas": {
@@ -93,50 +99,78 @@
     "neurobalance": {
       "title": "NeuroBalance",
       "badge": "Winner · Global Solution 2025/2",
-      "summary": "A workplace wellbeing app where people can check in by voice or text. Managers see anonymized team trends.",
-      "body": "A React Native mobile app focused on corporate wellbeing and burnout prevention. It uses AI and device sensors to monitor signs of stress, with multimodal check-ins (voice and text), sentiment analysis via Gemini and guided breathing exercises. It includes anonymous dashboards for team management, promoting a healthier workplace.\n\nTeam: Gabriel Araujo, Mikael Palmeira and Vinicius Mascarenhas, advised by Fabio H. Pimentel and Lucas Ribeiro Mata.",
+      "summary": "My team and I built a workplace wellbeing app where people can check in by voice or text in one minute.",
+      "body": "The challenge was to fit a short break into the workday. From the home screen, people can record a voice note or type. Those who prefer typing can pick a mood and add context.\n\nThe app also offers a guided breathing break. For managers, we designed a team overview that keeps individual identities private.\n\nI built NeuroBalance with Mikael Palmeira and Vinicius Mascarenhas, under the guidance of Fabio H. Pimentel and Lucas Ribeiro Mata.",
       "features": [
-        "Daily check-in with AI sentiment analysis (Gemini)",
-        "Real-time physical agitation sensor (accelerometer)",
-        "Guided breathing exercises (4-7-8 technique)",
-        "Team dashboard with anonymized data for managers",
-        "Simulated wearable integration (Apple Watch and Garmin)"
+        "Voice and text check-ins with sentiment analysis using Gemini",
+        "Activity history with streaks and monthly check-in counts",
+        "One-minute guided breathing exercise",
+        "Anonymous team indicators"
+      ],
+      "gallery": [
+        "Welcome and sign-in",
+        "Daily overview",
+        "Voice check-in",
+        "Mood and text entry",
+        "Guided breathing"
       ]
     },
     "nexus": {
       "title": "Nexus",
       "badge": "Top 3 · FIAP Next 2025",
-      "summary": "A unified mobile ecosystem for tech education, combining courses, a real-time community and AI.",
-      "body": "Nexus solves the fragmentation of technical learning tools by unifying learning, collaboration and competition in a single mobile app. The platform brings together a dynamic course system (LMS), a real-time Q&A forum, ideal for events like CTFs, and a competitive gamification layer. It also has a built-in AI assistant for hands-on cybersecurity analysis.",
+      "summary": "I helped build a Flutter app where students learn digital security, test their knowledge and ask classmates for help.",
+      "body": "Students choose courses by topic and difficulty. They can start with account security, explore artificial intelligence or learn to recognize phishing attempts.\n\nThe Quick Challenge awards points for correct answers across ten questions. Students can discuss questions with their peers or ask Lua, the in-app assistant. The gallery shows sample courses from the project.",
       "features": [
-        "Course platform with dynamic Markdown content",
-        "Real-time forum and chat with multiple channels",
-        "Gamification with a smart quiz and a competitive global ranking",
-        "Visual progress tracking on a timeline",
-        "Built-in AI assistant (Gemini) for cybersecurity analysis"
+        "Course catalog by level with Markdown lessons",
+        "Quiz with scoring and a leaderboard",
+        "Real-time study groups using Firebase",
+        "Lua assistant powered by Gemini",
+        "Email breach lookup screen"
+      ],
+      "gallery": [
+        "Nexus welcome screen",
+        "Account sign-in",
+        "Course catalog",
+        "Quick Challenge",
+        "Breach lookup"
       ]
     },
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
       "badge": "Winner · FIAP Next 2024",
-      "summary": "An ERP system for GTX Tecnologia, a fictional company from a challenge proposed by Delfia at FIAP Next 2024.",
-      "body": "An ERP system for GTX Tecnologia, a fictional company from a challenge proposed by Delfia at FIAP Next 2024. It covers financial control with reports, management of customers, suppliers and employees, inventory and orders, with authentication via Spring Security.\n\nI worked on the React front end and on the integration with the back end. Winning project of FIAP Next 2024.",
+      "summary": "I developed the front end of a management system for GTX Tecnologia, a fictional company in Delfia’s FIAP challenge.",
+      "body": "The team needed one place to manage company expenses and records. The expense screen lists the date, description and amount of each entry, with a running total below.\n\nI worked on the React screens and their integration with a Spring Boot API. Each directory pairs a form with a table so users can consult existing records while editing. The screenshots use fictional data.",
       "features": [
-        "Financial control with reports",
-        "Management of customers, suppliers and employees",
-        "Inventory and orders",
-        "Authentication via Spring Security"
+        "Expense tracking with totals and Excel export",
+        "Customer and supplier records with contact details",
+        "Employee directory with roles, salaries and payroll totals",
+        "Sign-in integration with a Spring Security API"
+      ],
+      "gallery": [
+        "GTX Tecnologia sign-in",
+        "Expenses and total spending",
+        "Customer records",
+        "Employees and salaries",
+        "Supplier records"
       ]
     },
     "oceansense": {
       "title": "OceanSense",
       "badge": "Winner · Global Solution 2024/1",
-      "summary": "A website to report environmental pollution anonymously, quickly and safely.",
-      "body": "A website to report environmental pollution anonymously, quickly and safely. I was the front-end developer on a team of four.\n\nAs a next step, we proposed AI microchips to monitor water temperature and pH. Winner of Global Solution 2024/1.",
+      "summary": "I built the interface for reporting marine pollution anonymously with a location, time, description and photo.",
+      "body": "People who witness pollution need a simple way to document what they saw. I put the report fields on one screen without asking for a name or email address. Users can preview the selected image before continuing.\n\nThe project also proposes tracking water temperature and pH by region. The map and charts illustrate the concept. The team did not connect live sensors to the site.",
       "features": [
-        "Anonymous reporting of environmental pollution",
-        "A quick and safe flow for whoever reports",
-        "Proposed evolution with AI microchips to monitor water temperature and pH"
+        "Navigation between project goals, reporting guidance and the form",
+        "Anonymous report form with location, time and notes",
+        "Photo selection and preview in the browser",
+        "Examples of regional monitoring"
+      ],
+      "gallery": [
+        "OceanSense introduction",
+        "Project goals",
+        "Anonymous report form",
+        "Ocean monitoring proposal",
+        "Sample temperature and pH charts"
       ]
     },
     "forno": {
@@ -252,7 +286,7 @@
       "fiap-next-2026": {
         "title": "FIAP Next 2026",
         "badge": "Winner",
-        "text": "SusPredict, a platform that turns public DATASUS data into decisions for health managers."
+        "text": "SusPredict, a dashboard that pairs DATASUS records with supply usage for municipal health teams."
       },
       "claro-inovacao-2026": {
         "title": "Claro Innovation Highlight Award 2026.1",
@@ -267,22 +301,22 @@
       "global-solution-2025": {
         "title": "Global Solution 2025/2",
         "badge": "Winner",
-        "text": "NeuroBalance, a B2B app against burnout, voted Best Solution Proposal of the class."
+        "text": "NeuroBalance, a workplace wellbeing app, won Best Solution Proposal in its class."
       },
       "fiap-next-2025": {
         "title": "FIAP Next 2025",
         "badge": "Top 3",
-        "text": "Nexus, a gamified learning and community ecosystem for tech students."
+        "text": "Nexus, a digital security app with courses, challenges and study groups."
       },
       "global-solution-2024": {
         "title": "Global Solution 2024/1",
         "badge": "Winner",
-        "text": "OceanSense, a website for anonymous reports of environmental pollution."
+        "text": "OceanSense, a website for reporting marine pollution anonymously."
       },
       "fiap-next-2024": {
         "title": "FIAP Next 2024",
         "badge": "Winner",
-        "text": "Innovate IT, an ERP for the fictional company GTX Tecnologia, in a challenge by Delfia."
+        "text": "Innovate IT, a management system for GTX Tecnologia built for the Delfia challenge."
       }
     }
   },

@@ -32,7 +32,7 @@ export default function Work() {
           return (
             <li key={p.slug}>
               <Reveal delay={i % 2 ? 0.1 : 0}>
-                <Link to={`/projetos/${p.slug}`} className={s.case}>
+                <Link to={`/projetos/${p.slug}/`} className={s.case}>
                   <div className={s.media}>
                     <Cover slug={p.slug} eager={i === 0} />
                     <span className={s.go} aria-hidden="true">
@@ -62,7 +62,7 @@ export default function Work() {
             const tx = text(p.slug);
             return (
               <li key={p.slug} onMouseEnter={() => setPreview(imagesFor(p.slug)[0] ?? null)}>
-                <Link to={`/projetos/${p.slug}`} className={s.other}>
+                <Link to={`/projetos/${p.slug}/`} className={s.other}>
                   <h4>{tx.title}</h4>
                   <p className="muted small">{tx.badge}</p>
                   <span className="muted small">{p.year}</span>

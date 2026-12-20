@@ -120,7 +120,7 @@ export default function Hero() {
             onMouseLeave={() => setHovering(false)}
           >
             <span className={s.glow} aria-hidden="true" />
-            <Link to={`/projetos/${front.slug}`} className={s.project}>
+            <Link to={`/projetos/${front.slug}/`} className={s.project}>
               <motion.div className={s.deck} style={{ rotateX, rotateY }}>
                 {DECK.map((card, i) => {
                   const last = DECK.length - 1;
