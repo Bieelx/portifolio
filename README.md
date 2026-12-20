@@ -5,15 +5,13 @@
 Este repositório contém o código do meu portfólio pessoal, desenvolvido com o intuito de apresentar meus projetos, habilidades e experiências como desenvolvedor. Este é o primeiro site que criei e vou disponibilizar para o público, e é totalmente responsivo, adaptando-se tanto para desktop quanto para dispositivos móveis.
 </p>
 
-<p align="center">
-<img alt="Tela inicial" src="./src/img/projeto_final.png" width="100%">
-</p>
-
 ## 🚀 Tecnologias
 
 Este projeto foi desenvolvido utilizando as seguintes tecnologias:
-- **React**: Para a criação da estrutura e componentes dinâmicos da interface.
-- **CSS**: Para estilização e responsividade do layout.
+- **Vite + React + TypeScript**: estrutura e componentes da interface.
+- **React Router**: páginas de case em `/projetos/:slug`.
+- **CSS variables + CSS Modules**: tokens de design com tema claro e escuro.
+- **i18next**: textos em PT e EN.
 - **Figma**: Para o design da interface do usuário.
 - **Canva**: Para a criação de elementos visuais como ícones e gráficos.
 

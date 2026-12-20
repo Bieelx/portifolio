@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F4F3EF" />
+    <script>
+      // Define o tema antes da primeira pintura (evita flash).
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      } catch (e) {}
+    </script>
+
+    <title>Gabriel Araujo · Desenvolvedor fullstack</title>
+    <meta name="google-site-verification" content="BTPotBx3qanWTQl8f2O_m1GYV6fV9tJUp687KWbLyH4" />
+    <meta name="description" content="Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA. Cases, trajetória e reconhecimentos de Gabriel Araujo (bieelx)." />
+    <meta name="author" content="Gabriel Araujo" />
+    <link rel="canonical" href="https://bieelx.is-a.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Gabriel Araujo" />
+    <meta property="og:title" content="Gabriel Araujo · Desenvolvedor fullstack" />
+    <meta property="og:description" content="Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA." />
+    <meta property="og:url" content="https://bieelx.is-a.dev/" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://bieelx.is-a.dev/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gabriel Araujo · Desenvolvedor fullstack" />
+    <meta name="twitter:description" content="Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA." />
+    <meta name="twitter:image" content="https://bieelx.is-a.dev/og-image.png" />
+
+    <link rel="apple-touch-icon" href="/logo192.png" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&display=swap" rel="stylesheet" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Gabriel Araujo",
+        "alternateName": "bieelx",
+        "url": "https://bieelx.is-a.dev/",
+        "jobTitle": "Desenvolvedor Pleno",
+        "worksFor": { "@type": "Organization", "name": "Claro" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "FIAP" },
+        "knowsAbout": ["React", "TypeScript", "Design Systems", "Python", "SQL", "Artificial Intelligence"],
+        "sameAs": ["https://github.com/Bieelx", "https://www.linkedin.com/in/gabriel-deoliveira-araujo/"]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <h1>Gabriel Araujo · Desenvolvedor fullstack</h1>
+      <p>Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA. Ative o JavaScript para ver a versão completa.</p>
+      <p><a href="https://www.linkedin.com/in/gabriel-deoliveira-araujo/">LinkedIn</a> · <a href="https://github.com/Bieelx">GitHub</a></p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

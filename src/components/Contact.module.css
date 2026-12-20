@@ -1,0 +1,19 @@
+.heading {
+  max-width: 14ch;
+  margin-top: var(--space-3);
+  font-size: var(--text-hero);
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-6);
+}
+
+.list a:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
