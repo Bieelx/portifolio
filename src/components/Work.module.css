@@ -97,16 +97,18 @@
 }
 
 /* a linha sob o cursor avança; as outras recuam */
-.others:hover .other:not(:hover) {
-  opacity: 0.4;
-}
+@media (hover: hover) {
+  .others:hover .other:not(:hover) {
+    opacity: 0.4;
+  }
 
-.other:hover {
-  padding-inline: var(--space-3);
-}
+  .other:hover {
+    padding-inline: var(--space-3);
+  }
 
-.other:hover svg {
-  transform: rotate(45deg);
+  .other:hover svg {
+    transform: rotate(45deg);
+  }
 }
 
 .preview {
@@ -133,15 +135,6 @@
 @media (min-width: 760px) {
   .cases {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  /* o primeiro case ocupa a largura toda */
-  .cases > li:first-child {
-    grid-column: 1 / -1;
-  }
-
-  .cases > li:first-child :global(.cover) {
-    aspect-ratio: 21 / 9;
   }
 
   .other {

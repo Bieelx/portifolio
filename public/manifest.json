@@ -1,7 +1,7 @@
 {
   "short_name": "Gabriel Araujo",
   "name": "Gabriel Araujo · Desenvolvedor fullstack",
-  "description": "Desenvolvedor fullstack na Claro, construindo design system, produto e ferramentas com IA.",
+  "description": "Desenvolvedor fullstack. Crio lojas virtuais, aplicativos e automações, do design ao código.",
   "icons": [
     { "src": "logo.ico", "sizes": "64x64 32x32 24x24 16x16", "type": "image/x-icon" },
     { "src": "logo192.png", "type": "image/png", "sizes": "192x192" },

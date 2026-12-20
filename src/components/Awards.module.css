@@ -23,20 +23,21 @@
 }
 
 .row svg {
-  display: none;
   transition: transform 0.4s var(--ease);
 }
 
-.list:hover .row:not(:hover) {
-  opacity: 0.4;
-}
+@media (hover: hover) {
+  .list:hover .row:not(:hover) {
+    opacity: 0.4;
+  }
 
-a.row:hover {
-  padding-inline: var(--space-3);
-}
+  a.row:hover {
+    padding-inline: var(--space-3);
+  }
 
-a.row:hover svg {
-  transform: rotate(45deg);
+  a.row:hover svg {
+    transform: rotate(45deg);
+  }
 }
 
 @media (min-width: 760px) {
@@ -48,8 +49,19 @@ a.row:hover svg {
     grid-column: auto;
     grid-row: auto;
   }
+}
+
+@media (max-width: 759px) {
+  .row {
+    gap: var(--space-2);
+  }
 
   .row svg {
-    display: block;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .row :global(.chip) {
+    grid-column: 1 / -1;
   }
 }

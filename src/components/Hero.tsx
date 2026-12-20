@@ -6,10 +6,8 @@ import { site } from '../data/site';
 import { projects } from '../data/projects';
 import { imagesFor } from '../data/images';
 import photo from '../img/eu.webp';
-import { Arrow, CountUp, Reveal, Words } from './ui';
+import { Arrow, Reveal } from './ui';
 import s from './Hero.module.css';
-
-type Stat = { value: string; label: string };
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 // Baralho: os quatro primeiros cases que têm print.
@@ -35,7 +33,6 @@ function slot(pos: number, last: number) {
 export default function Hero() {
   const { t } = useTranslation();
   const reduced = !!useReducedMotion();
-  const stats = t('stats', { returnObjects: true }) as Stat[];
   const rotating = t('hero.rotating', { returnObjects: true }) as string[];
 
   const word = useCycle(rotating.length, 2600, reduced);
@@ -59,8 +56,8 @@ export default function Hero() {
   };
 
   return (
-    <header className={`container ${s.hero}`} onMouseMove={tilt} onMouseLeave={rest}>
-      <div className={s.top}>
+    <header className={s.hero} onMouseMove={tilt} onMouseLeave={rest}>
+      <div className={`container ${s.top}`}>
         <div>
           <Reveal>
             <div className={s.who}>
@@ -74,7 +71,7 @@ export default function Hero() {
             <span className="sr-only">{t('hero.tagline')}</span>
             <span aria-hidden="true">
               <span className="muted">
-                <Words text={t('hero.lead')} delay={0.15} />
+                {t('hero.lead')}
               </span>
               {/* a última parte da frase troca sozinha */}
               <motion.span className={s.rotator} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.5, duration: 0.6 }}>
@@ -93,7 +90,7 @@ export default function Hero() {
             </span>
           </p>
 
-          <Reveal delay={0.7}>
+          <Reveal delay={0.25}>
             <div className={s.actions}>
               <Link to="/#trabalho" className="btn">
                 {t('hero.cta')} <Arrow />
@@ -116,56 +113,47 @@ export default function Hero() {
             className={s.stage}
             initial={{ opacity: 0, y: 40, scale: 0.94 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            transition={{ duration: 1.1, ease: EASE, delay: 0.45 }}
+            transition={{ duration: 0.7, ease: EASE, delay: 0.2 }}
+            onFocus={() => setHovering(true)}
+            onBlur={() => setHovering(false)}
             onMouseEnter={() => setHovering(true)}
             onMouseLeave={() => setHovering(false)}
           >
             <span className={s.glow} aria-hidden="true" />
-            <motion.div className={s.deck} style={{ rotateX, rotateY }}>
-              {DECK.map((card, i) => {
-                const last = DECK.length - 1;
-                const pos = (i - top + DECK.length) % DECK.length;
-                return (
-                  <motion.div
-                    key={card.slug}
-                    className={s.card}
-                    style={{ zIndex: pos === last ? DECK.length + 1 : DECK.length - pos }}
-                    initial={false}
-                    animate={slot(pos, last)}
-                    transition={{ type: 'spring', stiffness: 170, damping: 22 }}
-                  >
-                    <img src={card.src} alt="" />
-                  </motion.div>
-                );
-              })}
-            </motion.div>
+            <Link to={`/projetos/${front.slug}`} className={s.project}>
+              <motion.div className={s.deck} style={{ rotateX, rotateY }}>
+                {DECK.map((card, i) => {
+                  const last = DECK.length - 1;
+                  const pos = (i - top + DECK.length) % DECK.length;
+                  return (
+                    <motion.div
+                      key={card.slug}
+                      className={s.card}
+                      style={{ zIndex: pos === last ? DECK.length + 1 : DECK.length - pos }}
+                      initial={false}
+                      animate={slot(pos, last)}
+                      transition={{ type: 'spring', stiffness: 170, damping: 22 }}
+                    >
+                      <img src={card.src} alt="" />
+                    </motion.div>
+                  );
+                })}
+              </motion.div>
 
-            <Link to={`/projetos/${front.slug}`} className={s.caption}>
-              <AnimatePresence mode="wait" initial={false}>
-                <motion.span key={front.slug} initial={{ y: 8, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -8, opacity: 0 }} transition={{ duration: 0.25 }}>
-                  {t(`projects.${front.slug}.title`)}
-                </motion.span>
-              </AnimatePresence>
-              <span className="muted small">
-                {t('work.viewCase')} <Arrow size={11} />
-              </span>
+              <div className={s.caption}>
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.span key={front.slug} initial={{ y: 8, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: -8, opacity: 0 }} transition={{ duration: 0.25 }}>
+                    {t(`projects.${front.slug}.title`)}
+                  </motion.span>
+                </AnimatePresence>
+                <span className="muted small">
+                  {t('work.viewCase')} <Arrow size={11} />
+                </span>
+              </div>
             </Link>
           </motion.div>
         )}
       </div>
-
-      <ul className={s.stats}>
-        {stats.map((stat, i) => (
-          <li key={stat.label}>
-            <Reveal delay={0.85 + i * 0.1}>
-              <p className={s.value}>
-                <CountUp to={Number(stat.value)} />
-              </p>
-              <p>{stat.label}</p>
-            </Reveal>
-          </li>
-        ))}
-      </ul>
     </header>
   );
 }

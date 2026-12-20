@@ -1,17 +1,17 @@
-import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
-import { animate, motion, useInView, useReducedMotion } from 'motion/react';
+import type { CSSProperties, ReactNode } from 'react';
+import { motion } from 'motion/react';
 import { imagesFor } from '../data/images';
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-// Entrada ao rolar: sobe, desfoca e assenta. Uma vez só.
+// Entrada curta ao rolar, uma vez por bloco.
 export function Reveal({ children, delay = 0, className }: { children: ReactNode; delay?: number; className?: string }) {
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 20, filter: 'blur(8px)' }}
-      whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-      viewport={{ once: true, margin: '-60px' }}
+      initial={{ opacity: 0, y: 10 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: '48px' }}
       transition={{ duration: 0.8, ease: EASE, delay }}
     >
       {children}
@@ -45,29 +45,6 @@ export function Words({ text, delay = 0 }: { text: string; delay?: number }) {
         ))}
       </motion.span>
     </>
-  );
-}
-
-// Número que conta de 0 até o valor quando entra na tela.
-export function CountUp({ to }: { to: number }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const inView = useInView(ref, { once: true });
-  const reduced = useReducedMotion();
-  useEffect(() => {
-    if (!inView || reduced) return;
-    const controls = animate(0, to, {
-      duration: 1.4,
-      ease: EASE,
-      onUpdate: (value) => {
-        if (ref.current) ref.current.textContent = String(Math.round(value));
-      },
-    });
-    return () => controls.stop();
-  }, [inView, reduced, to]);
-  return (
-    <span ref={ref} style={{ fontVariantNumeric: 'tabular-nums' }}>
-      {to}
-    </span>
   );
 }
 

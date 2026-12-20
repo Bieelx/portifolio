@@ -160,3 +160,26 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+@media (max-width: 759px) {
+  .page {
+    padding-top: var(--nav-h);
+  }
+
+  .head {
+    padding-block: var(--space-3) var(--space-4);
+  }
+
+  .summary, .tags {
+    margin-top: var(--space-3);
+  }
+
+  .content {
+    padding-block: var(--space-5);
+    overflow-wrap: anywhere;
+  }
+
+  .ext {
+    min-height: 44px;
+  }
+}

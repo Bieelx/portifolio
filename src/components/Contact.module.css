@@ -17,3 +17,18 @@
   background: var(--ink);
   color: var(--bg);
 }
+
+@media (max-width: 759px) {
+  .list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .list li:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .list a {
+    width: 100%;
+  }
+}

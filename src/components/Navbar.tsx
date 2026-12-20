@@ -1,4 +1,4 @@
-import { useEffect, useState, type MouseEvent } from 'react';
+import { useEffect, useRef, useState, type MouseEvent } from 'react';
 import { Link, useLocation } from 'react-router';
 import { motion } from 'motion/react';
 import { useTranslation } from 'react-i18next';
@@ -63,16 +63,45 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const active = useActiveSection(pathname);
   const [hovered, setHovered] = useState<string | null>(null);
+  const [open, setOpen] = useState(false);
+  const menu = useRef<HTMLButtonElement>(null);
   const highlighted = hovered ?? active;
   const lang = i18n.resolvedLanguage === 'en' ? 'en' : 'pt';
 
   return (
     <motion.header className={s.bar} initial={{ y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}>
-      <nav className={s.nav}>
-        <Link to="/" className={s.brand}>
+      <nav
+        className={s.nav}
+        onBlur={(event) => {
+          if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+        }}
+        onKeyDown={(event) => {
+          if (open && event.key === 'Escape') {
+            setOpen(false);
+            menu.current?.focus();
+          }
+        }}
+      >
+        <Link to="/" className={s.brand} onClick={() => setOpen(false)}>
           bieelx
         </Link>
-        <ul className={s.links} onMouseLeave={() => setHovered(null)}>
+        <button
+          type="button"
+          ref={menu}
+          className={s.menu}
+          aria-expanded={open}
+          aria-controls="nav-links"
+          onClick={(event) => {
+            event.currentTarget.focus();
+            setOpen(!open);
+          }}
+        >
+          Menu
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+            <path d={open ? 'M3 3l10 10M3 13L13 3' : 'M1 5h14M1 11h14'} stroke="currentColor" strokeWidth="1.5" />
+          </svg>
+        </button>
+        <ul id="nav-links" className={s.links} onClick={() => setOpen(false)} onMouseLeave={() => setHovered(null)}>
           {LINKS.map((l) => (
             <li key={l.key} onMouseEnter={() => setHovered(l.hash)}>
               <Link to={`/#${l.hash}`} aria-current={active === l.hash ? 'true' : undefined}>

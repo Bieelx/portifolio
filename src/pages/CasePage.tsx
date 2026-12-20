@@ -93,7 +93,7 @@ export default function CasePage() {
             {gallery.map((src, i) => (
               <Reveal key={src} delay={(i % 2) * 0.1}>
                 <a href={src} target="_blank" rel="noopener noreferrer">
-                  <img src={src} alt="" loading="lazy" decoding="async" />
+                  <img src={src} alt={tx.gallery?.[i] ?? `${tx.title} · ${t('work.gallery')} ${i + 1}`} loading="lazy" decoding="async" />
                 </a>
               </Reveal>
             ))}

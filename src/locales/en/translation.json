@@ -11,31 +11,17 @@
     "lang": "Switch language to Portuguese"
   },
   "hero": {
-    "status": "Mid-level Developer · Design & Digital CX, Claro",
-    "tagline": "Fullstack developer building design systems, products and AI tools.",
+    "status": "Full-stack developer",
+    "tagline": "From design to code, I build online stores, apps and automations.",
     "cta": "See work",
     "cv": "Download résumé",
-    "lead": "Fullstack developer building",
+    "lead": "From design to code, I build",
     "rotating": [
-      "design systems.",
-      "products.",
-      "AI tools."
+      "online stores.",
+      "apps.",
+      "automations."
     ]
   },
-  "stats": [
-    {
-      "value": "5",
-      "label": "awards at FIAP"
-    },
-    {
-      "value": "7",
-      "label": "awards and selections in total"
-    },
-    {
-      "value": "15",
-      "label": "components in the design system"
-    }
-  ],
   "work": {
     "title": "Work",
     "others": "Other projects",
@@ -67,8 +53,8 @@
     },
     "suspredict": {
       "title": "SusPredict",
-      "badge": "1st place · FIAP Next 2026",
-      "summary": "A web platform that turns public DATASUS data into operational decisions for health managers: pick the dataset, the city and the period, and get a dashboard that answers \"what needs action today\".",
+      "badge": "Winner · FIAP Next 2026",
+      "summary": "I designed and built a React dashboard that helps healthcare managers track supply shortages. I also wrote the script that collects DATASUS data by municipality.",
       "body": "A web platform that turns public DATASUS data into operational decisions for health managers. The user picks the dataset (SIM, SIH, SINASC, SINAN, SIA), the city and the period. The system downloads the data, processes it and delivers a dashboard that answers \"what needs action today\", not just descriptive BI.\n\nMy role was the bridge between design and data. On the design side, I created the UX and the design system (tokens, typography, components), the wireframes and the screen by screen redesign: Overview, Supply Shortage, Alert Center, ETP Generator and the level 2 analyses. On the front end, I built the screens in React, including data handling and modeling on the client (formatting, aggregation and preparation for charts and KPIs). I also built the DATASUS scraper in Python with PySUS, which downloads the microdata, filters by city (IBGE code) and exports it to the pipeline.\n\nFIAP 2026 capstone, a startup project by a group of 5. Winner of FIAP Next 2026.",
       "features": [
         "Product UX and a custom design system (tokens, typography, components)",
@@ -80,7 +66,7 @@
     },
     "monitor-de-lojas": {
       "title": "Monitor de Lojas",
-      "badge": "Claro Innovation Highlight 2026.1",
+      "badge": "Winner · Claro Innovation Highlight Award 2026.1",
       "summary": "A tool that automated the monitoring of unauthorized apps using the Claro brand on the App Store and Google Play.",
       "body": "The process was manual and took about 5 hours. It started as a Python script and grew into a small desktop tool with a graphical interface, with executables for Mac and Windows.\n\nIt scrapes both stores, filters out the official apps, saves the suspicious ones as JSON on SharePoint and shows everything in a table with search history. The time dropped to 15 minutes and the detection rate of improper apps tripled in the first month.\n\nBuilt as a pair with Giulia Fukunari, at Digital Management, and recognized with the Claro Innovation Highlight Award 2026.1.",
       "features": [
@@ -93,7 +79,7 @@
     },
     "blacktrunk": {
       "title": "BlackTrunk",
-      "summary": "A fitness and powerlifting apparel store, migrated from Wix to Shopify Hydrogen for better performance and a visual identity aligned with the brand.",
+      "summary": "I migrated BlackTrunk’s store from Wix to Shopify. I built a leaderboard and a section where athletes unlock exclusive shirts by setting personal records in the bench press or squat.",
       "body": "A fitness and powerlifting apparel store, migrated from Wix to Shopify Hydrogen for better performance and a visual identity aligned with the brand.\n\nThe homepage has a hero carousel, best sellers and an \"exclusives\" area, where t-shirts are unlocked when the customer hits personal records on bench press or squat. The product page has a gallery, variant selection and a side cart with recommendations and coupons. One of the main challenges was building a leaderboard of the heaviest lifts by customers, reinforcing the community side of the brand.\n\nI also owned the design system, connected Supabase as the database and ran security tests before launch.",
       "features": [
         "Homepage with carousel, best sellers and \"exclusives\" unlocked by personal records",
@@ -106,8 +92,8 @@
     },
     "neurobalance": {
       "title": "NeuroBalance",
-      "badge": "Best Solution Proposal · Global Solution 2025/2",
-      "summary": "B2B mobile app for mental health monitoring and burnout prevention.",
+      "badge": "Winner · Global Solution 2025/2",
+      "summary": "A workplace wellbeing app where people can check in by voice or text. Managers see anonymized team trends.",
       "body": "A React Native mobile app focused on corporate wellbeing and burnout prevention. It uses AI and device sensors to monitor signs of stress, with multimodal check-ins (voice and text), sentiment analysis via Gemini and guided breathing exercises. It includes anonymous dashboards for team management, promoting a healthier workplace.\n\nTeam: Gabriel Araujo, Mikael Palmeira and Vinicius Mascarenhas, advised by Fabio H. Pimentel and Lucas Ribeiro Mata.",
       "features": [
         "Daily check-in with AI sentiment analysis (Gemini)",
@@ -152,14 +138,31 @@
         "A quick and safe flow for whoever reports",
         "Proposed evolution with AI microchips to monitor water temperature and pH"
       ]
+    },
+    "forno": {
+      "title": "Forno",
+      "badge": "Demo project",
+      "summary": "I built a digital menu for pizzerias. Customers can combine up to three flavors, check the price and prepare an order to send via WhatsApp.",
+      "body": "How much does a pizza with two flavors cost? At Forno, the estimate updates as customers build their pizza. Choosing Margherita at R$68 and Pepperoni at R$76 brings the total for a large pizza to R$76. The menu explains the pricing rule before customers choose.\n\nI split ordering into two steps. Customers pick a size and flavors, then enter their delivery address and payment method. When paying cash, they can specify how much change they need.\n\nForno is a fictional pizzeria. This demo ends with a message preview. A restaurant can customize the branding and menu and add its WhatsApp number.",
+      "features": [
+        "Menu categories with ingredients and prices",
+        "Up to three flavors with a live price estimate",
+        "One message with the order, delivery address, payment method and change needed"
+      ],
+      "gallery": [
+        "Pizza menu with ingredients and prices",
+        "Large Margherita and Pepperoni pizza with an estimated total of R$76",
+        "Mobile delivery form with Pix payment selected",
+        "Mobile order message preview"
+      ]
     }
   },
   "about": {
     "title": "About",
     "photoAlt": "Portrait of Gabriel Araujo",
     "text": [
-      "I'm Gabriel, a fullstack developer with a degree in Information Systems from FIAP. Today I'm a Mid-level Developer at Claro, on the Design & Digital CX team, inside the Mondrian Squad, which owns the company's design system.",
-      "What I like most is building: interfaces, components and tools that people actually use. That was the case with Mondrian Charts, which brought charts to Claro's design system, and with SusPredict, which took first place at FIAP Next 2026.",
+      "I’m Gabriel, a full-stack developer with a degree in Information Systems from FIAP. I like working on a project from the first sketches through launch.",
+      "I start by learning how people will use the product. For BlackTrunk, that meant bringing gym culture into the store. For SusPredict, it meant helping healthcare managers see what needed attention first.",
       "Outside of work I keep shipping personal projects and use AI every day to go further and faster. The rest of the routine is coffee, training and games."
     ],
     "areas": [
@@ -203,15 +206,15 @@
       },
       {
         "title": "Autonomy",
-        "proof": "Mondrian Charts came from a gap nobody had asked me to solve."
+        "proof": "I spotted a gap in the design system and built a library of 15 chart components."
       },
       {
         "title": "Bridge between design, data and business",
-        "proof": "I've worked on all three sides."
+        "proof": "On SusPredict, I handled data collection, interface design and React development."
       },
       {
         "title": "Problem solving",
-        "proof": "5h became 15min."
+        "proof": "I automated the search for unauthorized apps, cutting review time from 5 hours to 15 minutes."
       }
     ]
   },
@@ -220,13 +223,13 @@
       "role": "Mid-level Developer",
       "team": "Design & Digital CX, Mondrian Squad",
       "period": "Nov 2026 to present",
-      "description": "Front-end development on the team responsible for Mondrian, Claro's design system. I created Mondrian Charts, the charting library that completes the system, and Mondrian Dash, an interactive dashboard built with it. I also take part in evolving the Mondrian portal, so anyone can understand what it is, who we are and why to use it."
+      "description": "I build UI components and write documentation for other teams. I created a chart library and a customizable dashboard."
     },
     "claro-estagio": {
       "role": "Intern at the CCoE (job rotation)",
       "team": "",
       "period": "Aug 2025 to Nov 2026",
-      "description": "Rotation across digital areas, from data to design. I created Monitor de Lojas, awarded internally, and Mondrian Charts, which led to the full-time offer."
+      "description": "I worked on data analysis, conversion optimization and design. A teammate and I built a tool to track brand misuse in app stores."
     },
     "csn": {
       "role": "RPA Development Intern",
@@ -248,7 +251,7 @@
     "items": {
       "fiap-next-2026": {
         "title": "FIAP Next 2026",
-        "badge": "1st place",
+        "badge": "Winner",
         "text": "SusPredict, a platform that turns public DATASUS data into decisions for health managers."
       },
       "claro-inovacao-2026": {
@@ -263,7 +266,7 @@
       },
       "global-solution-2025": {
         "title": "Global Solution 2025/2",
-        "badge": "Best Proposal",
+        "badge": "Winner",
         "text": "NeuroBalance, a B2B app against burnout, voted Best Solution Proposal of the class."
       },
       "fiap-next-2025": {
@@ -278,7 +281,7 @@
       },
       "fiap-next-2024": {
         "title": "FIAP Next 2024",
-        "badge": "Top 1",
+        "badge": "Winner",
         "text": "Innovate IT, an ERP for the fictional company GTX Tecnologia, in a challenge by Delfia."
       }
     }

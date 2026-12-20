@@ -298,3 +298,18 @@ button {
     transition-duration: 0.01ms !important;
   }
 }
+
+@media (max-width: 759px) {
+  .section {
+    padding-block: var(--space-5);
+  }
+
+  .section__title {
+    margin-bottom: var(--space-4);
+  }
+
+  .btn {
+    justify-content: center;
+    padding-inline: var(--space-3);
+  }
+}

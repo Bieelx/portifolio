@@ -11,31 +11,17 @@
     "lang": "Mudar idioma para inglês"
   },
   "hero": {
-    "status": "Desenvolvedor Pleno · Design & CX Digital, Claro",
-    "tagline": "Desenvolvedor fullstack construindo design system, produto e ferramentas com IA.",
+    "status": "Desenvolvedor fullstack",
+    "tagline": "Do design ao código, crio lojas virtuais, aplicativos e automações.",
     "cta": "Ver trabalhos",
     "cv": "Baixar currículo",
-    "lead": "Desenvolvedor fullstack construindo",
+    "lead": "Do design ao código, crio",
     "rotating": [
-      "design systems.",
-      "produtos.",
-      "ferramentas com IA."
+      "lojas virtuais.",
+      "aplicativos.",
+      "automações."
     ]
   },
-  "stats": [
-    {
-      "value": "5",
-      "label": "prêmios na FIAP"
-    },
-    {
-      "value": "7",
-      "label": "prêmios e seleções no total"
-    },
-    {
-      "value": "15",
-      "label": "componentes no design system"
-    }
-  ],
   "work": {
     "title": "Trabalho",
     "others": "Outros projetos",
@@ -67,8 +53,8 @@
     },
     "suspredict": {
       "title": "SusPredict",
-      "badge": "1º lugar · FIAP Next 2026",
-      "summary": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde: escolha a base, o município e o período, e receba um dashboard que responde \"o que precisa de ação hoje\".",
+      "badge": "Vencedor · FIAP Next 2026",
+      "summary": "Desenhei as telas e desenvolvi o painel em React para gestores de saúde acompanharem alertas de falta de insumos. Também criei o script que coleta dados do DATASUS por município.",
       "body": "Plataforma web que transforma dados públicos do DATASUS em decisão operacional para gestores de saúde. O usuário escolhe a base (SIM, SIH, SINASC, SINAN, SIA), o município e o período. O sistema baixa os dados, processa e entrega um dashboard que responde \"o que precisa de ação hoje\", não só BI descritivo.\n\nMinha atuação foi a ponte entre design e dado. No design, concebi a UX e o design system (tokens, tipografia, componentes), os wireframes e o redesenho tela a tela: Visão Geral, Ruptura de Insumos, Central de Alertas, Gerador de ETP e as análises de nível 2. No front-end, construí as telas em React, incluindo o tratamento e a modelagem dos dados no client (formatação, agregação e preparo para gráficos e KPIs). E desenvolvi o scraper do DATASUS em Python com PySUS, que baixa os microdados, filtra por município (código IBGE) e exporta para o pipeline.\n\nTCC 2026 na FIAP, projeto de startup em um grupo de 5 pessoas. Vencedor do FIAP Next 2026.",
       "features": [
         "UX de produto e design system próprio (tokens, tipografia, componentes)",
@@ -80,7 +66,7 @@
     },
     "monitor-de-lojas": {
       "title": "Monitor de Lojas",
-      "badge": "Destaque em Inovação Claro 2026.1",
+      "badge": "Vencedor · Prêmio Destaque em Inovação Claro 2026.1",
       "summary": "Ferramenta que automatizou o monitoramento de apps não autorizados que usam a marca Claro na App Store e no Google Play.",
       "body": "O processo era manual e levava cerca de 5 horas. Começou como um script em Python e evoluiu pra um micro software com interface gráfica, com executável pra Mac e Windows.\n\nEle faz scraping nas duas lojas, filtra os apps oficiais, salva os suspeitos em JSON no SharePoint e mostra tudo numa tabela com histórico de buscas. O tempo caiu pra 15 minutos e a taxa de detecção de apps indevidos triplicou no primeiro mês.\n\nFeito em dupla com a Giulia Fukunari, na Gestão Digital, e reconhecido com o Prêmio Destaque em Inovação Claro 2026.1.",
       "features": [
@@ -93,7 +79,7 @@
     },
     "blacktrunk": {
       "title": "BlackTrunk",
-      "summary": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.",
+      "summary": "Migrei a loja da BlackTrunk do Wix para o Shopify. Criei um ranking de atletas e uma área onde bater um recorde no supino ou agachamento libera camisetas exclusivas.",
       "body": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.\n\nA homepage tem carrossel no hero, mais vendidos e uma área \"exclusives\", onde camisetas são desbloqueadas quando o cliente bate recordes pessoais em supino ou agachamento. A página de produto conta com galeria, seleção de variantes e carrinho lateral com recomendações e cupom. Um dos principais desafios foi construir um leaderboard das maiores cargas levantadas pelos clientes, reforçando o aspecto de comunidade da marca.\n\nTambém assumi o design system, conectei o Supabase como banco de dados e realizei testes de segurança antes do lançamento.",
       "features": [
         "Homepage com carrossel, mais vendidos e \"exclusives\" desbloqueados por recordes pessoais",
@@ -106,8 +92,8 @@
     },
     "neurobalance": {
       "title": "NeuroBalance",
-      "badge": "Melhor Proposta de Solução · Global Solution 2025/2",
-      "summary": "App mobile B2B para monitoramento de saúde mental e prevenção de burnout.",
+      "badge": "Vencedor · Global Solution 2025/2",
+      "summary": "App de bem-estar no trabalho. Cada pessoa pode registrar como se sente por voz ou texto. Gestores acompanham indicadores anônimos da equipe.",
       "body": "Aplicativo mobile em React Native focado em bem-estar corporativo e prevenção de burnout. Usa inteligência artificial e sensores do dispositivo para monitorar sinais de estresse, com check-ins multimodais (voz e texto), análise de sentimento via Gemini e exercícios de respiração guiada. Inclui dashboards anônimos para gestão de equipes, promovendo um ambiente de trabalho mais saudável.\n\nEquipe: Gabriel Araujo, Mikael Palmeira e Vinicius Mascarenhas, com orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
       "features": [
         "Check-in diário com análise de sentimento via IA (Gemini)",
@@ -119,7 +105,7 @@
     },
     "nexus": {
       "title": "Nexus",
-      "badge": "Top 3 · FIAP Next 2025",
+      "badge": "Entre os 3 melhores · FIAP Next 2025",
       "summary": "Ecossistema móvel unificado para ensino de tecnologia, combinando cursos, comunidade em tempo real e IA.",
       "body": "O Nexus resolve a fragmentação das ferramentas de ensino técnico ao unificar aprendizado, colaboração e competição em um único aplicativo móvel. A plataforma integra um sistema de cursos dinâmicos (LMS), um fórum de perguntas e respostas em tempo real, ideal para eventos como CTFs, e uma camada de gamificação competitiva. Também conta com uma assistente de IA integrada para análise prática de cibersegurança.",
       "features": [
@@ -152,14 +138,31 @@
         "Fluxo rápido e seguro para quem denuncia",
         "Proposta de evolução com microchips com IA para monitorar temperatura e pH da água"
       ]
+    },
+    "forno": {
+      "title": "Forno",
+      "badge": "Projeto demonstrativo",
+      "summary": "Criei um cardápio digital para pizzarias. O cliente combina até três sabores, confere o preço e prepara o pedido para enviar pelo WhatsApp.",
+      "body": "Quanto custa uma pizza de dois sabores? Na Forno, o cliente vê o total enquanto monta a pizza. Se escolher Margherita de R$ 68 e Pepperoni de R$ 76, por exemplo, a grande sai por R$ 76. A tela explica a regra antes da escolha.\n\nDividi o pedido em duas etapas. Primeiro, o cliente escolhe tamanho e sabores. Depois, informa o endereço e a forma de pagamento. Se for pagar em dinheiro, pode indicar o valor para troco.\n\nA Forno é uma pizzaria fictícia. Nesta demonstração, o fluxo termina na prévia da mensagem. Para usar o site em uma pizzaria real, dá para trocar a marca, o cardápio e o número do WhatsApp.",
+      "features": [
+        "Cardápio por categoria com ingredientes e preços",
+        "Seleção de até três sabores com atualização do total estimado",
+        "Resumo do pedido com endereço, pagamento e troco em uma única mensagem"
+      ],
+      "gallery": [
+        "Cardápio de pizzas com ingredientes e preços",
+        "Pizza grande de Margherita e Pepperoni com total estimado de R$ 76",
+        "Endereço de entrega e pagamento por Pix no celular",
+        "Prévia da mensagem do pedido no celular"
+      ]
     }
   },
   "about": {
     "title": "Sobre",
     "photoAlt": "Retrato de Gabriel Araujo",
     "text": [
-      "Sou o Gabriel, desenvolvedor fullstack formado em Sistemas de Informação pela FIAP. Hoje sou desenvolvedor pleno na Claro, no time Design & CX Digital, dentro da Squad Mondrian, que cuida do design system da empresa.",
-      "O que mais gosto é construir: interfaces, componentes e ferramentas que as pessoas usam de verdade. Foi assim com o Mondrian Charts, que levou gráficos pro design system da Claro, e com o SusPredict, que ficou em primeiro lugar no FIAP Next 2026.",
+      "Sou o Gabriel, desenvolvedor fullstack formado em Sistemas de Informação pela FIAP. Gosto de acompanhar um projeto desde os primeiros esboços até colocar a aplicação no ar.",
+      "Começo entendendo como as pessoas vão usar o produto. Na BlackTrunk, isso significou trazer a cultura dos treinos pra loja. No SusPredict, foi ajudar gestores de saúde a identificar o que precisava de atenção primeiro.",
       "Fora do trabalho continuo tocando projetos pessoais e uso IA todo dia pra ir mais longe e mais rápido. O resto da rotina é café, treino e jogos."
     ],
     "areas": [
@@ -202,15 +205,15 @@
       },
       {
         "title": "Autonomia",
-        "proof": "O Mondrian Charts nasceu de uma lacuna que ninguém tinha pedido pra resolver."
+        "proof": "Identifiquei que faltavam gráficos no design system e criei uma biblioteca com 15 componentes."
       },
       {
         "title": "Ponte entre design, dados e negócio",
-        "proof": "Passei pelos três lados."
+        "proof": "No SusPredict, cuidei da coleta de dados, do design e das telas em React."
       },
       {
         "title": "Resolução de problemas",
-        "proof": "5h viraram 15min."
+        "proof": "Automatizei a busca por apps não autorizados e reduzi o tempo de análise de 5 horas para 15 minutos."
       }
     ]
   },
@@ -219,13 +222,13 @@
       "role": "Desenvolvedor Pleno",
       "team": "Design & CX Digital, Squad Mondrian",
       "period": "Nov 2026 a atualmente",
-      "description": "Desenvolvimento front-end no time responsável pelo Mondrian, o design system da Claro. Criei o Mondrian Charts, biblioteca de gráficos que completa o sistema, e o Mondrian Dash, dashboard interativa feita com ela. Também participo da evolução do portal do Mondrian, pra que qualquer pessoa entenda o que é, quem somos e por que usar."
+      "description": "Desenvolvo componentes de interface e documentação para outras equipes. Criei uma biblioteca de gráficos e um painel que permite personalizar a visualização dos dados."
     },
     "claro-estagio": {
       "role": "Estagiário no CCoE (job rotation)",
       "team": "",
       "period": "Ago 2025 a Nov 2026",
-      "description": "Rotação por áreas do digital, de dados a design. Criei o Monitor de Lojas, premiado internamente, e o Mondrian Charts, que levou à efetivação."
+      "description": "Trabalhei com análise de dados, otimização de conversão e design. Em dupla, desenvolvi uma ferramenta para monitorar o uso indevido da marca nas lojas de aplicativos."
     },
     "csn": {
       "role": "Estagiário em Desenvolvimento RPA",
@@ -247,7 +250,7 @@
     "items": {
       "fiap-next-2026": {
         "title": "FIAP Next 2026",
-        "badge": "1º lugar",
+        "badge": "Vencedor",
         "text": "SusPredict, plataforma que transforma dados públicos do DATASUS em decisão pra gestores de saúde."
       },
       "claro-inovacao-2026": {
@@ -262,12 +265,12 @@
       },
       "global-solution-2025": {
         "title": "Global Solution 2025/2",
-        "badge": "Melhor Proposta",
+        "badge": "Vencedor",
         "text": "NeuroBalance, app B2B contra o burnout, eleito Melhor Proposta de Solução da turma."
       },
       "fiap-next-2025": {
         "title": "FIAP Next 2025",
-        "badge": "Top 3",
+        "badge": "Entre os 3 melhores",
         "text": "Nexus, ecossistema gamificado de aprendizado e comunidade pra estudantes de tecnologia."
       },
       "global-solution-2024": {
@@ -277,7 +280,7 @@
       },
       "fiap-next-2024": {
         "title": "FIAP Next 2024",
-        "badge": "Top 1",
+        "badge": "Vencedor",
         "text": "Innovate IT, ERP para a empresa fictícia GTX Tecnologia, em desafio da Delfia."
       }
     }

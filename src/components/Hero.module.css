@@ -1,4 +1,5 @@
 .hero {
+  overflow-x: clip;
   padding-block: calc(var(--nav-h) + var(--space-7)) var(--space-7);
 }
 
@@ -79,6 +80,11 @@
   }
 }
 
+.project {
+  display: block;
+  position: relative;
+}
+
 .deck {
   position: relative;
   aspect-ratio: 16 / 10;
@@ -121,31 +127,8 @@
   transition: color 0.25s;
 }
 
-.caption:hover > span:last-child {
+.project:hover .caption > span:last-child {
   color: var(--ink);
-}
-
-/* ---------- números ---------- */
-
-.stats {
-  display: grid;
-  gap: var(--space-5);
-  margin-top: var(--space-8);
-}
-
-.value {
-  font-size: var(--text-2xl);
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: -0.04em;
-  margin-bottom: var(--space-2);
-}
-
-@media (min-width: 760px) {
-  .stats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--space-6);
-  }
 }
 
 @media (min-width: 980px) {
@@ -157,5 +140,60 @@
   .rotator {
     min-height: 1.04em;
     white-space: nowrap;
+  }
+}
+
+@media (max-width: 979px) {
+  .hero {
+    padding-block: calc(var(--nav-h) + var(--space-4)) var(--space-5);
+  }
+
+  .top {
+    gap: var(--space-5);
+  }
+
+  .who {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0 12px;
+  }
+
+  .who img {
+    grid-row: span 2;
+    width: 52px;
+    height: 52px;
+  }
+
+  .who h1 {
+    font-size: var(--text-lg);
+  }
+
+  .status {
+    background: none;
+    padding: 0;
+    color: var(--muted);
+  }
+
+  .tagline {
+    margin-top: var(--space-4);
+    font-size: clamp(2rem, 9.6vw, 3.25rem);
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .rotator {
+    min-height: 1.1em;
+  }
+
+  .actions {
+    margin-top: var(--space-4);
+  }
+
+  .stage {
+    padding-top: 40px;
+  }
+
+  .glow {
+    inset: 12% 2%;
   }
 }

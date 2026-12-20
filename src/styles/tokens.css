@@ -40,7 +40,7 @@
   --bg: #fafaf9;
   --surface: #f0f0ee;
   --ink: #111112;
-  --muted: #73737a;
+  --muted: #606069;
   --line: rgba(17, 17, 18, 0.09);
   /* brilho atrás do baralho de cases no hero: única cor do site */
   --glow: conic-gradient(from 0deg, #ff9a6b, #ffd879, #86d0ff, #b9a3ff, #ff9a6b);
@@ -55,4 +55,16 @@
   --muted: #8d8d95;
   --line: rgba(237, 237, 238, 0.11);
   --glow-opacity: 0.3;
+}
+
+@media (max-width: 759px) {
+  :root {
+    --text-md: 1rem;
+    --text-lg: 1.125rem;
+    --text-hero: clamp(2rem, 9.5vw, 3rem);
+    --space-6: 32px;
+    --space-7: 40px;
+    --space-8: 48px;
+    --radius-lg: 18px;
+  }
 }

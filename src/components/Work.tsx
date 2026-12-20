@@ -7,7 +7,7 @@ import { imagesFor } from '../data/images';
 import { Arrow, Cover, Reveal, Section } from './ui';
 import s from './Work.module.css';
 
-export type ProjectText = { title: string; summary: string; body: string; features: string[]; badge?: string };
+export type ProjectText = { title: string; summary: string; body: string; features: string[]; badge?: string; gallery?: string[] };
 
 export default function Work() {
   const { t } = useTranslation();
