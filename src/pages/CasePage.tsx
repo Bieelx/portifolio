@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import { projects } from '../data/projects';
@@ -87,26 +87,7 @@ export default function CasePage() {
       </div>
 
       {gallery.length > 0 && (
-        <section className={s.gallery} data-mobile={project.mobile}>
-          <h2 className="muted small">{t('work.gallery')}</h2>
-          <div>
-            {gallery.map((src, i) => (
-              <Reveal key={src} delay={(i % 2) * 0.1}>
-                <a href={src} target="_blank" rel="noopener noreferrer">
-                  <figure>
-                    <img
-                      src={src}
-                      alt={tx.gallery?.[i] ? '' : `${tx.title} · ${t('work.gallery')} ${i + 1}`}
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    {tx.gallery?.[i] && <figcaption className="small muted">{tx.gallery[i]}</figcaption>}
-                  </figure>
-                </a>
-              </Reveal>
-            ))}
-          </div>
-        </section>
+        <Gallery key={project.slug} images={gallery} project={tx} mobile={project.mobile} />
       )}
 
       <Link to={`/projetos/${next.slug}/`} className={s.next}>
@@ -116,5 +97,92 @@ export default function CasePage() {
         </span>
       </Link>
     </article>
+  );
+}
+
+function Gallery({ images, project, mobile }: { images: string[]; project: ProjectText; mobile?: boolean }) {
+  const { t } = useTranslation();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const touch = useRef<React.Touch | null>(null);
+  const [selected, setSelected] = useState<number | null>(null);
+  const label = (i: number) => project.gallery?.[i] ?? `${project.title} · ${t('work.gallery')} ${i + 1}`;
+  const move = (step: number) => {
+    setSelected((i) => i === null ? null : (i + step + images.length) % images.length);
+  };
+
+  return (
+    <section className={s.gallery} data-mobile={mobile}>
+      <h2 className="muted small">{t('work.gallery')}</h2>
+      <div>
+        {images.map((src, i) => (
+          <Reveal key={src} delay={(i % 2) * 0.1}>
+            <button
+              type="button"
+              className={s.thumbnail}
+              aria-haspopup="dialog"
+              onClick={() => {
+                setSelected(i);
+                dialog.current?.showModal();
+              }}
+            >
+              <img src={src} alt="" loading="lazy" decoding="async" />
+              <span className="small muted">{label(i)}</span>
+            </button>
+          </Reveal>
+        ))}
+      </div>
+
+      <dialog
+        ref={dialog}
+        className={s.viewer}
+        aria-label={`${t('work.gallery')} · ${project.title}`}
+        onClose={() => setSelected(null)}
+        onClick={(event) => {
+          if (event.target === event.currentTarget) event.currentTarget.close();
+        }}
+        onKeyDown={(event) => {
+          if (event.key === 'ArrowLeft') move(-1);
+          if (event.key === 'ArrowRight') move(1);
+        }}
+        onTouchStart={(event) => {
+          touch.current = event.touches.length === 1 ? event.touches[0] : null;
+        }}
+        onTouchEnd={(event) => {
+          const start = touch.current;
+          touch.current = null;
+          if (!start || (window.visualViewport?.scale ?? 1) !== 1) return;
+          const end = event.changedTouches[0];
+          const dx = end.clientX - start.clientX;
+          if (Math.abs(dx) > Math.max(48, Math.abs(end.clientY - start.clientY))) move(dx < 0 ? 1 : -1);
+        }}
+      >
+        <button type="button" className={s.close} aria-label={t('work.closeGallery')} onClick={() => dialog.current?.close()}>
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 5l14 14M5 19L19 5" />
+          </svg>
+        </button>
+        {selected !== null && (
+          <>
+            <img key={images[selected]} src={images[selected]} alt={label(selected)} />
+            <div className={s.controls}>
+              <button type="button" aria-label={t('work.previousImage')} onClick={() => move(-1)}>
+                <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              </button>
+              <p aria-live="polite" aria-atomic="true">
+                {label(selected)}
+                <span className="small muted">{selected + 1} / {images.length}</span>
+              </p>
+              <button type="button" aria-label={t('work.nextImage')} onClick={() => move(1)}>
+                <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 5l7 7-7 7" />
+                </svg>
+              </button>
+            </div>
+          </>
+        )}
+      </dialog>
+    </section>
   );
 }

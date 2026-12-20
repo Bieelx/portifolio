@@ -36,7 +36,10 @@
     "built": "O que construí",
     "gallery": "Galeria",
     "next": "Próximo case",
-    "viewCase": "Ver case"
+    "viewCase": "Ver case",
+    "closeGallery": "Fechar galeria",
+    "previousImage": "Imagem anterior",
+    "nextImage": "Próxima imagem"
   },
   "projects": {
     "mondrian-charts": {
@@ -94,6 +97,14 @@
         "Design system e identidade visual da marca",
         "Supabase como banco de dados",
         "Testes de segurança antes do lançamento"
+      ],
+      "gallery": [
+        "Página inicial da BlackTrunk",
+        "Produtos mais vendidos",
+        "Escolha de cor e tamanho",
+        "Detalhes da camiseta",
+        "Ranking de supino",
+        "Carrinho lateral"
       ]
     },
     "neurobalance": {
@@ -184,6 +195,7 @@
         "Resumo do pedido com endereço, pagamento e troco em uma única mensagem"
       ],
       "gallery": [
+        "Página inicial da Forno",
         "Cardápio de pizzas com ingredientes e preços",
         "Pizza grande de Margherita e Pepperoni com total estimado de R$ 76",
         "Endereço de entrega e pagamento por Pix no celular",

@@ -101,11 +101,13 @@
   margin-top: var(--space-3);
 }
 
-.gallery a {
-  display: block;
+.thumbnail {
+  width: 100%;
+  text-align: left;
+  cursor: zoom-in;
 }
 
-.gallery img {
+.thumbnail img {
   width: 100%;
   border-radius: var(--radius-md);
   outline: 1px solid var(--line);
@@ -113,11 +115,12 @@
   transition: transform 0.35s var(--ease);
 }
 
-.gallery figcaption {
+.thumbnail span {
+  display: block;
   margin-top: var(--space-2);
 }
 
-.gallery a:hover img {
+.thumbnail:hover img {
   transform: translateY(-3px);
 }
 
@@ -197,5 +200,114 @@
 
   .ext {
     min-height: 44px;
+  }
+}
+
+:global(html):has(.viewer[open]) {
+  overflow: hidden;
+}
+
+.viewer {
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: max(12px, env(safe-area-inset-top)) var(--space-3) max(16px, env(safe-area-inset-bottom));
+  border: 0;
+  background: transparent;
+  color: white;
+}
+
+.viewer[open] {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.viewer::backdrop {
+  background: rgb(8 9 12 / 94%);
+  backdrop-filter: blur(12px);
+}
+
+.viewer img {
+  max-height: 100%;
+  max-width: min(100%, 1600px);
+  border-radius: var(--radius-sm);
+  animation: appear 180ms var(--ease);
+}
+
+@keyframes appear {
+  from { opacity: 0.5; }
+}
+
+.viewer button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 13%);
+  transition: background-color 0.2s;
+}
+
+.viewer button:hover {
+  background: rgb(255 255 255 / 24%);
+}
+
+.viewer button:focus-visible {
+  outline-color: currentColor;
+}
+
+.viewer svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.close {
+  justify-self: end;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100%, 560px);
+  gap: var(--space-2);
+  text-align: center;
+  line-height: 1.35;
+}
+
+.controls button {
+  flex: none;
+}
+
+.controls span {
+  display: block;
+  margin-top: var(--space-1);
+  color: rgb(255 255 255 / 72%);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-height: 520px) {
+  .viewer[open] {
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: var(--space-2);
+    padding-block: var(--space-2);
+  }
+
+  .close {
+    position: absolute;
+    right: var(--space-3);
+    top: var(--space-2);
+  }
+
+  .viewer img {
+    max-width: calc(100% - 112px);
   }
 }

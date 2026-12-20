@@ -36,7 +36,10 @@
     "built": "What I built",
     "gallery": "Gallery",
     "next": "Next case",
-    "viewCase": "View case"
+    "viewCase": "View case",
+    "closeGallery": "Close gallery",
+    "previousImage": "Previous image",
+    "nextImage": "Next image"
   },
   "projects": {
     "mondrian-charts": {
@@ -94,6 +97,14 @@
         "Design system and brand visual identity",
         "Supabase as the database",
         "Security tests before launch"
+      ],
+      "gallery": [
+        "BlackTrunk homepage",
+        "Best sellers",
+        "Color and size selection",
+        "T-shirt details",
+        "Bench press leaderboard",
+        "Shopping cart drawer"
       ]
     },
     "neurobalance": {
@@ -184,6 +195,7 @@
         "One message with the order, delivery address, payment method and change needed"
       ],
       "gallery": [
+        "Forno homepage",
         "Pizza menu with ingredients and prices",
         "Large Margherita and Pepperoni pizza with an estimated total of R$76",
         "Mobile delivery form with Pix payment selected",
