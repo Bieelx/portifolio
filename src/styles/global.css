@@ -134,7 +134,8 @@ button {
 }
 
 .btn--ghost {
-  background: var(--surface);
+  background: transparent;
+  padding-inline: var(--space-3);
   color: var(--ink);
 }
 

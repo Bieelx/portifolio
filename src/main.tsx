@@ -14,8 +14,8 @@ if (location.origin === site.url) {
     if (!link) return;
     const target = link.origin === location.origin && link.pathname.split('/projetos/')[1]?.split('/')[0];
     const action = link.protocol === 'mailto:' ? 'email' : link.href === site.linkedin ? 'linkedin' : 'project';
-    if (action === 'project' && (!target || link.pathname === location.pathname)) return;
     const page = location.pathname.split('/projetos/')[1]?.split('/')[0] || 'home';
+    if (action === 'project' && (!target || page === target)) return;
     const params = new URLSearchParams({ action, page });
     if (target) params.set('target', target);
     navigator.sendBeacon?.('/.netlify/functions/event?' + params);

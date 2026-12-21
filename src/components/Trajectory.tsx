@@ -75,7 +75,7 @@ export default function Trajectory() {
       </details>
 
       <details className={s.more}>
-        <summary>{t('path.certifications')} ({certifications.length})</summary>
+        <summary>{t('path.certifications')}</summary>
         <ul className={s.rows}>
           {certifications.map(cert => (
             <li key={cert.name}>

@@ -18,7 +18,10 @@ export function metadata(pathname: string, english: boolean) {
     '@type': 'Person', '@id': site.url + '/#gabriel', name: site.name, alternateName: 'bieelx',
     url: site.url + '/', jobTitle: copy.hero.status, sameAs: [site.github, site.linkedin],
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'FIAP' },
-    knowsAbout: ['React', 'TypeScript', 'Shopify', 'Python', 'SQL', 'Design Systems'],
+    makesOffer: copy.about.areas.map(area => ({
+      '@type': 'Offer', itemOffered: { '@type': 'Service', name: area.title, description: area.desc },
+    })),
+    knowsAbout: ['React', 'TypeScript', 'Shopify', 'Python', 'SQL', 'Design Systems', 'SEO'],
   };
   const schema = {
     '@context': 'https://schema.org',

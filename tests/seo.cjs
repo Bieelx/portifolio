@@ -23,3 +23,6 @@ for (const url of urls) {
 }
 assert.equal(titles.size, urls.length);
 assert.ok(existsSync('build/404.html'));
+const guide = readFileSync('build/llms.txt', 'utf8');
+assert.match(guide, /^# Gabriel Araujo/);
+for (const url of urls.filter(url => !url.includes('/en/projetos/'))) assert.ok(guide.includes('(' + url + ')'), url);

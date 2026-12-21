@@ -4,7 +4,7 @@ import photo from '../img/eu.webp';
 import { Arrow, Reveal, Section } from './ui';
 import s from './About.module.css';
 
-type Area = { title: string; desc: string; project: string };
+type Area = { title: string; desc: string; project?: string };
 
 export default function About() {
   const { t } = useTranslation();
@@ -30,10 +30,10 @@ export default function About() {
       <ul className={s.areas}>
         {areas.map((area) => (
           <li key={area.title}>
-            <Link className={s.area} to={`/projetos/${area.project}/`}>
+            <Link className={s.area} to={area.project ? `/projetos/${area.project}/` : '#contato'}>
               <h3>{area.title}</h3>
               <p className="muted small">{area.desc}</p>
-              <span className="small">{t(`projects.${area.project}.title`)} <Arrow /></span>
+              <span className="small">{area.project ? t(`projects.${area.project}.title`) : t('hero.talk')} <Arrow /></span>
             </Link>
           </li>
         ))}

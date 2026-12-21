@@ -16,5 +16,5 @@ const previews = import.meta.glob<string>('../img/previews/*.webp', { eager: tru
 
 export function coverSources(slug: string, src: string, fullWidth = false) {
   const small = previews[`../img/previews/${slug}.webp`];
-  return small ? { srcSet: `${small} 640w, ${src} 1440w`, sizes: fullWidth ? '(max-width: 1216px) 92vw, 1120px' : '(max-width: 760px) 92vw, 560px' } : {};
+  return small ? { srcSet: `${small} 864w, ${src} 1440w`, sizes: fullWidth ? '(max-width: 1216px) 92vw, 1120px' : '(max-width: 760px) 92vw, 560px' } : {};
 }

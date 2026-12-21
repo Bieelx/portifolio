@@ -27,12 +27,8 @@
       "websites.",
       "integrations."
     ],
-    "talk": "Discuss a project",
-    "intro": "I handle design, development and integrations for online stores, apps and automations.",
-    "prev": "Previous project",
-    "next": "Next project",
-    "pause": "Pause animations",
-    "play": "Resume animations"
+    "talk": "Get in touch",
+    "intro": "I build online stores, apps and automations for businesses and independent professionals."
   },
   "work": {
     "title": "Projects",
@@ -266,6 +262,10 @@
         "title": "Automation and AI",
         "desc": "System integrations, data processing and Python automation.",
         "project": "monitor-de-lojas"
+      },
+      {
+        "title": "SEO and AI search",
+        "desc": "I structure your website’s content and data to help your business appear in Google searches and answers from ChatGPT and Claude."
       }
     ],
     "services": "What I can build for you"
@@ -379,8 +379,6 @@
     "cv": "Résumé",
     "cvValue": "Download PDF",
     "hint": "Tell me what you want to build, who it’s for and when you need it.",
-    "copy": "Copy email",
-    "copied": "Email copied",
     "subject": "Project inquiry inspired by {{title}}"
   },
   "footer": {

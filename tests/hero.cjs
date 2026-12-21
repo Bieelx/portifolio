@@ -17,7 +17,7 @@ const { chromium } = require('playwright-core');
       const seen = new Set();
       const cards = new Set();
       const height = await hero.evaluate(el => el.offsetHeight);
-      for (let i = 0; i < words.length * 4; i++) {
+      for (let i = 0; i < words.length * 6; i++) {
         await page.clock.fastForward(800);
         const card = await hero.locator('a[href*="/projetos/"]').getAttribute('href');
         assert.ok(!firstRow.includes(card), card);
@@ -28,6 +28,7 @@ const { chromium } = require('playwright-core');
       }
       assert.deepEqual(seen, new Set(words));
       assert.ok(cards.size > 1);
+      assert.equal(await hero.locator('button').count(), 0);
       await page.close();
     }
   } finally {

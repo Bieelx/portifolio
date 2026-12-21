@@ -72,9 +72,43 @@
 }
 
 .more summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
   padding-block: var(--space-3);
   cursor: pointer;
+  list-style: none;
   font-weight: 500;
+}
+
+.more summary::-webkit-details-marker {
+  display: none;
+}
+
+.more summary::after {
+  content: '';
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  border-radius: 50%;
+  background:
+    linear-gradient(currentColor, currentColor) center / 12px 1.5px no-repeat,
+    linear-gradient(currentColor, currentColor) center / 1.5px 12px no-repeat,
+    var(--surface);
+  transition: transform 0.25s var(--ease);
+}
+
+.more[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.more summary:hover::after {
+  color: var(--bg);
+  background-color: var(--ink);
+}
+
+.more + .more {
+  border-bottom: 1px solid var(--line);
 }
 
 .more ul {

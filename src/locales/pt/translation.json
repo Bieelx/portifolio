@@ -27,12 +27,8 @@
       "sites.",
       "integrações."
     ],
-    "talk": "Conversar sobre um projeto",
-    "intro": "Cuido do design, do desenvolvimento e das integrações para lojas virtuais, aplicativos e automações.",
-    "prev": "Projeto anterior",
-    "next": "Próximo projeto",
-    "pause": "Pausar animações",
-    "play": "Retomar animações"
+    "talk": "Falar comigo",
+    "intro": "Desenvolvo lojas virtuais, aplicativos e automações para empresas e profissionais independentes."
   },
   "work": {
     "title": "Projetos",
@@ -266,6 +262,10 @@
         "title": "Automações e IA",
         "desc": "Integrações de sistemas, processamento de dados e automações em Python.",
         "project": "monitor-de-lojas"
+      },
+      {
+        "title": "SEO e buscas com IA",
+        "desc": "Organizo o conteúdo e os dados do seu site para ajudar sua empresa a aparecer nas buscas do Google e nas respostas do ChatGPT e do Claude."
       }
     ],
     "services": "O que posso construir para você"
@@ -378,8 +378,6 @@
     "cv": "Currículo",
     "cvValue": "Baixar PDF",
     "hint": "Me conte o que você quer criar, para quem e qual prazo tem em mente.",
-    "copy": "Copiar e-mail",
-    "copied": "E-mail copiado",
     "subject": "Vamos conversar sobre um projeto? Referência: {{title}}"
   },
   "footer": {

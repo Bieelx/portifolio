@@ -4,7 +4,8 @@ import { StaticRouter } from 'react-router';
 import { MotionConfig } from 'motion/react';
 import App from './App';
 import { projects } from './data/projects';
-import i18n from './i18n';
+import i18n, { resources } from './i18n';
+import { site } from './data/site';
 import { metadata } from './metadata';
 
 const template = readFileSync('build/index.html', 'utf8');
@@ -41,3 +42,30 @@ writeFileSync('build/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map(url => '  <url><loc>' + url + '</loc></url>').join('\n')}
 </urlset>\n`);
+
+const pt = resources.pt.translation;
+writeFileSync('build/llms.txt', [
+  `# ${site.name} — ${pt.hero.status}`,
+  '',
+  `> ${pt.hero.intro}`,
+  '',
+  '## Serviços',
+  '',
+  ...pt.about.areas.map(area => `- [${area.title}](${site.url}/#sobre): ${area.desc}`),
+  '',
+  '## Projetos',
+  '',
+  ...projects.map(({ slug }) => {
+    const project = pt.projects[slug as keyof typeof pt.projects];
+    return `- [${project.title}](${site.url}/projetos/${slug}/): ${project.summary}`;
+  }),
+  '',
+  '## Perfil e contato',
+  '',
+  `- [Portfólio em português](${site.url}/)`,
+  `- [Portfolio in English](${site.url}/en/)`,
+  `- [Contato](${site.url}/#contato): ${site.email}`,
+  `- [LinkedIn](${site.linkedin})`,
+  `- [GitHub](${site.github})`,
+  '',
+].join('\n'));

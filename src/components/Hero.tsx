@@ -25,7 +25,7 @@ function useCycle(length: number, ms: number, paused: boolean) {
     const id = setInterval(() => setIndex((i) => (i + 1) % length), ms);
     return () => clearInterval(id);
   }, [length, ms, paused]);
-  return [index, setIndex] as const;
+  return index;
 }
 
 // Posição no baralho: 0 é a carta da frente; a última posição é "saiu de cena".
@@ -44,14 +44,9 @@ export default function Hero() {
     const id = requestAnimationFrame(() => setReady(true));
     return () => cancelAnimationFrame(id);
   }, []);
-  const [paused, setPaused] = useState(false);
-  const [word] = useCycle(rotating.length, 3200, paused || reduced);
+  const word = useCycle(rotating.length, 3600, reduced);
   const [hovering, setHovering] = useState(false);
-  const [top, setTop] = useCycle(DECK.length, 3400, paused || reduced || hovering);
-  function step(delta: number) {
-    setPaused(true);
-    setTop(i => (i + delta + DECK.length) % DECK.length);
-  }
+  const top = useCycle(DECK.length, 4400, reduced || hovering);
   const front = DECK[top];
 
   // O baralho inclina de leve na direção do cursor.
@@ -102,10 +97,10 @@ export default function Hero() {
           <p className={`muted ${s.intro}`}>{t('hero.intro')}</p>
           <div className={s.actions}>
             <Link to="/#trabalho" className="btn">
-              {t('hero.cta')} <Arrow />
+              {t('hero.cta')}
             </Link>
             <Link to="/#contato" className="btn btn--ghost">
-              {t('hero.talk')}
+              {t('hero.talk')} <Arrow size={13} />
             </Link>
             {site.cv && (
               <a href={site.cv} className="btn btn--ghost" download>
@@ -119,7 +114,9 @@ export default function Hero() {
         {front && (
           <div className={s.stage}>
             <span className={s.glow} aria-hidden="true" />
-            <Link to={`/projetos/${front.slug}/`} className={s.project}
+            <Link
+              to={`/projetos/${front.slug}/`}
+              className={s.project}
               onFocus={() => setHovering(true)} onBlur={() => setHovering(false)}
               onMouseEnter={() => setHovering(true)} onMouseLeave={() => setHovering(false)}
             >
@@ -146,15 +143,6 @@ export default function Hero() {
                 {t(`projects.${front.slug}.title`).split(' (')[0]} <Arrow size={12} />
               </div>
             </Link>
-            <div className={s.controls}>
-              <button aria-label={t('hero.prev')} onClick={() => step(-1)}>←</button>
-              {(!ready || !reduced) && <button aria-label={t(paused ? 'hero.play' : 'hero.pause')} onClick={() => setPaused(!paused)}>
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
-                  <path d={paused ? 'M4 2L14 8L4 14Z' : 'M4 2h3v12H4zm5 0h3v12H9z'} />
-                </svg>
-              </button>}
-              <button aria-label={t('hero.next')} onClick={() => step(1)}>→</button>
-            </div>
           </div>
         )}
       </div>
