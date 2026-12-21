@@ -91,18 +91,24 @@
     "monitor-de-lojas": {
       "title": "Monitor de Lojas",
       "badge": "Vencedor · Prêmio Destaque em Inovação Claro 2026.1",
-      "summary": "Em dupla, automatizei a busca por apps que usavam a marca sem autorização. O tempo de análise caiu de 5 horas para 15 minutos.",
-      "body": "O processo era manual e levava cerca de 5 horas. Começou como um script em Python e evoluiu pra um micro software com interface gráfica, com executável pra Mac e Windows.\n\nEle faz scraping nas duas lojas, filtra os apps oficiais, salva os suspeitos em JSON no SharePoint e mostra tudo numa tabela com histórico de buscas. O tempo caiu pra 15 minutos e a taxa de detecção de apps indevidos triplicou no primeiro mês.\n\nFeito em dupla com a Giulia Fukunari, na Gestão Digital, e reconhecido com o Prêmio Destaque em Inovação Claro 2026.1.",
+      "summary": "Em dupla, automatizei a busca por aplicativos que usavam a marca sem autorização. A revisão passou de 5 horas para 15 minutos.",
+      "body": "A equipe conferia manualmente os resultados da App Store e do Google Play. Em dupla, transformamos um script Python em um aplicativo para macOS e Windows. No primeiro mês, a equipe identificou três vezes mais aplicativos com uso indevido da marca.\n\nA pessoa escolhe o país e as lojas, acompanha a busca e revisa os resultados. Pode marcar um aplicativo como oficial, separar um falso positivo ou encaminhar um caso para a fila de despublicação. Cada solicitação tem um histórico de ações.\n\nAs capturas mostram a interface original com uma varredura simulada. Os aplicativos, usuários e números exibidos são fictícios.",
       "features": [
-        "Scraping da App Store e do Google Play, com filtro automático dos apps oficiais",
-        "Interface gráfica com tabela de resultados e histórico de buscas",
-        "Executável para Mac e Windows",
-        "Suspeitos salvos em JSON no SharePoint do time",
-        "De 5h pra 15min, com detecção triplicada no 1º mês"
+        "Busca por país na App Store e no Google Play",
+        "Triagem de aplicativos suspeitos, oficiais e falsos positivos",
+        "Fila de despublicação com notas e histórico de ações",
+        "Relatórios por varredura, gráfico mensal e exportação para Excel"
       ],
       "seoTitle": "Monitor de Lojas — Automação em Python",
       "category": "Automação",
-      "inquiry": "Tem uma tarefa repetitiva para automatizar?"
+      "inquiry": "Tem uma tarefa repetitiva para automatizar?",
+      "gallery": [
+        "Monitoramento de uma varredura simulada",
+        "Triagem dos aplicativos encontrados",
+        "Fila de solicitações de despublicação",
+        "Histórico de ações de uma solicitação",
+        "Relatórios de varredura e volume mensal de solicitações"
+      ]
     },
     "blacktrunk": {
       "title": "BlackTrunk",
@@ -176,20 +182,20 @@
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
       "badge": "Vencedor · FIAP Next 2024",
-      "summary": "Desenvolvi o front-end de um sistema de gestão para a GTX Tecnologia, empresa fictícia do desafio da Delfia na FIAP.",
-      "body": "A equipe precisava reunir as despesas e os cadastros da empresa em um só lugar. No controle de gastos, cada lançamento aparece na tabela com data, descrição e valor. O total fica logo abaixo.\n\nTrabalhei nas telas em React e na integração com a API em Spring Boot. Os cadastros seguem o mesmo padrão de formulário e tabela, para que a pessoa possa consultar um registro enquanto edita outro. Os dados das capturas são fictícios.",
+      "summary": "Criei o front-end do ERP da GTX Tecnologia para o desafio da Delfia na FIAP. Em 2026, redesenhei a interface para comparar despesas e consultar cadastros pelo celular.",
+      "body": "A GTX Tecnologia, empresa fictícia do desafio, precisava acompanhar gastos, folha salarial e contatos em um só sistema. Em 2024, desenvolvi as telas em React e integrei o front-end à API em Spring Boot. O projeto venceu o FIAP Next naquele ano.\n\nNa versão original, era preciso percorrer a tabela até o fim para ver o total de gastos. No redesign de 2026, coloquei o total anual ao lado de um gráfico mensal. A busca permite localizar um lançamento pela descrição e abrir a edição na mesma tela.\n\nMantive o verde-petróleo e a paisagem com turbinas da primeira versão. No celular, cada registro reúne os campos que antes exigiam rolagem horizontal. As imagens mostram o redesign com dados fictícios.",
       "features": [
-        "Controle de gastos com total e exportação para Excel",
+        "Gráfico mensal de gastos, filtro por ano e exportação para Excel",
         "Cadastros de clientes e fornecedores com dados de contato",
         "Lista de funcionários com cargos, salários e total da folha",
         "Integração do login com a API protegida por Spring Security"
       ],
       "gallery": [
-        "Login da GTX Tecnologia",
-        "Lançamentos e total de gastos",
-        "Cadastro de clientes",
-        "Funcionários e salários",
-        "Cadastro de fornecedores"
+        "Acesso ao sistema da GTX",
+        "Total anual, gastos mês a mês e lançamentos",
+        "Edição de cliente com a lista à vista",
+        "Folha mensal, cargos e salários",
+        "Fornecedores por serviço e contato"
       ],
       "seoTitle": "Innovate IT — Sistema de gestão em React e Spring Boot",
       "category": "Sistema de gestão",
@@ -198,20 +204,20 @@
     "oceansense": {
       "title": "OceanSense",
       "badge": "Vencedor · Global Solution 2024/1",
-      "summary": "Desenvolvi a interface de um site para registrar denúncias anônimas de poluição marinha, com local, horário, descrição e foto.",
-      "body": "Quem presencia um caso de poluição precisa de uma forma simples de registrar o que viu. No OceanSense, reuni os campos da denúncia em uma única tela, sem pedir nome ou e-mail. A pessoa pode conferir a imagem escolhida antes de continuar.\n\nO projeto também apresenta uma ideia para acompanhar temperatura e pH da água por região. O mapa e os gráficos ilustram essa proposta. A equipe não conectou sensores reais ao site.",
+      "summary": "Criei a interface do OceanSense para simular relatos de poluição marinha e explorar como a temperatura e o pH da água variam ao longo do ano.",
+      "body": "Como registrar um caso de poluição sem pedir dados pessoais? No OceanSense, a pessoa informa o local, a data e o horário, descreve a cena e pode anexar uma foto. Antes de terminar, consegue revisar, editar ou apagar o relato. A simulação acontece no navegador e não envia denúncias a autoridades.\n\nDesenvolvi o front-end em React para a Global Solution da FIAP em 2024. No redesign de 2026, mantive as imagens submarinas do projeto original e transformei os gráficos estáticos em uma comparação interativa.\n\nAo escolher um mês, a pessoa vê a temperatura e o pH daquele período lado a lado. É possível alternar entre Atlântico, Pacífico e Índico. Os valores são fictícios. A integração com sensores continua como proposta.",
       "features": [
-        "Navegação entre a missão do projeto, as orientações e o formulário",
-        "Formulário anônimo com local, horário e observações",
-        "Seleção e prévia de uma foto no navegador",
-        "Exemplos visuais de monitoramento por região"
+        "Menu responsivo e orientações para registrar uma ocorrência",
+        "Simulação de relato anônimo com revisão e edição",
+        "Prévia e remoção da foto no navegador",
+        "Gráficos interativos de temperatura e pH por mês e oceano"
       ],
       "gallery": [
-        "Apresentação do OceanSense",
-        "Objetivos do projeto",
-        "Formulário de denúncia anônima",
-        "Proposta de monitoramento dos oceanos",
-        "Exemplos de gráficos de temperatura e pH"
+        "Abertura do OceanSense",
+        "Missão e orientações para o relato",
+        "Simulação de relato anônimo",
+        "Proposta de monitoramento por sensores",
+        "Temperatura e pH do Atlântico com dados simulados"
       ],
       "seoTitle": "OceanSense — Denúncias de poluição marinha",
       "category": "Site",
@@ -237,6 +243,65 @@
       "seoTitle": "Forno — Cardápio digital para pizzarias",
       "category": "Cardápio digital",
       "inquiry": "Quer receber pedidos pelo WhatsApp?"
+    },
+    "eclipse": {
+      "title": "Eclipse",
+      "summary": "Desenvolvi um navegador para macOS com abas verticais, espaços separados e duas páginas lado a lado.",
+      "body": "Costumo alternar entre código, documentação e referências de design. Criei o Eclipse para guardar cada conjunto de abas em um espaço próprio e voltar a ele sem precisar reorganizar a janela.\n\nConstruí a interface em SwiftUI e usei o WebKit do macOS para exibir as páginas. Na barra lateral, os sites de uso diário ficam fixos e as pastas agrupam referências. Cada espaço mantém seus próprios dados de navegação.\n\nNa primeira captura, abri o MentalAid e a Alameda do Sol lado a lado. Os dois sites se adaptam à largura de cada painel.",
+      "features": [
+        "Abas verticais, pastas e sites fixados",
+        "Espaços com dados de sites separados",
+        "Duas páginas na mesma janela",
+        "Preferências de suspensão e arquivamento de abas"
+      ],
+      "gallery": [
+        "MentalAid e Alameda do Sol em tela dividida no Eclipse",
+        "Biblioteca de espaços na barra lateral",
+        "Preferências de abas no macOS"
+      ],
+      "seoTitle": "Eclipse — Navegador para macOS em SwiftUI",
+      "category": "App para macOS",
+      "inquiry": "Quer desenvolver um aplicativo para macOS?"
+    },
+    "alameda-do-sol": {
+      "title": "Alameda do Sol",
+      "summary": "Transformei o site de um centro comercial em um guia de lojas white label. Cada empreendimento pode usar sua marca, cores e catálogo.",
+      "body": "Antes de sair de casa, quem visita um centro comercial quer saber se a loja está aberta e onde fica. Reuni número, horário e descrição na ficha de cada loja. A busca aceita termos sem acento e funciona junto com os filtros de categoria.\n\nNo redesign, separei os dados do empreendimento dos componentes em React. Um arquivo de configuração define a identidade visual, o endereço, os horários e as lojas. O catálogo e a lista de localização usam a mesma fonte.\n\nCriei a Alameda do Sol como demonstração, com uma ilustração de rua, doze lojas e endereço fictícios.",
+      "features": [
+        "Identidade visual e conteúdo configuráveis",
+        "Busca por nome, categoria ou descrição",
+        "Ficha de cada loja com horário e localização",
+        "Guia de visita com endereço e lista de lojas por número"
+      ],
+      "gallery": [
+        "Ilustração da Alameda do Sol na página inicial",
+        "Guia de lojas com filtros por categoria",
+        "Horário e localização do Café de Rua",
+        "Busca por café sem digitar o acento",
+        "Endereço, horários e lojas por número"
+      ],
+      "seoTitle": "Alameda do Sol — Site white label para centros comerciais",
+      "category": "Site white label",
+      "inquiry": "Quer um guia de lojas com a sua marca?"
+    },
+    "mentalaid": {
+      "title": "MentalAid",
+      "summary": "Meu primeiro projeto na FIAP reunia leitura sobre demência e uma ideia de jogo. No redesign, transformei a ideia em cinco rodadas de Pick Balloon.",
+      "body": "Em 2023, meu grupo do Enterprise Challenge criou o MentalAid pensando em pessoas mais velhas. A primeira versão apresentava o tema da demência e convidava o visitante a jogar.\n\nEm 2026, redesenhei o site e implementei o jogo em JavaScript. Mantive o retrato da abertura e o desenho da turma. Organizei a leitura em perguntas que a pessoa pode abrir no próprio ritmo e incluí um controle para ampliar o texto.\n\nNo Pick Balloon, cada balão tem nome, cor e símbolo. A pessoa pode tentar quantas vezes quiser, sem cronômetro. A atividade é recreativa. O link do GitHub leva à versão original.",
+      "features": [
+        "Controle de tamanho do texto",
+        "Perguntas e respostas com fonte para aprofundar a leitura",
+        "Cinco rodadas com pistas visuais e escritas",
+        "Jogo acessível por toque, mouse e teclado"
+      ],
+      "gallery": [
+        "Abertura do MentalAid com o retrato original e o controle A+",
+        "Guia de leitura sobre memória e cotidiano",
+        "Rodada de Pick Balloon com quatro balões e símbolos"
+      ],
+      "seoTitle": "MentalAid — Meu primeiro projeto na FIAP",
+      "category": "Site educativo",
+      "inquiry": "Quer transformar um conteúdo em uma experiência interativa?"
     }
   },
   "about": {

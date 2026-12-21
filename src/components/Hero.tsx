@@ -124,6 +124,7 @@ export default function Hero() {
                 {DECK.map((card, i) => {
                   const last = DECK.length - 1;
                   const pos = (i - top + DECK.length) % DECK.length;
+                  if (pos > 2 && pos !== last) return null;
                   return (
                     <motion.div
                       key={card.slug}

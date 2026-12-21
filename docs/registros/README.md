@@ -1,6 +1,6 @@
-# Capturas dos projetos acadêmicos
+# Capturas dos projetos
 
-As imagens foram salvas em WebP sem perda. Clique em uma miniatura para abrir a captura original.
+As imagens foram salvas em WebP. Clique em uma miniatura para abrir a captura original.
 
 ## Nexus
 
@@ -40,9 +40,9 @@ Painel web, 1440 × 1160 px. A demonstração histórica usa Campinas em maio de
 
 ## Innovate IT
 
-Interface React do ERP da GTX, com 2048 px de largura. As respostas de login e os dados das tabelas foram simulados localmente. Ocultei a lista de nomes e matrículas no rodapé das capturas.
+Redesign de 2026 do ERP da GTX. As cinco capturas mostram a interface React com 2160 px de largura. O login e os dados foram simulados localmente. A versão premiada em 2024 tinha outra interface.
 
-[Código utilizado](https://github.com/Bieelx/sistema_de_gestao/tree/03ee1f74e1f01473a88cb44ef2f0c5a5469a9857)
+[Código original de 2024](https://github.com/Bieelx/sistema_de_gestao/tree/03ee1f74e1f01473a88cb44ef2f0c5a5469a9857)
 
 <a href="innovate-it/01-login.webp"><img src="innovate-it/01-login.webp" width="420" alt="Login"></a>
 <a href="innovate-it/02-gastos.webp"><img src="innovate-it/02-gastos.webp" width="420" alt="Controle de gastos"></a>
@@ -52,12 +52,44 @@ Interface React do ERP da GTX, com 2048 px de largura. As respostas de login e o
 
 ## OceanSense
 
-Site React em 2048 × 1040 px. O formulário ficou em branco. Os gráficos fazem parte da proposta de monitoramento apresentada no site.
+Redesign de 2026 do site React, em 2160 × 1440 px. O formulário permite revisar um relato no navegador, sem envio. Os gráficos interativos usam dados fictícios.
 
-[Código utilizado](https://github.com/Bieelx/oceansense/tree/f122c807da0a6307def4573f3e4a34ec21b94cc7)
+[Código utilizado](https://github.com/Bieelx/oceansense/tree/d8577cc3437302bf994e82ce19a75cdedf6f3eff)
 
-<a href="oceansense/01-inicio.webp"><img src="oceansense/01-inicio.webp" width="420" alt="Quem somos"></a>
+<a href="oceansense/01-inicio.webp"><img src="oceansense/01-inicio.webp" width="420" alt="Abertura do OceanSense"></a>
 <a href="oceansense/02-missao.webp"><img src="oceansense/02-missao.webp" width="420" alt="Nossa missão"></a>
 <a href="oceansense/03-denuncia.webp"><img src="oceansense/03-denuncia.webp" width="420" alt="Denúncia anônima"></a>
 <a href="oceansense/04-futuro.webp"><img src="oceansense/04-futuro.webp" width="420" alt="Ideias para o futuro"></a>
-<a href="oceansense/05-exemplo.webp"><img src="oceansense/05-exemplo.webp" width="420" alt="Exemplo de gráficos"></a>
+<a href="oceansense/05-exemplo.webp"><img src="oceansense/05-exemplo.webp" width="420" alt="Temperatura e pH do Atlântico com dados simulados"></a>
+
+## Monitor de Lojas
+
+Interface original em 2160 × 1350 px. A demonstração usou dados fictícios, com a consulta às lojas simulada e sem conexão com o SharePoint.
+
+[Monitoramento](monitor-de-lojas/01-monitoramento.webp) · [Resultados](monitor-de-lojas/02-resultados.webp) · [Fila](monitor-de-lojas/03-fila.webp) · [Ações](monitor-de-lojas/04-acoes.webp) · [Histórico](monitor-de-lojas/05-historico.webp)
+
+## Alameda do Sol
+
+Demonstração white label em Next.js, com endereço e lojas fictícias. As cinco capturas mostram o redesign de 2026.
+
+<a href="alameda-do-sol/01-inicio.webp"><img src="alameda-do-sol/01-inicio.webp" width="220" alt="Ilustração da Alameda do Sol na página inicial"></a>
+<a href="alameda-do-sol/02-guia.webp"><img src="alameda-do-sol/02-guia.webp" width="220" alt="Guia de lojas com filtros por categoria"></a>
+<a href="alameda-do-sol/03-loja.webp"><img src="alameda-do-sol/03-loja.webp" width="220" alt="Horário e localização do Café de Rua"></a>
+<a href="alameda-do-sol/04-busca.webp"><img src="alameda-do-sol/04-busca.webp" width="220" alt="Busca por café sem digitar o acento"></a>
+<a href="alameda-do-sol/05-visita.webp"><img src="alameda-do-sol/05-visita.webp" width="220" alt="Endereço, horários e lojas por número"></a>
+
+## Eclipse
+
+Aplicativo nativo para macOS em sessão temporária. A ferramenta de captura carregou cópias locais das páginas no WebKit e combinou o conteúdo com a janela nativa. As imagens mostram a interface, sem testar a navegação pela rede.
+
+<a href="eclipse/01-divisao.webp"><img src="eclipse/01-divisao.webp" width="220" alt="MentalAid e Alameda do Sol em tela dividida no Eclipse"></a>
+<a href="eclipse/02-espacos.webp"><img src="eclipse/02-espacos.webp" width="220" alt="Biblioteca de espaços na barra lateral"></a>
+<a href="eclipse/03-abas.webp"><img src="eclipse/03-abas.webp" width="220" alt="Preferências de abas no macOS"></a>
+
+## MentalAid
+
+Redesign de 2026 do primeiro projeto de Gabriel na FIAP. A [versão de 2023](https://github.com/Bieelx/MentalAid-FIAP/tree/2ce0861c7dd9750b34e4f03ba48f9ab1cc557577) preserva a página original.
+
+<a href="mentalaid/01-inicio.webp"><img src="mentalaid/01-inicio.webp" width="220" alt="Abertura do MentalAid com o retrato original e o controle A+"></a>
+<a href="mentalaid/02-leitura.webp"><img src="mentalaid/02-leitura.webp" width="220" alt="Guia de leitura sobre memória e cotidiano"></a>
+<a href="mentalaid/03-jogo.webp"><img src="mentalaid/03-jogo.webp" width="220" alt="Rodada de Pick Balloon com quatro balões e símbolos"></a>

@@ -2,7 +2,11 @@
 const assert = require('node:assert/strict');
 const { readFileSync, existsSync } = require('node:fs');
 const urls = [...readFileSync('build/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
-assert.equal(new Set(urls).size, 20);
+const { projects } = require('../src/locales/pt/translation.json');
+assert.equal(new Set(urls).size, 2 * (1 + Object.keys(projects).length));
+for (const slug of Object.keys(projects)) {
+  assert.ok(urls.some(url => new URL(url).pathname === '/projetos/' + slug + '/'), slug);
+}
 const titles = new Set();
 for (const url of urls) {
   const { origin, pathname } = new URL(url);

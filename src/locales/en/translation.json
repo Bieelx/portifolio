@@ -92,17 +92,23 @@
       "title": "Monitor de Lojas",
       "badge": "Winner · Claro Innovation Highlight Award 2026.1",
       "summary": "A teammate and I automated the search for apps using the brand without permission. Review time fell from 5 hours to 15 minutes.",
-      "body": "The process was manual and took about 5 hours. It started as a Python script and grew into a small desktop tool with a graphical interface, with executables for Mac and Windows.\n\nIt scrapes both stores, filters out the official apps, saves the suspicious ones as JSON on SharePoint and shows everything in a table with search history. The time dropped to 15 minutes and the detection rate of improper apps tripled in the first month.\n\nBuilt as a pair with Giulia Fukunari, at Digital Management, and recognized with the Claro Innovation Highlight Award 2026.1.",
+      "body": "The team used to check App Store and Google Play results manually. A teammate and I turned a Python script into a desktop app for macOS and Windows. In the first month, the team identified three times as many apps using the brand without permission.\n\nReviewers choose a country and stores, track the scan and check the results. They can mark an app as official, set aside a false positive or add a case to the takedown queue. Each request has its own activity log.\n\nThe screenshots show the original interface running a simulated scan. All apps, users and figures shown are fictional.",
       "features": [
-        "App Store and Google Play scraping, with automatic filtering of official apps",
-        "Graphical interface with a results table and search history",
-        "Executables for Mac and Windows",
-        "Suspicious apps saved as JSON on the team's SharePoint",
-        "From 5h to 15min, with detection tripled in the first month"
+        "Country-specific searches across the App Store and Google Play",
+        "Review of suspicious apps, official apps and false positives",
+        "Takedown queue with notes and activity logs",
+        "Scan reports, monthly charts and Excel exports"
       ],
       "seoTitle": "Monitor de Lojas — Python automation",
       "category": "Automation",
-      "inquiry": "Have a repetitive task to automate?"
+      "inquiry": "Have a repetitive task to automate?",
+      "gallery": [
+        "Simulated scan in progress",
+        "Reviewing app store results",
+        "Takedown requests by status",
+        "Activity log for a request",
+        "Scan reports and monthly request volume"
+      ]
     },
     "blacktrunk": {
       "title": "BlackTrunk",
@@ -176,20 +182,20 @@
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
       "badge": "Winner · FIAP Next 2024",
-      "summary": "I developed the front end of a management system for GTX Tecnologia, a fictional company in Delfia’s FIAP challenge.",
-      "body": "The team needed one place to manage company expenses and records. The expense screen lists the date, description and amount of each entry, with a running total below.\n\nI worked on the React screens and their integration with a Spring Boot API. Each directory pairs a form with a table so users can consult existing records while editing. The screenshots use fictional data.",
+      "summary": "I built the front end of GTX Tecnologia’s ERP for Delfia’s FIAP challenge. In 2026, I redesigned it to make spending easier to compare and records easier to read on mobile.",
+      "body": "GTX Tecnologia, a fictional company in the challenge, needed to manage expenses, payroll and contacts in one place. In 2024, I built the React screens and integrated them with a Spring Boot API. The project won at FIAP Next that year.\n\nThe original expense list showed the total at the bottom. In the 2026 redesign, I moved annual spending next to a monthly chart. Users can now search for an expense by description and edit it on the same screen.\n\nI kept the original deep teal palette and wind farm landscape. On mobile, each record shows the fields that previously required horizontal scrolling. The screenshots show the redesign with sample data.",
       "features": [
-        "Expense tracking with totals and Excel export",
+        "Monthly spending chart, year filter and Excel export",
         "Customer and supplier records with contact details",
         "Employee directory with roles, salaries and payroll totals",
         "Sign-in integration with a Spring Security API"
       ],
       "gallery": [
-        "GTX Tecnologia sign-in",
-        "Expenses and total spending",
-        "Customer records",
-        "Employees and salaries",
-        "Supplier records"
+        "GTX sign-in",
+        "Annual total, monthly spending and transactions",
+        "Editing a customer alongside the directory",
+        "Monthly payroll, roles and salaries",
+        "Supplier services and contact details"
       ],
       "seoTitle": "Innovate IT — React and Spring Boot management system",
       "category": "Business software",
@@ -198,20 +204,20 @@
     "oceansense": {
       "title": "OceanSense",
       "badge": "Winner · Global Solution 2024/1",
-      "summary": "I built the interface for reporting marine pollution anonymously with a location, time, description and photo.",
-      "body": "People who witness pollution need a simple way to document what they saw. I put the report fields on one screen without asking for a name or email address. Users can preview the selected image before continuing.\n\nThe project also proposes tracking water temperature and pH by region. The map and charts illustrate the concept. The team did not connect live sensors to the site.",
+      "summary": "I built the OceanSense interface to simulate marine pollution reports and explore how water temperature and pH vary throughout the year.",
+      "body": "How can someone document pollution without giving personal details? OceanSense asks for a location, date, time and description, with an optional photo. People can review, edit or clear their report. The simulation runs in the browser and sends nothing to authorities.\n\nI built the React front end for FIAP’s 2024 Global Solution. In the 2026 redesign, I kept the original underwater imagery and turned the static charts into an interactive comparison.\n\nSelecting a month shows temperature and pH for the same period. Readers can switch between the Atlantic, Pacific and Indian oceans. All values are simulated. Sensor integration remains a proposal.",
       "features": [
-        "Navigation between project goals, reporting guidance and the form",
-        "Anonymous report form with location, time and notes",
-        "Photo selection and preview in the browser",
-        "Examples of regional monitoring"
+        "Responsive navigation and guidance for documenting pollution",
+        "Anonymous reporting simulation with review and editing",
+        "Local photo preview and removal",
+        "Interactive temperature and pH charts by month and ocean"
       ],
       "gallery": [
-        "OceanSense introduction",
-        "Project goals",
-        "Anonymous report form",
-        "Ocean monitoring proposal",
-        "Sample temperature and pH charts"
+        "OceanSense home page",
+        "Mission and reporting guidance",
+        "Anonymous reporting simulation",
+        "Proposed sensor monitoring",
+        "Simulated Atlantic temperature and pH"
       ],
       "seoTitle": "OceanSense — Marine pollution reporting",
       "category": "Website",
@@ -237,6 +243,65 @@
       "seoTitle": "Forno — Digital menu for pizzerias",
       "category": "Digital menu",
       "inquiry": "Want to take orders via WhatsApp?"
+    },
+    "eclipse": {
+      "title": "Eclipse",
+      "summary": "I built a macOS browser with vertical tabs, separate spaces and a split view for comparing two pages.",
+      "body": "I often switch between code, documentation and design references. I built Eclipse to keep each set of tabs in its own space so I could pick up where I left off.\n\nI used SwiftUI for the interface and WebKit to display web pages. Frequently used sites stay pinned in the sidebar. Folders group references, and each space keeps its own website data.\n\nThe first screenshot shows MentalAid and Alameda do Sol side by side. Both sites adapt to the width of their pane.",
+      "features": [
+        "Vertical tabs, folders and pinned sites",
+        "Separate website data for each space",
+        "Two pages in one window",
+        "Tab suspension and archiving preferences"
+      ],
+      "gallery": [
+        "MentalAid and Alameda do Sol in Eclipse split view",
+        "Spaces library in the sidebar",
+        "Tab settings on macOS"
+      ],
+      "seoTitle": "Eclipse — A macOS browser built with SwiftUI",
+      "category": "macOS app",
+      "inquiry": "Looking to build a macOS app?"
+    },
+    "alameda-do-sol": {
+      "title": "Alameda do Sol",
+      "summary": "I turned a shopping center website into a white-label directory. Each center can use its own branding, colors and store listings.",
+      "body": "Before visiting a shopping center, people want to know where a store is and whether it is open. Each listing brings the unit number, hours and description together. Search handles missing accents and works alongside category filters.\n\nI separated the shopping center data from the React components. One configuration file defines branding, address, hours and tenants. The directory and the list of locations share the same data.\n\nI created Alameda do Sol as a demo with an illustrated shopping street, twelve fictional stores and a sample address.",
+      "features": [
+        "Configurable branding and content",
+        "Search by name, category or description",
+        "Individual listings with hours and unit numbers",
+        "Visitor guide with address and tenant directory"
+      ],
+      "gallery": [
+        "Illustrated Alameda do Sol homepage",
+        "Store directory with category filters",
+        "Café de Rua hours and location",
+        "Searching for café without typing the accent",
+        "Visitor information and stores by unit number"
+      ],
+      "seoTitle": "Alameda do Sol — White-label shopping center website",
+      "category": "White-label website",
+      "inquiry": "Need a store directory with your branding?"
+    },
+    "mentalaid": {
+      "title": "MentalAid",
+      "summary": "My first FIAP project paired a guide to dementia with a game concept. For the redesign, I turned the concept into five playable rounds of Pick Balloon.",
+      "body": "In 2023, my Enterprise Challenge team created MentalAid with older readers in mind. Our first version introduced dementia and invited visitors to play.\n\nIn 2026, I redesigned the website and built the game in JavaScript. I kept the original portrait and our team drawing, organized the reading guide around expandable questions and added a text size control.\n\nIn Pick Balloon, every balloon has a name, color and symbol. Players can try again as often as they like, with no time limit. The game is recreational. The GitHub link opens the original version.",
+      "features": [
+        "Text size control",
+        "Expandable answers and a link for further reading",
+        "Five rounds with visual and written clues",
+        "Touch, mouse and keyboard controls"
+      ],
+      "gallery": [
+        "MentalAid homepage with the original portrait and A+ control",
+        "Reading guide about memory and daily life",
+        "Pick Balloon round with four color and symbol pairs"
+      ],
+      "seoTitle": "MentalAid — My first project at FIAP",
+      "category": "Educational website",
+      "inquiry": "Want to make your content interactive?"
     }
   },
   "about": {

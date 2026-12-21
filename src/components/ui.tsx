@@ -48,12 +48,6 @@ export function Cover({ slug, eager }: { slug: string; eager?: boolean }) {
     <div className="cover">
       {src ? (
         <img {...coverSources(slug, src, eager)} src={src} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
-      ) : slug === 'monitor-de-lojas' ? (
-        <div className="art art--scan" aria-hidden="true">
-          {Array.from({ length: 18 }, (_, i) => (
-            <span key={i} style={vars({ '--i': (i % 6) + Math.floor(i / 6) })} />
-          ))}
-        </div>
       ) : (
         <div className="art art--bars" aria-hidden="true">
           {BARS.map((h, i) => (

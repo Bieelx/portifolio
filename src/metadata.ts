@@ -11,7 +11,7 @@ export function metadata(pathname: string, english: boolean) {
   const url = english ? en : pt;
   const title = project ? `${project.seoTitle} · ${site.name}` : copy.meta.title;
   const description = project?.summary ?? copy.meta.description;
-  const image = project && !['mondrian-charts', 'monitor-de-lojas'].includes(slug)
+  const image = project && slug !== 'mondrian-charts'
     ? `${site.url}/og/${slug}.jpg`
     : `${site.url}/og/home-${english ? 'en' : 'pt'}.jpg`;
   const person = {
@@ -27,7 +27,7 @@ export function metadata(pathname: string, english: boolean) {
     '@context': 'https://schema.org',
     ...(project ? {
       '@type': 'CreativeWork', name: project.title, description, image, url,
-      [slug === 'nexus' || slug === 'neurobalance' ? 'creator' : 'contributor']: person,
+      [['nexus', 'neurobalance', 'eclipse'].includes(slug) ? 'creator' : 'contributor']: person,
     } : { '@type': 'ProfilePage', url, mainEntity: person }),
     inLanguage: english ? 'en' : 'pt-BR',
   };
