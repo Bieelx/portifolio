@@ -1,4 +1,4 @@
-import { useRef, type ReactNode } from 'react';
+import { useRef, type MouseEvent, type ReactNode } from 'react';
 import { motion, useScroll } from 'motion/react';
 import { useTranslation } from 'react-i18next';
 import { certifications, experiences, skills } from '../data/experience';
@@ -7,6 +7,32 @@ import s from './Trajectory.module.css';
 
 type ExperienceText = { role: string; team: string; period: string; description: string };
 type Soft = { title: string; proof: string };
+
+// Mantém o conteúdo nativo visível até o fim do fechamento, inclusive no WebKit.
+function toggleDetails(event: MouseEvent<HTMLElement>) {
+  const details = event.currentTarget.closest('details');
+  const list = details?.querySelector('ul');
+  if (!details || !list || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  event.preventDefault();
+
+  const opening = !details.open || details.hasAttribute('data-closing');
+  const height = details.open ? list.offsetHeight : 0;
+  const opacity = details.open ? Number(getComputedStyle(list).opacity) : 0;
+  list.getAnimations().forEach(animation => animation.cancel());
+  details.open = true;
+  details.toggleAttribute('data-closing', !opening);
+  const animation = list.animate(
+    [
+      { height: height + 'px', opacity },
+      { height: (opening ? list.scrollHeight : 0) + 'px', opacity: opening ? 1 : 0 },
+    ],
+    { duration: 260, easing: getComputedStyle(details).getPropertyValue('--ease').trim() },
+  );
+  animation.onfinish = () => {
+    details.open = opening;
+    details.removeAttribute('data-closing');
+  };
+}
 
 function Block({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -63,7 +89,7 @@ export default function Trajectory() {
       </Block>
 
       <details className={s.more}>
-        <summary>{t('path.softSkills')}</summary>
+        <summary onClick={toggleDetails}>{t('path.softSkills')}</summary>
         <ul className={s.rows}>
           {soft.map(item => (
             <li key={item.title}>
@@ -75,7 +101,7 @@ export default function Trajectory() {
       </details>
 
       <details className={s.more}>
-        <summary>{t('path.certifications')}</summary>
+        <summary onClick={toggleDetails}>{t('path.certifications')}</summary>
         <ul className={s.rows}>
           {certifications.map(cert => (
             <li key={cert.name}>

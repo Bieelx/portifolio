@@ -31,26 +31,22 @@ export default function CasePage() {
 
       <header className={s.head}>
         <h1>{tx.title}</h1>
-        <Reveal delay={0.25}>
-          <p className={s.summary}>{tx.summary}</p>
-          <p className={s.tags}>
-            <span className="chip">
-              {project.org}, {project.year}
-            </span>
-            {tx.badge && <span className="chip">{tx.badge}</span>}
-            {project.access && <span className="chip">{t(`work.${project.access}`)}</span>}
-            {project.links?.map((link) => (
-              <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className={`chip ${s.ext}`}>
-                {link.label} <Arrow size={11} />
-              </a>
-            ))}
-          </p>
-        </Reveal>
+        <p className={s.summary}>{tx.summary}</p>
+        <p className={s.tags}>
+          <span className="chip">
+            {project.org}, {project.year}
+          </span>
+          {tx.badge && <span className="chip">{tx.badge}</span>}
+          {project.access && <span className="chip">{t(`work.${project.access}`)}</span>}
+          {project.links?.map((link) => (
+            <a key={link.href} href={link.href} target="_blank" rel="noopener noreferrer" className={`chip ${s.ext}`}>
+              {link.label} <Arrow size={11} />
+            </a>
+          ))}
+        </p>
       </header>
 
-      <Reveal delay={0.35}>
-        <Cover slug={project.slug} eager />
-      </Reveal>
+      <Cover slug={project.slug} eager />
 
       <div className={s.content}>
         <Reveal className={s.aside}>

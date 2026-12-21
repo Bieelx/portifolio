@@ -98,7 +98,7 @@
   transition: transform 0.25s var(--ease);
 }
 
-.more[open] summary::after {
+.more[open]:not([data-closing]) summary::after {
   transform: rotate(45deg);
 }
 
@@ -111,7 +111,11 @@
   border-bottom: 1px solid var(--line);
 }
 
-.more ul {
+.rows {
+  overflow: hidden;
+}
+
+.rows li:last-child {
   padding-bottom: var(--space-4);
 }
 

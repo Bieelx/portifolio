@@ -132,8 +132,26 @@
     color: var(--bg);
   }
 
+  .menu path {
+    stroke: currentColor;
+    stroke-width: 1.5;
+    transform-origin: center;
+    transform: translateY(-3px);
+    transition: transform 200ms var(--ease);
+  }
+
+  .menu path + path { transform: translateY(3px); }
+  .menu[aria-expanded="true"] path { transform: rotate(45deg); }
+  .menu[aria-expanded="true"] path + path { transform: rotate(-45deg); }
+
   .links {
-    display: none;
+    display: block;
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
+    transform-origin: top right;
+    transform: translateY(-6px) scale(0.98);
+    transition: opacity 150ms ease-out, transform 210ms var(--ease), visibility 150ms;
     position: absolute;
     inset: calc(100% + 8px) 0 auto;
     max-height: calc(100dvh - 88px);
@@ -146,7 +164,10 @@
   }
 
   .menu[aria-expanded="true"] + .links {
-    display: block;
+    visibility: visible;
+    pointer-events: auto;
+    opacity: 1;
+    transform: none;
   }
 
   .links a {

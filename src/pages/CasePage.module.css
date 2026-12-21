@@ -2,6 +2,23 @@
   padding-block: calc(var(--nav-h) + var(--space-6)) var(--space-7);
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .head {
+    animation: enter 240ms var(--ease);
+  }
+
+  .page > :global(.cover) {
+    animation: enter 280ms 40ms var(--ease) backwards;
+  }
+}
+
+@keyframes enter {
+  from {
+    opacity: 0.45;
+    transform: translateY(12px);
+  }
+}
+
 .back {
   display: inline-flex;
   align-items: center;

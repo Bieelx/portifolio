@@ -65,6 +65,21 @@ export default function Navbar() {
   const [hovered, setHovered] = useState<string | null>(null);
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
+  const nav = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    // Em telas de toque, o botão pode perder o foco antes do clique.
+    function closeOutside(event: Event) {
+      if (event.target instanceof Node && !nav.current?.contains(event.target)) setOpen(false);
+    }
+    document.addEventListener('pointerdown', closeOutside);
+    document.addEventListener('focusin', closeOutside);
+    return () => {
+      document.removeEventListener('pointerdown', closeOutside);
+      document.removeEventListener('focusin', closeOutside);
+    };
+  }, [open]);
+
   const highlighted = hovered ?? active;
   const lang = i18n.resolvedLanguage === 'en' ? 'en' : 'pt';
 
@@ -72,9 +87,7 @@ export default function Navbar() {
     <header className={s.bar}>
       <nav
         className={s.nav}
-        onBlur={(event) => {
-          if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false);
-        }}
+        ref={nav}
         onKeyDown={(event) => {
           if (open && event.key === 'Escape') {
             setOpen(false);
@@ -93,12 +106,13 @@ export default function Navbar() {
           aria-controls="nav-links"
           onClick={(event) => {
             event.currentTarget.focus();
-            setOpen(!open);
+            setOpen(current => !current);
           }}
         >
           Menu
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
-            <path d={open ? 'M3 3l10 10M3 13L13 3' : 'M1 5h14M1 11h14'} stroke="currentColor" strokeWidth="1.5" />
+            <path d="M1 8h14" />
+            <path d="M1 8h14" />
           </svg>
         </button>
         <ul id="nav-links" className={s.links} onClick={() => setOpen(false)} onMouseLeave={() => setHovered(null)}>
