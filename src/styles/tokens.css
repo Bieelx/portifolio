@@ -1,3 +1,10 @@
+@font-face {
+  font-family: Geist;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url('/fonts/geist-latin.woff2') format('woff2');
+}
+
 /* Tokens do site. Tudo que é cor, tipo, espaço, raio ou curva de movimento sai daqui. */
 :root {
   /* tipo */

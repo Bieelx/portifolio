@@ -1,13 +1,13 @@
 {
   "short_name": "Gabriel Araujo",
-  "name": "Gabriel Araujo · Desenvolvedor fullstack",
-  "description": "Desenvolvedor fullstack. Crio lojas virtuais, aplicativos e automações, do design ao código.",
+  "name": "Gabriel Araujo · Desenvolvedor full stack",
+  "description": "Desenvolvedor full stack. Crio lojas virtuais, aplicativos e automações, do design ao código.",
   "icons": [
     { "src": "logo.ico", "sizes": "64x64 32x32 24x24 16x16", "type": "image/x-icon" },
     { "src": "logo192.png", "type": "image/png", "sizes": "192x192" },
     { "src": "logo512.png", "type": "image/png", "sizes": "512x512" }
   ],
-  "start_url": ".",
+  "start_url": "/",
   "display": "standalone",
   "theme_color": "#F4F3EF",
   "background_color": "#F4F3EF"

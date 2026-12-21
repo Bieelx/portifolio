@@ -1,29 +1,41 @@
 {
   "meta": {
-    "title": "Gabriel Araujo · Fullstack developer"
+    "title": "Gabriel Araujo — Full-stack developer in React and Python",
+    "description": "Explore Gabriel Araujo’s full-stack projects, from Shopify stores and mobile apps to Python automation. Get in touch about your project.",
+    "notFound": "Page not found"
   },
   "nav": {
-    "work": "Work",
+    "work": "Projects",
     "about": "About",
     "path": "Path",
     "contact": "Contact",
     "theme": "Switch between light and dark theme",
-    "lang": "Switch language to Portuguese"
+    "lang": "PT — Switch to Portuguese"
   },
   "hero": {
     "status": "Full-stack developer",
-    "tagline": "From design to code, I build online stores, apps and automations.",
-    "cta": "See work",
+    "tagline": "From design to code, I build dashboards, apps, online stores, web platforms, automations, websites and integrations.",
+    "cta": "View projects",
     "cv": "Download résumé",
     "lead": "From design to code, I build",
     "rotating": [
-      "online stores.",
+      "dashboards.",
       "apps.",
-      "automations."
-    ]
+      "online stores.",
+      "web platforms.",
+      "automations.",
+      "websites.",
+      "integrations."
+    ],
+    "talk": "Discuss a project",
+    "intro": "I handle design, development and integrations for online stores, apps and automations.",
+    "prev": "Previous project",
+    "next": "Next project",
+    "pause": "Pause animations",
+    "play": "Resume animations"
   },
   "work": {
-    "title": "Work",
+    "title": "Projects",
     "others": "Other projects",
     "where": "Where",
     "year": "Year",
@@ -32,11 +44,11 @@
     "links": "Links",
     "internal": "Internal project",
     "private": "Private repository",
-    "back": "Work",
+    "back": "Projects",
     "built": "What I built",
     "gallery": "Gallery",
-    "next": "Next case",
-    "viewCase": "View case",
+    "next": "Next project",
+    "viewCase": "View project",
     "closeGallery": "Close gallery",
     "previousImage": "Previous image",
     "nextImage": "Next image"
@@ -52,18 +64,22 @@
         "Chart tokens derived from theme tokens, with theme support",
         "Runs offline, no CDN, consuming the Mondrian packages as peer dependencies",
         "Mondrian Dash: interactive dashboard with a built-in table, fully customizable"
-      ]
+      ],
+      "seoTitle": "Mondrian — React chart library",
+      "category": "Design system",
+      "inquiry": "Need components for your product?"
     },
     "suspredict": {
       "title": "SusPredict",
       "badge": "Winner · FIAP Next 2026",
-      "summary": "I built a React dashboard that helps public health managers track case counts and spot potential supply shortages.",
-      "body": "When case counts rise, which supplies need attention first? That question shaped SusPredict, the final project I built with four classmates at FIAP.\n\nI designed the flow from the municipal overview to the alert center and individual supply forecasts. I also wrote the Python script that downloads DATASUS records and filters them by municipality code.\n\nThe screenshots show the Campinas demo for May 2024. It pairs historical case counts with simulated inventory data.",
+      "summary": "I built the front end and back end of SusPredict, a dashboard that helps health managers anticipate supply shortages.",
+      "body": "When case counts rise, which supplies need attention first? That question shaped SusPredict, the final project I built with four classmates at FIAP.\n\nI built the entire React front end and Python back end, including the API and the DATASUS data pipeline. Yasmin and Ariadine handled the data science work.\n\nThe screenshots show the Campinas demo for May 2024. It pairs historical case counts with simulated inventory data.",
       "features": [
         "Wireframes, typography and shared interface components",
         "React and Recharts visualizations with data grouped by time period",
         "Microdata collection with PySUS and filtering by IBGE municipality code",
-        "Interface for drafting a preliminary technical study (ETP)"
+        "Interface for drafting a preliminary technical study (ETP)",
+        "API connecting municipal data to the dashboard"
       ],
       "gallery": [
         "Demo access",
@@ -71,12 +87,15 @@
         "Supply alerts by priority",
         "Consumption and stock forecasts",
         "Draft preliminary study in Documents"
-      ]
+      ],
+      "seoTitle": "SusPredict — Public health dashboard with DATASUS data",
+      "category": "Dashboard",
+      "inquiry": "Need a dashboard for your data?"
     },
     "monitor-de-lojas": {
       "title": "Monitor de Lojas",
       "badge": "Winner · Claro Innovation Highlight Award 2026.1",
-      "summary": "A tool that automated the monitoring of unauthorized apps using the Claro brand on the App Store and Google Play.",
+      "summary": "A teammate and I automated the search for apps using the brand without permission. Review time fell from 5 hours to 15 minutes.",
       "body": "The process was manual and took about 5 hours. It started as a Python script and grew into a small desktop tool with a graphical interface, with executables for Mac and Windows.\n\nIt scrapes both stores, filters out the official apps, saves the suspicious ones as JSON on SharePoint and shows everything in a table with search history. The time dropped to 15 minutes and the detection rate of improper apps tripled in the first month.\n\nBuilt as a pair with Giulia Fukunari, at Digital Management, and recognized with the Claro Innovation Highlight Award 2026.1.",
       "features": [
         "App Store and Google Play scraping, with automatic filtering of official apps",
@@ -84,12 +103,15 @@
         "Executables for Mac and Windows",
         "Suspicious apps saved as JSON on the team's SharePoint",
         "From 5h to 15min, with detection tripled in the first month"
-      ]
+      ],
+      "seoTitle": "Monitor de Lojas — Python automation",
+      "category": "Automation",
+      "inquiry": "Have a repetitive task to automate?"
     },
     "blacktrunk": {
       "title": "BlackTrunk",
       "summary": "I migrated BlackTrunk’s store from Wix to Shopify. I built a leaderboard and a section where athletes unlock exclusive shirts by setting personal records in the bench press or squat.",
-      "body": "A fitness and powerlifting apparel store, migrated from Wix to Shopify Hydrogen for better performance and a visual identity aligned with the brand.\n\nThe homepage has a hero carousel, best sellers and an \"exclusives\" area, where t-shirts are unlocked when the customer hits personal records on bench press or squat. The product page has a gallery, variant selection and a side cart with recommendations and coupons. One of the main challenges was building a leaderboard of the heaviest lifts by customers, reinforcing the community side of the brand.\n\nI also owned the design system, connected Supabase as the database and ran security tests before launch.",
+      "body": "How could a clothing store capture the competition of a workout? I built a leaderboard and a collection that athletes unlock by setting a personal record in the bench press or squat.\n\nI moved the store from Wix to Shopify Hydrogen, built the design system and integrated Supabase. Shoppers can select a size and color, then apply a discount in the cart drawer.",
       "features": [
         "Homepage with carousel, best sellers and \"exclusives\" unlocked by personal records",
         "Product page with gallery, variants and a side cart with recommendations and coupons",
@@ -105,13 +127,16 @@
         "T-shirt details",
         "Bench press leaderboard",
         "Shopping cart drawer"
-      ]
+      ],
+      "seoTitle": "BlackTrunk — Shopify Hydrogen store migration",
+      "category": "Shopify store",
+      "inquiry": "Building or upgrading your online store?"
     },
     "neurobalance": {
       "title": "NeuroBalance",
       "badge": "Winner · Global Solution 2025/2",
-      "summary": "My team and I built a workplace wellbeing app where people can check in by voice or text in one minute.",
-      "body": "The challenge was to fit a short break into the workday. From the home screen, people can record a voice note or type. Those who prefer typing can pick a mood and add context.\n\nThe app also offers a guided breathing break. For managers, we designed a team overview that keeps individual identities private.\n\nI built NeuroBalance with Mikael Palmeira and Vinicius Mascarenhas, under the guidance of Fabio H. Pimentel and Lucas Ribeiro Mata.",
+      "summary": "I built NeuroBalance end to end in React Native. People can check in by voice or text in one minute.",
+      "body": "The challenge was to fit a short break into the workday. From the home screen, people can record a voice note or type. Those who prefer typing can pick a mood and add context.\n\nThe app also offers a guided breathing break. For managers, I designed a team overview that keeps individual identities private.\n\nI handled all app development. The project also credits Mikael Palmeira and Vinicius Mascarenhas, with guidance from Fabio H. Pimentel and Lucas Ribeiro Mata.",
       "features": [
         "Voice and text check-ins with sentiment analysis using Gemini",
         "Activity history with streaks and monthly check-in counts",
@@ -124,12 +149,15 @@
         "Voice check-in",
         "Mood and text entry",
         "Guided breathing"
-      ]
+      ],
+      "seoTitle": "NeuroBalance — React Native wellbeing app",
+      "category": "Mobile app",
+      "inquiry": "Ready to build your app?"
     },
     "nexus": {
       "title": "Nexus",
       "badge": "Top 3 · FIAP Next 2025",
-      "summary": "I helped build a Flutter app where students learn digital security, test their knowledge and ask classmates for help.",
+      "summary": "I built Nexus end to end in Flutter. The app brings together digital security courses, quizzes and study groups.",
       "body": "Students choose courses by topic and difficulty. They can start with account security, explore artificial intelligence or learn to recognize phishing attempts.\n\nThe Quick Challenge awards points for correct answers across ten questions. Students can discuss questions with their peers or ask Lua, the in-app assistant. The gallery shows sample courses from the project.",
       "features": [
         "Course catalog by level with Markdown lessons",
@@ -144,7 +172,10 @@
         "Course catalog",
         "Quick Challenge",
         "Breach lookup"
-      ]
+      ],
+      "seoTitle": "Nexus — Digital security app in Flutter",
+      "category": "Mobile app",
+      "inquiry": "Building a learning platform?"
     },
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
@@ -163,7 +194,10 @@
         "Customer records",
         "Employees and salaries",
         "Supplier records"
-      ]
+      ],
+      "seoTitle": "Innovate IT — React and Spring Boot management system",
+      "category": "Business software",
+      "inquiry": "Need software for your operations?"
     },
     "oceansense": {
       "title": "OceanSense",
@@ -182,7 +216,10 @@
         "Anonymous report form",
         "Ocean monitoring proposal",
         "Sample temperature and pH charts"
-      ]
+      ],
+      "seoTitle": "OceanSense — Marine pollution reporting",
+      "category": "Website",
+      "inquiry": "Need a website for your initiative?"
     },
     "forno": {
       "title": "Forno",
@@ -200,39 +237,46 @@
         "Large Margherita and Pepperoni pizza with an estimated total of R$76",
         "Mobile delivery form with Pix payment selected",
         "Mobile order message preview"
-      ]
+      ],
+      "seoTitle": "Forno — Digital menu for pizzerias",
+      "category": "Digital menu",
+      "inquiry": "Want to take orders via WhatsApp?"
     }
   },
   "about": {
     "title": "About",
     "photoAlt": "Portrait of Gabriel Araujo",
     "text": [
-      "I’m Gabriel, a full-stack developer with a degree in Information Systems from FIAP. I like working on a project from the first sketches through launch.",
-      "I start by learning how people will use the product. For BlackTrunk, that meant bringing gym culture into the store. For SusPredict, it meant helping healthcare managers see what needed attention first.",
-      "Outside of work I keep shipping personal projects and use AI every day to go further and faster. The rest of the routine is coffee, training and games."
+      "I’m Gabriel, a full-stack developer with a degree in Information Systems from FIAP. I like to understand how people work before designing the first screen.",
+      "For BlackTrunk, I turned personal records into a way to unlock exclusive products. For SusPredict, I built the system that helps health managers track supplies.",
+      "Away from the keyboard, I enjoy working out, gaming and coffee."
     ],
     "areas": [
       {
-        "title": "Front end and Design Systems",
-        "desc": "React, TypeScript, components, tokens and accessibility"
+        "title": "Websites and stores",
+        "desc": "Company websites, landing pages and Shopify stores.",
+        "project": "blacktrunk"
       },
       {
-        "title": "Fullstack and Data",
-        "desc": "Python, SQL, Node.js, Supabase and data pipelines"
+        "title": "Apps and systems",
+        "desc": "Mobile apps, web platforms and dashboards.",
+        "project": "neurobalance"
       },
       {
-        "title": "AI and Product",
-        "desc": "AI applied to product, automation, CRO and A/B testing"
+        "title": "Automation and AI",
+        "desc": "System integrations, data processing and Python automation.",
+        "project": "monitor-de-lojas"
       }
-    ]
+    ],
+    "services": "What I can build for you"
   },
   "path": {
     "title": "Path",
     "experience": "Experience",
     "current": "Current",
     "education": "Education",
-    "hardSkills": "Hard skills",
-    "softSkills": "Soft skills",
+    "hardSkills": "Technologies",
+    "softSkills": "How I work",
     "certifications": "Certifications",
     "languages": "Languages",
     "educationItem": {
@@ -256,11 +300,7 @@
       },
       {
         "title": "Bridge between design, data and business",
-        "proof": "On SusPredict, I handled data collection, interface design and React development."
-      },
-      {
-        "title": "Problem solving",
-        "proof": "I automated the search for unauthorized apps, cutting review time from 5 hours to 15 minutes."
+        "proof": "I built the front end and back end of SusPredict in collaboration with the data science team."
       }
     ]
   },
@@ -275,7 +315,7 @@
       "role": "Intern at the CCoE (job rotation)",
       "team": "",
       "period": "Aug 2025 to Nov 2026",
-      "description": "I worked on data analysis, conversion optimization and design. A teammate and I built a tool to track brand misuse in app stores."
+      "description": "I worked on data, conversion and design. A teammate and I automated monitoring for unauthorized apps, cutting review time from 5 hours to 15 minutes."
     },
     "csn": {
       "role": "RPA Development Intern",
@@ -337,7 +377,11 @@
     "heading": "Let's build something together?",
     "email": "Email",
     "cv": "Résumé",
-    "cvValue": "Download PDF"
+    "cvValue": "Download PDF",
+    "hint": "Tell me what you want to build, who it’s for and when you need it.",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "subject": "Project inquiry inspired by {{title}}"
   },
   "footer": {
     "built": "Built with Vite, React and TypeScript"

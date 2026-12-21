@@ -1,50 +1,19 @@
 import type { CSSProperties, ReactNode } from 'react';
 import { motion } from 'motion/react';
-import { imagesFor } from '../data/images';
+import { coverSources, imagesFor } from '../data/images';
 
-const EASE = [0.22, 1, 0.36, 1] as const;
-
-// Entrada curta ao rolar, uma vez por bloco.
+// A página é legível antes da hidratação. O movimento de entrada é apenas posicional.
 export function Reveal({ children, delay = 0, className }: { children: ReactNode; delay?: number; className?: string }) {
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: 10 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: '48px' }}
-      transition={{ duration: 0.8, ease: EASE, delay }}
+      initial={false}
+      whileInView={{ y: [6, 0] }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.35, delay }}
     >
       {children}
     </motion.div>
-  );
-}
-
-// Texto que entra palavra por palavra. Leitores de tela recebem a frase inteira.
-export function Words({ text, delay = 0 }: { text: string; delay?: number }) {
-  return (
-    <>
-      <span className="sr-only">{text}</span>
-      <motion.span
-        aria-hidden="true"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        transition={{ staggerChildren: 0.045, delayChildren: delay }}
-      >
-        {text.split(' ').map((word, i) => (
-          <motion.span
-            key={i}
-            style={{ display: 'inline-block', whiteSpace: 'pre' }}
-            variants={{
-              hidden: { opacity: 0, y: '0.35em', filter: 'blur(10px)' },
-              visible: { opacity: 1, y: 0, filter: 'blur(0px)', transition: { duration: 0.8, ease: EASE } },
-            }}
-          >
-            {word + ' '}
-          </motion.span>
-        ))}
-      </motion.span>
-    </>
   );
 }
 
@@ -53,7 +22,7 @@ export function Section({ id, title, children }: { id: string; title: string; ch
     <section id={id} className="section">
       <div className="container">
         <h2 className="section__title">
-          <Words text={title} />
+          {title}
         </h2>
         {children}
       </div>
@@ -78,7 +47,7 @@ export function Cover({ slug, eager }: { slug: string; eager?: boolean }) {
   return (
     <div className="cover">
       {src ? (
-        <img src={src} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+        <img {...coverSources(slug, src, eager)} src={src} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" />
       ) : slug === 'monitor-de-lojas' ? (
         <div className="art art--scan" aria-hidden="true">
           {Array.from({ length: 18 }, (_, i) => (

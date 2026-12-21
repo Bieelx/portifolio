@@ -8,15 +8,7 @@ export const experiences: Experience[] = [
   { id: 'csn', company: 'CSN' },
 ];
 
-// Rótulos dos grupos no i18n em `skills.<id>`.
-export const skillGroups: { id: string; items: string[] }[] = [
-  { id: 'frontend', items: ['React', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Vite', 'Framer Motion'] },
-  { id: 'designSystems', items: ['Componentização', 'tokens', 'theming', 'Apache ECharts'] },
-  { id: 'backend', items: ['Python', 'SQL', 'Node.js', 'Rust', 'Spring Boot', 'Supabase', 'Firebase', 'MySQL', 'PostgreSQL', 'PySpark', 'Databricks'] },
-  { id: 'product', items: ['GA4', 'GTM', 'VWO', 'CRO', 'A/B testing'] },
-  { id: 'ai', items: ['Claude API', 'Claude Code', 'Gemini API', 'Ollama'] },
-  { id: 'automation', items: ['Python', 'UiPath'] },
-];
+export const skills = ['React', 'TypeScript', 'React Native', 'Flutter', 'Shopify', 'Node.js', 'Python', 'SQL', 'Firebase', 'Supabase'];
 
 export const certifications: { name: string; issuer: string }[] = [
   { name: 'Claude 101', issuer: 'Anthropic' },

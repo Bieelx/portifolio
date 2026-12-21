@@ -60,7 +60,7 @@ function toggleTheme(event: MouseEvent) {
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const active = useActiveSection(pathname);
   const [hovered, setHovered] = useState<string | null>(null);
   const [open, setOpen] = useState(false);
@@ -69,7 +69,7 @@ export default function Navbar() {
   const lang = i18n.resolvedLanguage === 'en' ? 'en' : 'pt';
 
   return (
-    <motion.header className={s.bar} initial={{ y: -24, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1], delay: 0.2 }}>
+    <header className={s.bar}>
       <nav
         className={s.nav}
         onBlur={(event) => {
@@ -104,16 +104,21 @@ export default function Navbar() {
         <ul id="nav-links" className={s.links} onClick={() => setOpen(false)} onMouseLeave={() => setHovered(null)}>
           {LINKS.map((l) => (
             <li key={l.key} onMouseEnter={() => setHovered(l.hash)}>
-              <Link to={`/#${l.hash}`} aria-current={active === l.hash ? 'true' : undefined}>
+              <Link to={l.hash === 'contato' ? '#contato' : `/#${l.hash}`} aria-current={active === l.hash ? 'true' : undefined}>
                 {highlighted === l.hash && <motion.span layoutId="nav-pill" className={s.pill} transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}
                 <span>{t(`nav.${l.key}`)}</span>
               </Link>
             </li>
           ))}
         </ul>
-        <button type="button" className={s.control} onClick={() => i18n.changeLanguage(lang === 'pt' ? 'en' : 'pt')} aria-label={t('nav.lang')}>
+        <a
+          className={s.control}
+          href={`${lang === 'pt' ? '/en' : ''}${pathname}${hash}`}
+          hrefLang={lang === 'pt' ? 'en' : 'pt-BR'}
+          aria-label={t('nav.lang')}
+        >
           {lang === 'pt' ? 'EN' : 'PT'}
-        </button>
+        </a>
         <button type="button" className={`${s.control} ${s.theme}`} onClick={toggleTheme} aria-label={t('nav.theme')}>
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
             <circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" strokeWidth="1.5" />
@@ -121,6 +126,6 @@ export default function Navbar() {
           </svg>
         </button>
       </nav>
-    </motion.header>
+    </header>
   );
 }

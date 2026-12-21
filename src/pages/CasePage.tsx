@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState } from 'react';
-import { Link, Navigate, useParams } from 'react-router';
+import Contact from '../components/Contact';
+import { useRef, useState } from 'react';
+import { Link, useParams } from 'react-router';
 import { useTranslation } from 'react-i18next';
+import { NotFound } from './NotFound';
 import { projects } from '../data/projects';
 import { imagesFor } from '../data/images';
 import { site } from '../data/site';
-import { Arrow, Cover, Reveal, Words } from '../components/ui';
+import { Arrow, Cover, Reveal } from '../components/ui';
 import type { ProjectText } from '../components/Work';
 import s from './CasePage.module.css';
 
@@ -13,16 +15,12 @@ export default function CasePage() {
   const { t } = useTranslation();
   const index = projects.findIndex((p) => p.slug === slug);
   const project = projects[index];
-  const title = project ? t(`projects.${project.slug}.title`) : '';
-
-  useEffect(() => {
-    if (title) document.title = `${title} · ${site.name}`;
-  }, [title]);
-
-  if (!project) return <Navigate to="/" replace />;
+  if (!project) return <NotFound />;
 
   const tx = t(`projects.${project.slug}`, { returnObjects: true }) as ProjectText;
-  const gallery = imagesFor(project.slug).slice(1);
+  const screenshots = imagesFor(project.slug).slice(1);
+  const order = project.galleryOrder ?? screenshots.map((_, i) => i);
+  const gallery = order.map(i => screenshots[i]);
   const next = projects[(index + 1) % projects.length];
 
   return (
@@ -32,9 +30,7 @@ export default function CasePage() {
       </Link>
 
       <header className={s.head}>
-        <h1>
-          <Words text={tx.title} />
-        </h1>
+        <h1>{tx.title}</h1>
         <Reveal delay={0.25}>
           <p className={s.summary}>{tx.summary}</p>
           <p className={s.tags}>
@@ -87,8 +83,10 @@ export default function CasePage() {
       </div>
 
       {gallery.length > 0 && (
-        <Gallery key={project.slug} images={gallery} project={tx} mobile={project.mobile} />
+        <Gallery key={project.slug} images={gallery} project={{ ...tx, gallery: order.map(i => tx.gallery?.[i] ?? '') }} mobile={project.mobile} />
       )}
+
+      <Contact project={tx} />
 
       <Link to={`/projetos/${next.slug}/`} className={s.next}>
         <span className="muted small">{t('work.next')}</span>

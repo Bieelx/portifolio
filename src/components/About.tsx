@@ -1,9 +1,10 @@
+import { Link } from 'react-router';
 import { useTranslation } from 'react-i18next';
 import photo from '../img/eu.webp';
-import { Reveal, Section } from './ui';
+import { Arrow, Reveal, Section } from './ui';
 import s from './About.module.css';
 
-type Area = { title: string; desc: string };
+type Area = { title: string; desc: string; project: string };
 
 export default function About() {
   const { t } = useTranslation();
@@ -25,13 +26,15 @@ export default function About() {
         </div>
       </div>
 
+      <h2 className={s.services}>{t('about.services')}</h2>
       <ul className={s.areas}>
-        {areas.map((area, i) => (
+        {areas.map((area) => (
           <li key={area.title}>
-            <Reveal delay={i * 0.1} className={s.area}>
+            <Link className={s.area} to={`/projetos/${area.project}/`}>
               <h3>{area.title}</h3>
               <p className="muted small">{area.desc}</p>
-            </Reveal>
+              <span className="small">{t(`projects.${area.project}.title`)} <Arrow /></span>
+            </Link>
           </li>
         ))}
       </ul>

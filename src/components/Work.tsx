@@ -4,7 +4,7 @@ import { projects } from '../data/projects';
 import { Arrow, Cover, Reveal, Section } from './ui';
 import s from './Work.module.css';
 
-export type ProjectText = { title: string; summary: string; body: string; features: string[]; badge?: string; gallery?: string[] };
+export type ProjectText = { title: string; category: string; inquiry: string; summary: string; body: string; features: string[]; badge?: string; gallery?: string[] };
 
 export default function Work() {
   const { t } = useTranslation();
@@ -22,7 +22,7 @@ export default function Work() {
               <Reveal delay={i % 2 ? 0.1 : 0}>
                 <Link to={`/projetos/${p.slug}/`} className={s.case}>
                   <div className={s.media}>
-                    <Cover slug={p.slug} eager={i === 0} />
+                    <Cover slug={p.slug} />
                     <span className={s.go} aria-hidden="true">
                       <Arrow size={16} />
                     </span>
@@ -32,12 +32,10 @@ export default function Work() {
                     <span className="muted small">{p.year}</span>
                   </div>
                   <p className="muted">{tx.summary}</p>
-                  {tx.badge && (
-                    <p className={s.tags}>
-                      {p.org !== tx.title && <span className="chip">{p.org}</span>}
-                      <span className="chip">{tx.badge}</span>
-                    </p>
-                  )}
+                  <p className={s.tags}>
+                    <span className="chip">{tx.category}</span>
+                    {tx.badge && <span className="chip">{tx.badge}</span>}
+                  </p>
                 </Link>
               </Reveal>
             </li>

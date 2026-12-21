@@ -1,42 +1,48 @@
 import { useEffect } from 'react';
-import { Navigate, Route, Routes, useLocation } from 'react-router';
-import { motion } from 'motion/react';
+import { Route, Routes, useLocation } from 'react-router';
 import { useTranslation } from 'react-i18next';
+import { metadata } from './metadata';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import CasePage from './pages/CasePage';
-
-// Troca de rota volta pro topo; links com hash (/#trabalho) rolam até a seção.
-function ScrollManager() {
-  const { pathname, hash, key } = useLocation();
-  useEffect(() => {
-    const target = hash && document.getElementById(decodeURIComponent(hash.slice(1)));
-    if (target) target.scrollIntoView();
-    else window.scrollTo({ top: 0, behavior: 'instant' });
-  }, [pathname, hash, key]);
-  return null;
-}
+import { NotFound } from './pages/NotFound';
 
 export default function App() {
   const { i18n } = useTranslation();
-  const { pathname } = useLocation();
+  const { pathname, hash, key } = useLocation();
+
   useEffect(() => {
-    document.documentElement.lang = i18n.resolvedLanguage === 'en' ? 'en' : 'pt-BR';
-  }, [i18n.resolvedLanguage]);
+    const target = hash && document.getElementById(hash.slice(1));
+    if (target) target.scrollIntoView();
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname, hash, key]);
+
+  useEffect(() => {
+    const page = metadata(pathname, i18n.language === 'en');
+    document.documentElement.lang = page.schema.inLanguage;
+    document.title = page.title;
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', page.url);
+    for (const [lang, href] of Object.entries(page.alternates)) {
+      document.querySelector(`link[hreflang="${lang}"]`)?.setAttribute('href', href);
+    }
+    for (const [name, value] of Object.entries(page.tags)) {
+      document.querySelector(`meta[name="${name}"], meta[property="${name}"]`)?.setAttribute('content', value);
+    }
+    const json = document.querySelector('script[type="application/ld+json"]');
+    if (json) json.textContent = JSON.stringify(page.schema);
+  }, [pathname, i18n.language]);
 
   return (
     <>
-      <ScrollManager />
       <Navbar />
-      {/* key por rota: cada página entra com um fade curto */}
-      <motion.main key={pathname} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.5 }}>
+      <main key={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/projetos/:slug" element={<CasePage />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
-      </motion.main>
+      </main>
       <Footer />
     </>
   );

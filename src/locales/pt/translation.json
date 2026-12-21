@@ -1,29 +1,41 @@
 {
   "meta": {
-    "title": "Gabriel Araujo · Desenvolvedor fullstack"
+    "title": "Gabriel Araujo — Desenvolvedor full stack em React e Python",
+    "description": "Conheça o trabalho de Gabriel Araujo, desenvolvedor full stack. Veja lojas em Shopify, aplicativos e automações em Python e entre em contato.",
+    "notFound": "Página não encontrada"
   },
   "nav": {
-    "work": "Trabalho",
+    "work": "Projetos",
     "about": "Sobre",
     "path": "Trajetória",
     "contact": "Contato",
     "theme": "Alternar entre tema claro e escuro",
-    "lang": "Mudar idioma para inglês"
+    "lang": "EN — Mudar idioma para inglês"
   },
   "hero": {
-    "status": "Desenvolvedor fullstack",
-    "tagline": "Do design ao código, crio lojas virtuais, aplicativos e automações.",
-    "cta": "Ver trabalhos",
+    "status": "Desenvolvedor full stack",
+    "tagline": "Do design ao código, crio painéis de dados, aplicativos, lojas virtuais, sistemas web, automações, sites e integrações.",
+    "cta": "Ver projetos",
     "cv": "Baixar currículo",
     "lead": "Do design ao código, crio",
     "rotating": [
-      "lojas virtuais.",
+      "painéis de dados.",
       "aplicativos.",
-      "automações."
-    ]
+      "lojas virtuais.",
+      "sistemas web.",
+      "automações.",
+      "sites.",
+      "integrações."
+    ],
+    "talk": "Conversar sobre um projeto",
+    "intro": "Cuido do design, do desenvolvimento e das integrações para lojas virtuais, aplicativos e automações.",
+    "prev": "Projeto anterior",
+    "next": "Próximo projeto",
+    "pause": "Pausar animações",
+    "play": "Retomar animações"
   },
   "work": {
-    "title": "Trabalho",
+    "title": "Projetos",
     "others": "Outros projetos",
     "where": "Onde",
     "year": "Ano",
@@ -32,11 +44,11 @@
     "links": "Links",
     "internal": "Projeto interno",
     "private": "Repositório privado",
-    "back": "Trabalho",
+    "back": "Projetos",
     "built": "O que construí",
     "gallery": "Galeria",
-    "next": "Próximo case",
-    "viewCase": "Ver case",
+    "next": "Próximo projeto",
+    "viewCase": "Ver projeto",
     "closeGallery": "Fechar galeria",
     "previousImage": "Imagem anterior",
     "nextImage": "Próxima imagem"
@@ -52,18 +64,22 @@
         "Tokens de gráfico derivados dos tokens de tema, com suporte a temas",
         "Roda offline, sem CDN, consumindo os pacotes do Mondrian como peer dependencies",
         "Mondrian Dash: dashboard interativa com tabela embutida e totalmente personalizável"
-      ]
+      ],
+      "seoTitle": "Mondrian — Biblioteca de gráficos em React",
+      "category": "Design system",
+      "inquiry": "Precisa de componentes para seu produto?"
     },
     "suspredict": {
       "title": "SusPredict",
       "badge": "Vencedor · FIAP Next 2026",
-      "summary": "Criei um painel em React para gestores de saúde acompanharem a evolução de casos e identificarem quais insumos podem faltar.",
-      "body": "Quando os casos aumentam, quais itens do estoque merecem atenção primeiro? Essa pergunta orientou o desenho do SusPredict, meu projeto de conclusão de curso na FIAP com outros quatro colegas.\n\nDesenhei o caminho entre a visão geral do município, a central de alertas e a análise de cada insumo. Também desenvolvi o script em Python que coleta os dados do DATASUS e filtra os registros pelo código do município.\n\nAs telas mostram a demonstração de Campinas em maio de 2024. A série de casos é histórica e os dados de estoque são fictícios.",
+      "summary": "Desenvolvi o front-end e o back-end do SusPredict, um painel que ajuda gestores de saúde a antecipar a falta de insumos.",
+      "body": "Quando os casos aumentam, quais itens do estoque merecem atenção primeiro? Essa pergunta orientou o desenho do SusPredict, meu projeto de conclusão de curso na FIAP com outros quatro colegas.\n\nDesenvolvi todo o front-end em React e o back-end em Python, incluindo a API e a coleta de dados do DATASUS. Yasmin e Ariadine fizeram a parte de ciência de dados.\n\nAs telas mostram a demonstração de Campinas em maio de 2024. A série de casos é histórica e os dados de estoque são fictícios.",
       "features": [
         "Wireframes, tipografia e componentes compartilhados entre as telas",
         "Gráficos e indicadores em React e Recharts com dados agregados por período",
         "Coleta de microdados com PySUS e filtro por código do IBGE",
-        "Interface para preparar o rascunho do Estudo Técnico Preliminar (ETP)"
+        "Interface para preparar o rascunho do Estudo Técnico Preliminar (ETP)",
+        "API que conecta os dados municipais ao painel"
       ],
       "gallery": [
         "Acesso à demonstração",
@@ -71,12 +87,15 @@
         "Alertas de insumos por prioridade",
         "Consumo e projeção de estoque",
         "Rascunho de ETP na área de documentos"
-      ]
+      ],
+      "seoTitle": "SusPredict — Painel de saúde com dados do DATASUS",
+      "category": "Painel de dados",
+      "inquiry": "Precisa reunir seus dados em um painel?"
     },
     "monitor-de-lojas": {
       "title": "Monitor de Lojas",
       "badge": "Vencedor · Prêmio Destaque em Inovação Claro 2026.1",
-      "summary": "Ferramenta que automatizou o monitoramento de apps não autorizados que usam a marca Claro na App Store e no Google Play.",
+      "summary": "Em dupla, automatizei a busca por apps que usavam a marca sem autorização. O tempo de análise caiu de 5 horas para 15 minutos.",
       "body": "O processo era manual e levava cerca de 5 horas. Começou como um script em Python e evoluiu pra um micro software com interface gráfica, com executável pra Mac e Windows.\n\nEle faz scraping nas duas lojas, filtra os apps oficiais, salva os suspeitos em JSON no SharePoint e mostra tudo numa tabela com histórico de buscas. O tempo caiu pra 15 minutos e a taxa de detecção de apps indevidos triplicou no primeiro mês.\n\nFeito em dupla com a Giulia Fukunari, na Gestão Digital, e reconhecido com o Prêmio Destaque em Inovação Claro 2026.1.",
       "features": [
         "Scraping da App Store e do Google Play, com filtro automático dos apps oficiais",
@@ -84,12 +103,15 @@
         "Executável para Mac e Windows",
         "Suspeitos salvos em JSON no SharePoint do time",
         "De 5h pra 15min, com detecção triplicada no 1º mês"
-      ]
+      ],
+      "seoTitle": "Monitor de Lojas — Automação em Python",
+      "category": "Automação",
+      "inquiry": "Tem uma tarefa repetitiva para automatizar?"
     },
     "blacktrunk": {
       "title": "BlackTrunk",
       "summary": "Migrei a loja da BlackTrunk do Wix para o Shopify. Criei um ranking de atletas e uma área onde bater um recorde no supino ou agachamento libera camisetas exclusivas.",
-      "body": "Loja de roupas fitness e powerlifting, migrada de Wix para Shopify Hydrogen, buscando melhor performance e uma identidade visual alinhada à marca.\n\nA homepage tem carrossel no hero, mais vendidos e uma área \"exclusives\", onde camisetas são desbloqueadas quando o cliente bate recordes pessoais em supino ou agachamento. A página de produto conta com galeria, seleção de variantes e carrinho lateral com recomendações e cupom. Um dos principais desafios foi construir um leaderboard das maiores cargas levantadas pelos clientes, reforçando o aspecto de comunidade da marca.\n\nTambém assumi o design system, conectei o Supabase como banco de dados e realizei testes de segurança antes do lançamento.",
+      "body": "Como trazer a competição dos treinos para uma loja de roupas? Criei um ranking de cargas e uma coleção que o atleta desbloqueia ao bater um recorde no supino ou no agachamento.\n\nMigrei a loja do Wix para Shopify Hydrogen, desenvolvi o sistema visual e integrei o Supabase. Na página de produto, o cliente escolhe cor e tamanho e pode aplicar um cupom sem sair do carrinho lateral.",
       "features": [
         "Homepage com carrossel, mais vendidos e \"exclusives\" desbloqueados por recordes pessoais",
         "Página de produto com galeria, variantes e carrinho lateral com recomendações e cupom",
@@ -105,13 +127,16 @@
         "Detalhes da camiseta",
         "Ranking de supino",
         "Carrinho lateral"
-      ]
+      ],
+      "seoTitle": "BlackTrunk — Migração de loja para Shopify Hydrogen",
+      "category": "Loja Shopify",
+      "inquiry": "Pensando em criar ou modernizar sua loja virtual?"
     },
     "neurobalance": {
       "title": "NeuroBalance",
       "badge": "Vencedor · Global Solution 2025/2",
-      "summary": "Desenvolvi com minha equipe um app de bem-estar no trabalho. Em um minuto, a pessoa pode contar como se sente por voz ou texto.",
-      "body": "O desafio era encaixar uma pausa na rotina de trabalho. Na tela inicial, a pessoa escolhe entre gravar um relato ou escrever. Quem prefere digitar pode selecionar um humor e acrescentar contexto.\n\nO app também oferece uma pausa para respiração guiada. Para os gestores, a proposta foi apresentar indicadores da equipe sem identificar cada pessoa.\n\nCriei o NeuroBalance com Mikael Palmeira e Vinicius Mascarenhas, sob orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
+      "summary": "Desenvolvi todo o NeuroBalance em React Native. O app permite registrar como você se sente por voz ou texto em um minuto.",
+      "body": "O desafio era encaixar uma pausa na rotina de trabalho. Na tela inicial, a pessoa escolhe entre gravar um relato ou escrever. Quem prefere digitar pode selecionar um humor e acrescentar contexto.\n\nO app também oferece uma pausa para respiração guiada. Para os gestores, a proposta foi apresentar indicadores da equipe sem identificar cada pessoa.\n\nFiz o desenvolvimento completo do aplicativo. O projeto também credita Mikael Palmeira e Vinicius Mascarenhas e teve orientação de Fabio H. Pimentel e Lucas Ribeiro Mata.",
       "features": [
         "Check-in por voz ou texto com análise de sentimento pelo Gemini",
         "Histórico de participação com dias consecutivos e registros do mês",
@@ -124,12 +149,15 @@
         "Check-in por voz",
         "Humor e relato por texto",
         "Respiração guiada"
-      ]
+      ],
+      "seoTitle": "NeuroBalance — App de bem-estar em React Native",
+      "category": "Aplicativo",
+      "inquiry": "Quer tirar um aplicativo do papel?"
     },
     "nexus": {
       "title": "Nexus",
       "badge": "Entre os 3 melhores · FIAP Next 2025",
-      "summary": "Ajudei a criar um app em Flutter para estudar segurança digital, testar conhecimentos e tirar dúvidas com outros estudantes.",
+      "summary": "Desenvolvi o Nexus do início ao fim em Flutter. O app reúne cursos de segurança digital, desafios e grupos de estudo.",
       "body": "No Nexus, o estudante escolhe um curso pelo tema e pelo nível de dificuldade. Pode começar por segurança de contas, avançar para inteligência artificial ou aprender a reconhecer tentativas de phishing.\n\nO Desafio Rápido reúne dez perguntas e dá pontos por acerto. A comunidade e a assistente Lua oferecem dois caminhos para tirar dúvidas durante o estudo. A galeria usa os cursos de exemplo do projeto.",
       "features": [
         "Catálogo de cursos por nível, com aulas em Markdown",
@@ -144,7 +172,10 @@
         "Catálogo de cursos",
         "Desafio Rápido",
         "Consulta de vazamentos"
-      ]
+      ],
+      "seoTitle": "Nexus — App de segurança digital em Flutter",
+      "category": "Aplicativo",
+      "inquiry": "Quer criar uma plataforma de ensino?"
     },
     "innovate-it": {
       "title": "Innovate IT (ERP GTX)",
@@ -163,7 +194,10 @@
         "Cadastro de clientes",
         "Funcionários e salários",
         "Cadastro de fornecedores"
-      ]
+      ],
+      "seoTitle": "Innovate IT — Sistema de gestão em React e Spring Boot",
+      "category": "Sistema de gestão",
+      "inquiry": "Quer organizar a operação da sua empresa?"
     },
     "oceansense": {
       "title": "OceanSense",
@@ -182,7 +216,10 @@
         "Formulário de denúncia anônima",
         "Proposta de monitoramento dos oceanos",
         "Exemplos de gráficos de temperatura e pH"
-      ]
+      ],
+      "seoTitle": "OceanSense — Denúncias de poluição marinha",
+      "category": "Site",
+      "inquiry": "Quer criar um site para sua iniciativa?"
     },
     "forno": {
       "title": "Forno",
@@ -200,39 +237,46 @@
         "Pizza grande de Margherita e Pepperoni com total estimado de R$ 76",
         "Endereço de entrega e pagamento por Pix no celular",
         "Prévia da mensagem do pedido no celular"
-      ]
+      ],
+      "seoTitle": "Forno — Cardápio digital para pizzarias",
+      "category": "Cardápio digital",
+      "inquiry": "Quer receber pedidos pelo WhatsApp?"
     }
   },
   "about": {
     "title": "Sobre",
     "photoAlt": "Retrato de Gabriel Araujo",
     "text": [
-      "Sou o Gabriel, desenvolvedor fullstack formado em Sistemas de Informação pela FIAP. Gosto de acompanhar um projeto desde os primeiros esboços até colocar a aplicação no ar.",
-      "Começo entendendo como as pessoas vão usar o produto. Na BlackTrunk, isso significou trazer a cultura dos treinos pra loja. No SusPredict, foi ajudar gestores de saúde a identificar o que precisava de atenção primeiro.",
-      "Fora do trabalho continuo tocando projetos pessoais e uso IA todo dia pra ir mais longe e mais rápido. O resto da rotina é café, treino e jogos."
+      "Sou o Gabriel, desenvolvedor full stack formado em Sistemas de Informação pela FIAP. Gosto de entender como as pessoas trabalham antes de desenhar a primeira tela.",
+      "Na BlackTrunk, transformei recordes de treino em uma forma de liberar produtos exclusivos. No SusPredict, desenvolvi o sistema que ajuda gestores de saúde a acompanhar o estoque.",
+      "Fora do código, gosto de treinar, jogar e tomar café."
     ],
     "areas": [
       {
-        "title": "Front-end e Design Systems",
-        "desc": "React, TypeScript, componentes, tokens e acessibilidade"
+        "title": "Sites e lojas virtuais",
+        "desc": "Sites institucionais, páginas de campanha e lojas em Shopify.",
+        "project": "blacktrunk"
       },
       {
-        "title": "Fullstack e Dados",
-        "desc": "Python, SQL, Node.js, Supabase e pipelines de dados"
+        "title": "Aplicativos e sistemas",
+        "desc": "Aplicativos para celular, plataformas web e painéis de dados.",
+        "project": "neurobalance"
       },
       {
-        "title": "IA e Produto",
-        "desc": "IA aplicada a produto, automações, CRO e testes A/B"
+        "title": "Automações e IA",
+        "desc": "Integrações de sistemas, processamento de dados e automações em Python.",
+        "project": "monitor-de-lojas"
       }
-    ]
+    ],
+    "services": "O que posso construir para você"
   },
   "path": {
     "title": "Trajetória",
     "experience": "Experiências",
     "current": "Atual",
     "education": "Formação",
-    "hardSkills": "Hard skills",
-    "softSkills": "Soft skills",
+    "hardSkills": "Tecnologias",
+    "softSkills": "Como trabalho",
     "certifications": "Certificações",
     "languages": "Idiomas",
     "educationItem": {
@@ -255,11 +299,7 @@
       },
       {
         "title": "Ponte entre design, dados e negócio",
-        "proof": "No SusPredict, cuidei da coleta de dados, do design e das telas em React."
-      },
-      {
-        "title": "Resolução de problemas",
-        "proof": "Automatizei a busca por apps não autorizados e reduzi o tempo de análise de 5 horas para 15 minutos."
+        "proof": "No SusPredict, desenvolvi o front-end e o back-end em colaboração com a equipe de ciência de dados."
       }
     ]
   },
@@ -267,14 +307,14 @@
     "claro-pleno": {
       "role": "Desenvolvedor Pleno",
       "team": "Design & CX Digital, Squad Mondrian",
-      "period": "Nov 2026 a atualmente",
+      "period": "Nov 2026 até o presente",
       "description": "Desenvolvo componentes de interface e documentação para outras equipes. Criei uma biblioteca de gráficos e um painel que permite personalizar a visualização dos dados."
     },
     "claro-estagio": {
       "role": "Estagiário no CCoE (job rotation)",
       "team": "",
       "period": "Ago 2025 a Nov 2026",
-      "description": "Trabalhei com análise de dados, otimização de conversão e design. Em dupla, desenvolvi uma ferramenta para monitorar o uso indevido da marca nas lojas de aplicativos."
+      "description": "Trabalhei com dados, conversão e design. Em dupla, automatizei o monitoramento de apps não autorizados. A análise caiu de 5 horas para 15 minutos."
     },
     "csn": {
       "role": "Estagiário em Desenvolvimento RPA",
@@ -336,7 +376,11 @@
     "heading": "Bora construir algo junto?",
     "email": "E-mail",
     "cv": "Currículo",
-    "cvValue": "Baixar PDF"
+    "cvValue": "Baixar PDF",
+    "hint": "Me conte o que você quer criar, para quem e qual prazo tem em mente.",
+    "copy": "Copiar e-mail",
+    "copied": "E-mail copiado",
+    "subject": "Vamos conversar sobre um projeto? Referência: {{title}}"
   },
   "footer": {
     "built": "Feito com Vite, React e TypeScript"

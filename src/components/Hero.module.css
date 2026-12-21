@@ -38,12 +38,14 @@
 
 /* altura reservada: a troca de palavras não empurra o layout */
 .rotator {
-  display: block;
-  min-height: 2.08em;
+  display: grid;
+  overflow: clip;
+  overflow-clip-margin: 0.05em;
 }
 
 .rotator > span {
-  display: inline-block;
+  grid-area: 1 / 1;
+  padding-block: 0.08em;
 }
 
 .actions {
@@ -71,13 +73,7 @@
   background: var(--glow);
   opacity: var(--glow-opacity);
   filter: blur(64px);
-  animation: drift 16s linear infinite;
-}
-
-@keyframes drift {
-  to {
-    transform: rotate(360deg);
-  }
+  pointer-events: none;
 }
 
 .project {
@@ -107,39 +103,50 @@
   object-position: top;
 }
 
-.caption {
-  position: relative;
+.intro {
+  max-width: 50ch;
+  margin-top: var(--space-3);
+}
+
+.caption, .controls {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: var(--space-3);
-  min-height: 44px;
-  padding-top: var(--space-3);
-  font-weight: 500;
-}
-
-.caption > span:last-child {
-  display: inline-flex;
   align-items: center;
-  gap: 6px;
-  flex: none;
-  font-weight: 400;
-  transition: color 0.25s;
+  height: 44px;
+  margin-top: var(--space-2);
 }
 
-.project:hover .caption > span:last-child {
-  color: var(--ink);
+.caption {
+  font-weight: 500;
+  gap: var(--space-2);
+  padding-right: 132px;
+}
+
+.controls {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+}
+
+.controls button:hover {
+  background: var(--surface);
+}
+
+@media (max-width: 480px) {
+  .actions a { width: 100%; }
 }
 
 @media (min-width: 980px) {
   .top {
     grid-template-columns: 1.25fr 0.75fr;
     align-items: center;
-  }
-
-  .rotator {
-    min-height: 1.04em;
-    white-space: nowrap;
   }
 }
 
@@ -179,10 +186,6 @@
     font-size: clamp(2rem, 9.6vw, 3.25rem);
     line-height: 1.1;
     text-wrap: balance;
-  }
-
-  .rotator {
-    min-height: 1.1em;
   }
 
   .actions {

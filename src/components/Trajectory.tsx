@@ -1,7 +1,7 @@
 import { useRef, type ReactNode } from 'react';
 import { motion, useScroll } from 'motion/react';
 import { useTranslation } from 'react-i18next';
-import { certifications, experiences, skillGroups } from '../data/experience';
+import { certifications, experiences, skills } from '../data/experience';
 import { Reveal, Section } from './ui';
 import s from './Trajectory.module.css';
 
@@ -59,45 +59,32 @@ export default function Trajectory() {
       </Block>
 
       <Block title={t('path.hardSkills')}>
-        <dl className={s.skills}>
-          {skillGroups.map((group) => (
-            <div key={group.id}>
-              <dt className="small">{t(`skills.${group.id}`)}</dt>
-              <dd>
-                {t(`skillItems.${group.id}`, { defaultValue: group.items.join(', ') })
-                  .split(', ')
-                  .map((item) => (
-                    <span key={item} className="chip">
-                      {item}
-                    </span>
-                  ))}
-              </dd>
-            </div>
-          ))}
-        </dl>
+        <p>{skills.join(' · ')}</p>
       </Block>
 
-      <Block title={t('path.softSkills')}>
+      <details className={s.more}>
+        <summary>{t('path.softSkills')}</summary>
         <ul className={s.rows}>
-          {soft.map((item) => (
+          {soft.map(item => (
             <li key={item.title}>
               <h4>{item.title}</h4>
               <p className="muted small">{item.proof}</p>
             </li>
           ))}
         </ul>
-      </Block>
+      </details>
 
-      <Block title={t('path.certifications')}>
+      <details className={s.more}>
+        <summary>{t('path.certifications')} ({certifications.length})</summary>
         <ul className={s.rows}>
-          {certifications.map((cert) => (
+          {certifications.map(cert => (
             <li key={cert.name}>
               <h4>{cert.name}</h4>
               <p className="muted small">{cert.issuer}</p>
             </li>
           ))}
         </ul>
-      </Block>
+      </details>
 
       <Block title={t('path.languages')}>
         <p>{languages.join(', ')}</p>

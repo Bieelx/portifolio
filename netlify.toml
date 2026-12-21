@@ -1,3 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
 [build.environment]
   # Vite 8 / Rolldown and the Netlify CLI need Node.js >= 20.19 (uses node:util styleText)
   NODE_VERSION = "22"
